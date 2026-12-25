@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-25T09:32:45Z",
+ "fetched_at": "2026-12-25T12:33:10Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -2828,13 +2828,28 @@
     "first_seen": "2026-12-25",
     "date": "2026-12-25"
    },
+   "toolchain-22a629a34": {
+    "commit": "22a629a3442956b50f3408b4ddad75fa1bc1a51d",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
    "compiler-dc02a2d0cb1679c3": {
     "commit": "22a629a3442956b50f3408b4ddad75fa1bc1a51d",
     "first_seen": "2026-12-25",
     "date": "2026-12-25"
    },
+   "compiler-b76c892269fdb31d": {
+    "commit": "1cdd74ae11ead795232de1066949ea726884f2cc",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
    "compiler-880f9b7731482f82": {
     "commit": "7b2e2d45d7eb611976bb62d2e32b993f0e0b6e3e",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "compiler-646b894d37f5c987": {
+    "commit": "ca882d18a3d94c4fb6342d9316723f09187d9bf9",
     "first_seen": "2026-12-25",
     "date": "2026-12-25"
    },
@@ -2845,6 +2860,11 @@
    },
    "compiler-6a59c658c2c3b881": {
     "commit": "100f44655cac9d8f7a3f03b1790b2f9dc32cdf35",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "compiler-5e40727d4b62e74c": {
+    "commit": "c97c04f83e7a5b5714280b8f996ba2f46dec88d4",
     "first_seen": "2026-12-25",
     "date": "2026-12-25"
    },
@@ -2860,6 +2880,11 @@
    },
    "compiler-0ae0b2dd5b851b19": {
     "commit": "42a67aa960af116299d1a2fd3a2987ec6b70f711",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "compiler-85196771928746dd": {
+    "commit": "0dd6977ab8ba12212bc594c63d4fafbe0570bb5b",
     "first_seen": "2026-12-25",
     "date": "2026-12-25"
    },
@@ -7663,6 +7688,11 @@
    }
   },
   "praxisgrove-rattle-stdx": {
+   "v2.6.0": {
+    "commit": "3775d04337fbca0bad8e1c943ed8c3f464d3fe70",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
    "v2.5.0": {
     "commit": "0eea676c38c947313320ed03e368a9676e5f5cc4",
     "first_seen": "2026-12-25",
@@ -10749,6 +10779,16 @@
    }
   },
   "wunianze666-netizen-unrattle": {
+   "v0.6.9": {
+    "commit": "0ce5bbe0d9fd66b35bd1ba24618e1f04cc8ba182",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v0.6.8": {
+    "commit": "6f88ddf3b48d3b0433dc50e868bb417e8bf5fe0b",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
    "v0.6.7": {
     "commit": "f278bd1fc971687be4c1218ae3dc0ab0a2fe14a7",
     "first_seen": "2026-12-25",

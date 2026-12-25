@@ -1,7 +1,7 @@
 {
  "version": 1,
  "algorithm": 6,
- "audited_at": "2026-12-25T09:35:16Z",
+ "audited_at": "2026-12-25T12:33:31Z",
  "entries": {
   "05yuki-llm-fold12": {
    "rt_files": 0,
@@ -7263,10 +7263,10 @@
    "source": "a6:branch:main@2026-12-19T22:30:34Z#44136fa3"
   },
   "allwinlucious-verified-trajectories": {
-   "rt_files": 199,
+   "rt_files": 208,
    "rs_dialect_files": 0,
-   "antt_files": 662,
-   "bazel_files": 58,
+   "antt_files": 673,
+   "bazel_files": 61,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -7284,10 +7284,12 @@
     "///tests/attacks/durations:attack_durations",
     "///tests/attacks/fixed_duration_general:attack_fixed_duration_general",
     "///tests/attacks/fixed_duration_state:attack_fixed_duration_state",
+    "///tests/attacks/group_motion:attack_group_motion",
     "///tests/attacks/joint_loop:attack_joint_loop",
     "///tests/attacks/joint_modes:attack_joint_modes",
     "///tests/attacks/motion:attack_motion",
     "///tests/attacks/multi_axis:attack_multi_axis",
+    "///tests/attacks/new_joint_loop:attack_new_joint_loop",
     "///tests/attacks/position:attack_position",
     "///tests/attacks/position_jerk:attack_position_jerk",
     "///tests/attacks/position_jerk_general:attack_position_jerk_general",
@@ -7302,6 +7304,7 @@
     "///tests/attacks/unlimited:attack_unlimited",
     "///tests/attacks/velocity:attack_velocity",
     "///tests/attacks/velocity_state:attack_velocity_state",
+    "///tests/programs/cycle_cost:cycle_cost_cli",
     "///tools/bindings_trial/velocity_lib:velocity_lib",
     "///tools/bindings_trial/verified_loop:verified_loop",
     "///translated/position_jerk:position_jerk",
@@ -7354,6 +7357,7 @@
     "//velocity_state:velocity_state_cli"
    ],
    "proved_false_targets": [
+    "///tests/programs/cycle_cost:cycle_cost_cli",
     "///tools/bindings_trial/velocity_lib:velocity_lib"
    ],
    "unproved_modules": [],
@@ -7380,12 +7384,12 @@
     "reals_classical": "../antt/lib/reals-classical",
     "ml": "../ml"
    },
-   "contract_clauses": 2448,
+   "contract_clauses": 2670,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 392,
-   "pub_fns_specified": 369,
+   "pub_fns": 429,
+   "pub_fns_specified": 404,
    "contracts": [
     {
      "fn": "all_valid",
@@ -7801,6 +7805,41 @@
      ]
     },
     {
+     "fn": "follow_counted",
+     "file": "rattle/controller/src/control.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.Followed c.now fresh result.0"
+      },
+      {
+       "kind": "ensures",
+       "label": "bounded",
+       "text": "specs.Kept result.0"
+      },
+      {
+       "kind": "ensures",
+       "label": "arrives",
+       "text": "specs.Ending c.now result.0"
+      },
+      {
+       "kind": "ensures",
+       "label": "only",
+       "text": "(r : _) → specs.Followed c.now fresh r → r ≡ result.0"
+      },
+      {
+       "kind": "ensures",
+       "label": "most",
+       "text": "result.1 ≤ 600"
+      },
+      {
+       "kind": "ensures",
+       "label": "limbs",
+       "text": "result.2 ≤ 259"
+      }
+     ]
+    },
+    {
      "fn": "protective_stop",
      "file": "rattle/controller/src/control.rt",
      "clauses": [
@@ -7914,47 +7953,12 @@
        "text": "result.1 ≤ 93"
       }
      ]
-    },
-    {
-     "fn": "pick",
-     "file": "rattle/determinism_and_steps/src/counted.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(lo + 1 < hi) × (hi ≤ top) × (0 < step) × (step ≤ top)"
-      },
-      {
-       "kind": "ensures",
-       "label": "above",
-       "text": "lo < result.0"
-      },
-      {
-       "kind": "ensures",
-       "label": "below",
-       "text": "result.0 < hi"
-      },
-      {
-       "kind": "ensures",
-       "label": "positive",
-       "text": "0 < result.1"
-      },
-      {
-       "kind": "ensures",
-       "label": "bounded",
-       "text": "result.1 ≤ top"
-      },
-      {
-       "kind": "ensures",
-       "label": "exact",
-       "text": "(result.0 ≡ specs.probe lo hi guess step) × (result.1 ≡ specs.stride lo hi guess step)"
-      }
-     ]
     }
    ],
    "cli_build": "proved",
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:13:29Z#cec53be5"
+   "source": "a6:branch:main@2026-12-25T11:23:53Z#cec53be5"
   },
   "alsopgroup-rattle-policy-gate-experiment": {
    "tier": "not-applicable",
@@ -8766,7 +8770,7 @@
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "master",
-   "source": "a6:branch:master@2026-12-25T03:28:05Z#f3c23bf4"
+   "source": "a6:branch:master@2026-12-25T12:02:59Z#f3c23bf4"
   },
   "amising6-ai-financial-formal-verification": {
    "tier": "not-applicable",
@@ -19743,9 +19747,9 @@
   "beantwist777-rattle-beasync": {
    "rt_files": 29,
    "rs_dialect_files": 0,
-   "antt_files": 1,
+   "antt_files": 19,
    "bazel_files": 0,
-   "has_specs": false,
+   "has_specs": true,
    "has_proofs": true,
    "has_lemmas": false,
    "has_antt_project": false,
@@ -19762,17 +19766,219 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 0,
+   "contract_clauses": 114,
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
    "pub_fns": 73,
-   "pub_fns_specified": 0,
-   "contracts": [],
+   "pub_fns_specified": 15,
+   "contracts": [
+    {
+     "fn": "checked",
+     "file": "packages/beasync/src/descriptor.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "accepts",
+       "text": "(value : ℤ) → result ≡ Ok value → (value ≡ answer) × ((answer <ℤ pos 0 -ℤ pos 4095) ⊎ (pos 0 ≤ℤ answer))"
+      },
+      {
+       "kind": "ensures",
+       "label": "refuses",
+       "text": "(error : _) → result ≡ Err error → specs.IsError answer"
+      }
+     ]
+    },
+    {
+     "fn": "block_on",
+     "file": "packages/beasync/src/park.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.IsFresh F-Future future → specs.Gives F-Future future result"
+      }
+     ]
+    },
+    {
+     "fn": "start",
+     "file": "packages/beasync/src/pool.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "1 ≤ limit"
+      }
+     ]
+    },
+    {
+     "fn": "with_workers",
+     "file": "packages/beasync/src/runtime.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "workers ≡ 0 → (error : _) × (result ≡ Err error)"
+      }
+     ]
+    },
+    {
+     "fn": "interval",
+     "file": "packages/beasync/src/time.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.period ≡ period"
+      }
+     ]
+    },
+    {
+     "fn": "sleep_until",
+     "file": "packages/beasync/src/time.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.deadline ≡ Some deadline"
+      }
+     ]
+    },
+    {
+     "fn": "enqueue",
+     "file": "packages/beasync/src/wait_queue.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "joins",
+       "text": "self.new.waiting ≡ self.old.waiting ++ [ record { id = result; waker = waker } ]"
+      },
+      {
+       "kind": "ensures",
+       "label": "keeps",
+       "text": "self.new.granted ≡ self.old.granted"
+      },
+      {
+       "kind": "ensures",
+       "label": "is_new",
+       "text": "(result ≡ self.old.next_id) × (specs.is_granted self.new.granted result ≡ false)"
+      }
+     ]
+    },
+    {
+     "fn": "grant_next",
+     "file": "packages/beasync/src/wait_queue.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "first",
+       "text": "specs.GrantsFirst self.old self.new result"
+      }
+     ]
+    },
+    {
+     "fn": "new",
+     "file": "packages/beasync/src/wait_queue.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "(result.waiting ≡ []) × (entries result.granted ≡ [])"
+      }
+     ]
+    },
+    {
+     "fn": "remove",
+     "file": "packages/beasync/src/wait_queue.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "leaves",
+       "text": "specs.ids self.new.waiting ≡ specs.without id (specs.ids self.old.waiting)"
+      },
+      {
+       "kind": "ensures",
+       "label": "gone",
+       "text": "specs.IsIn id (specs.ids self.new.waiting) → ⊥"
+      },
+      {
+       "kind": "ensures",
+       "label": "keeps",
+       "text": "self.new.granted ≡ self.old.granted"
+      }
+     ]
+    },
+    {
+     "fn": "renew",
+     "file": "packages/beasync/src/wait_queue.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "line",
+       "text": "specs.ids self.new.waiting ≡ specs.ids self.old.waiting"
+      },
+      {
+       "kind": "ensures",
+       "label": "keeps",
+       "text": "self.new.granted ≡ self.old.granted"
+      }
+     ]
+    },
+    {
+     "fn": "take_grant",
+     "file": "packages/beasync/src/wait_queue.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "had",
+       "text": "result ≡ specs.is_granted self.old.granted id"
+      },
+      {
+       "kind": "ensures",
+       "label": "uses",
+       "text": "(other : ℕ) → specs.is_granted self.new.granted other ≡ (not (eqb other id) && specs.is_granted self.old.granted other)"
+      },
+      {
+       "kind": "ensures",
+       "label": "counts",
+       "text": "specs.grants self.old.granted ≡ specs.grants self.new.granted + cond result 1 0"
+      },
+      {
+       "kind": "ensures",
+       "label": "keeps",
+       "text": "self.new.waiting ≡ self.old.waiting"
+      }
+     ]
+    },
+    {
+     "fn": "wakers",
+     "file": "packages/beasync/src/wait_queue.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "length result ≡ length self.now.waiting"
+      }
+     ]
+    },
+    {
+     "fn": "try_send",
+     "file": "packages/beasync/src/sync/channel.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.TrySendReturns value result"
+      }
+     ]
+    },
+    {
+     "fn": "send",
+     "file": "packages/beasync/src/sync/oneshot.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.Returns value result"
+      }
+     ]
+    }
+   ],
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-22T23:10:24Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T09:54:26Z#38b58031"
   },
   "beastayyg-tarksutra": {
    "tier": "not-applicable",
@@ -19912,9 +20118,9 @@
   },
   "benelog-keratine": {
    "rt_files": 24,
-   "rs_dialect_files": 302,
-   "antt_files": 62,
-   "bazel_files": 54,
+   "rs_dialect_files": 313,
+   "antt_files": 63,
+   "bazel_files": 55,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": false,
@@ -19933,6 +20139,7 @@
     "//kera-aead/bench:bench",
     "//kera-aead/bench:bench_o3",
     "//kera-aead:kera_aead",
+    "//kera-async:kera_async",
     "//kera-cgroup:kera_cgroup",
     "//kera-ecc:kera_ecc",
     "//kera-embed/check:kera_embed_check",
@@ -20014,7 +20221,7 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 1920,
+   "pub_fns": 1987,
    "pub_fns_specified": 127,
    "contracts": [
     {
@@ -20425,7 +20632,7 @@
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:52:09Z#e28471e8"
+   "source": "a6:branch:main@2026-12-25T11:06:46Z#e28471e8"
   },
   "benelog-rattle-mark": {
    "rt_files": 10,
@@ -24437,10 +24644,10 @@
    "source": "a6:branch:main@2026-12-22T10:33:40Z#71f3a5b8"
   },
   "brianbland-sidewinder": {
-   "rt_files": 119,
-   "rs_dialect_files": 683,
-   "antt_files": 372,
-   "bazel_files": 92,
+   "rt_files": 126,
+   "rs_dialect_files": 711,
+   "antt_files": 398,
+   "bazel_files": 94,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -24455,6 +24662,7 @@
     "//crates/aesgcm:aesgcm",
     "//crates/annals:annals",
     "//crates/bal:bal",
+    "//crates/beacon:beacon",
     "//crates/blake2f:blake2f",
     "//crates/bls12_381:bls12_381",
     "//crates/bn254:bn254",
@@ -24501,6 +24709,7 @@
     "//crates/l1fee:l1fee",
     "//crates/l1rpc:l1rpc",
     "//crates/ledger:ledger",
+    "//crates/lightclient:lightclient",
     "//crates/mdbx:mdbx",
     "//crates/meter:meter",
     "//crates/modexp:modexp",
@@ -24563,13 +24772,138 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 2238,
+   "contract_clauses": 2339,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 5127,
-   "pub_fns_specified": 941,
+   "pub_fns": 5360,
+   "pub_fns_specified": 967,
    "contracts": [
+    {
+     "fn": "application",
+     "file": "crates/beacon/src/rules.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "(step : _) → result ≡ Some step → specs.Applies facts.now step"
+      }
+     ]
+    },
+    {
+     "fn": "check",
+     "file": "crates/beacon/src/rules.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "(who : _) → result ≡ Ok who → specs.Checked facts.now who"
+      },
+      {
+       "kind": "ensures",
+       "label": "complete",
+       "text": "(who : _) → specs.Checked facts.now who → result ≡ Ok who"
+      }
+     ]
+    },
+    {
+     "fn": "decide",
+     "file": "crates/beacon/src/rules.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "settled",
+       "text": "(step : _) → result ≡ Ok step → step.finalize ≡ true → specs.Final facts.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "whole",
+       "text": "(step : _) → result ≡ Ok step → step.finalize ≡ true → step.apply ≡ true"
+      },
+      {
+       "kind": "ensures",
+       "label": "learned",
+       "text": "(step : _) → result ≡ Ok step → step.learn ≡ true → specs.Learned facts.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "rotated",
+       "text": "(step : _) → result ≡ Ok step → step.rotate ≡ true → specs.Rotated facts.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "headed",
+       "text": "(step : _) → result ≡ Ok step → step.head ≡ true → specs.Headed facts.now"
+      }
+     ]
+    },
+    {
+     "fn": "is_strong",
+     "file": "crates/beacon/src/rules.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ true ↔ specs.Strong signers committee"
+      }
+     ]
+    },
+    {
+     "fn": "signer_of",
+     "file": "crates/beacon/src/rules.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "(who : _) → result ≡ Some who → specs.Seated facts.now who"
+      },
+      {
+       "kind": "ensures",
+       "label": "complete",
+       "text": "(who : _) → specs.Seated facts.now who → result ≡ Some who"
+      }
+     ]
+    },
+    {
+     "fn": "signers_in",
+     "file": "crates/beacon/src/rules.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.signers_in bits.now"
+      }
+     ]
+    },
+    {
+     "fn": "facts",
+     "file": "crates/beacon/src/store.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.Reads self.now update.now present result"
+      }
+     ]
+    },
+    {
+     "fn": "process",
+     "file": "crates/beacon/src/store.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "refused",
+       "text": "(fault : _) → result ≡ Err fault → self.new ≡ self.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "kept",
+       "text": "(step : _) → result ≡ Ok step → step.finalize ≡ false → self.new.finalized ≡ self.old.finalized"
+      },
+      {
+       "kind": "ensures",
+       "label": "settled",
+       "text": "(step : _) → result ≡ Ok step → step.finalize ≡ true → specs.Justified self.old update.now present self.new.finalized"
+      }
+     ]
+    },
     {
      "fn": "calc_next_block_base_fee",
      "file": "crates/chainspec/src/basefee.rt",
@@ -24805,98 +25139,12 @@
        "text": "result ≡ specs.base_time_source_preimage_spec block_number"
       }
      ]
-    },
-    {
-     "fn": "decode_base_time_calldata",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "value",
-       "text": "result ≡ specs.decode_base_time_spec calldata.now"
-      },
-      {
-       "kind": "ensures",
-       "label": "canonical",
-       "text": "(m : ℕ) → result ≡ Ok m → specs.encode_base_time_spec m ≡ Some calldata.now"
-      }
-     ]
-    },
-    {
-     "fn": "denim_scaled_denominator",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.sat32 (denominator * 10)"
-      }
-     ]
-    },
-    {
-     "fn": "denim_scaled_gas_limit",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ gas_limit / 10"
-      }
-     ]
-    },
-    {
-     "fn": "encode_base_time_calldata",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.encode_base_time_spec timestamp_millis_part"
-      }
-     ]
-    },
-    {
-     "fn": "is_subsecond_active_at_block",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.denim_is_subsecond_spec self.now block_number"
-      }
-     ]
-    },
-    {
-     "fn": "is_valid_timestamp_millis_part",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.valid_millis_part_spec timestamp_millis_part"
-      }
-     ]
-    },
-    {
-     "fn": "millis_for_block",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.denim_millis_for_block_spec self.now block_number"
-      }
-     ]
-    },
-    {
-     "fn": "timestamp_parts_for_block",
-     "file": "crates/chainspec/src/denim.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.denim_timestamp_parts_spec self.now block_number"
-      }
-     ]
     }
    ],
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:27:06Z#76eba706"
+   "source": "a6:branch:main@2026-12-25T09:41:47Z#76eba706"
   },
   "brianegge-rattle-json": {
    "rt_files": 20,
@@ -32236,9 +32484,9 @@
    "source": "a6:branch:main@2026-12-20T23:04:17Z#44136fa3"
   },
   "co-dh-ratrel": {
-   "rt_files": 253,
+   "rt_files": 255,
    "rs_dialect_files": 0,
-   "antt_files": 1206,
+   "antt_files": 1211,
    "bazel_files": 45,
    "has_specs": true,
    "has_proofs": true,
@@ -32304,12 +32552,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 5372,
-   "partial_fns": 54,
+   "contract_clauses": 5444,
+   "partial_fns": 55,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 875,
-   "pub_fns_specified": 759,
+   "pub_fns": 883,
+   "pub_fns_specified": 766,
    "contracts": [
     {
      "fn": "search",
@@ -32696,7 +32944,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:21:42Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T12:28:16Z#38b58031"
   },
   "codechad101-rattle-bootstrap-study": {
    "tier": "not-applicable",
@@ -34816,12 +35064,12 @@
     "X86": "../../upstream/rattle/x86-model/x86/antt",
     "Rv": "../rv"
    },
-   "contract_clauses": 1782,
+   "contract_clauses": 1812,
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 148,
-   "pub_fns_specified": 123,
+   "pub_fns": 159,
+   "pub_fns_specified": 132,
    "contracts": [
     {
      "fn": "attach",
@@ -35905,7 +36153,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T06:36:23Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T09:27:43Z#38b58031"
   },
   "constantine3-rjaq": {
    "rt_files": 75,
@@ -37303,7 +37551,7 @@
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:12:07Z#5c2f1cd5"
+   "source": "a6:branch:main@2026-12-25T11:32:24Z#5c2f1cd5"
   },
   "cre47e-rattle-prog-lang": {
    "tier": "not-applicable",
@@ -37477,10 +37725,10 @@
    "source": "a6:branch:main@2026-12-19T23:46:22Z#78a44c2b"
   },
   "crutcher-jattle": {
-   "rt_files": 257,
+   "rt_files": 271,
    "rs_dialect_files": 0,
-   "antt_files": 513,
-   "bazel_files": 69,
+   "antt_files": 540,
+   "bazel_files": 72,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -37548,6 +37796,8 @@
     "//crates/verne/types/driver:types_driver_unproved",
     "//crates/verne/types/testing:types_testing",
     "//crates/verne/types:types",
+    "//crates/verne/xir/laws:laws",
+    "//crates/verne/xir:xir",
     "//tests/conformance/lexer/check:lexer_conformance",
     "//tests/conformance/lexer:lex_unproved",
     "//tests/conformance/parser/check:parser_conformance",
@@ -37557,7 +37807,8 @@
     "//tests/driver:driver",
     "//tests/drivers/bigfloat:bigfloat_driver_unproved",
     "//tests/drivers/bigint:bigint_driver_unproved",
-    "//tests/drivers/nat:nat_driver_unproved"
+    "//tests/drivers/nat:nat_driver_unproved",
+    "//tests/drivers/unicode:unicode_driver_unproved"
    ],
    "proved_false_targets": [
     "//crates/verne/ast/driver:ast_driver_unproved",
@@ -37571,7 +37822,8 @@
     "//tests/conformance/lexer:lex_unproved",
     "//tests/drivers/bigfloat:bigfloat_driver_unproved",
     "//tests/drivers/bigint:bigint_driver_unproved",
-    "//tests/drivers/nat:nat_driver_unproved"
+    "//tests/drivers/nat:nat_driver_unproved",
+    "//tests/drivers/unicode:unicode_driver_unproved"
    ],
    "unproved_modules": [],
    "has_foreign_shims": false,
@@ -37581,12 +37833,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 4885,
-   "partial_fns": 466,
+   "contract_clauses": 5110,
+   "partial_fns": 506,
    "holes": 1,
    "label_style": "external",
-   "pub_fns": 1480,
-   "pub_fns_specified": 1356,
+   "pub_fns": 1546,
+   "pub_fns_specified": 1428,
    "contracts": [
     {
      "fn": "add",
@@ -37997,7 +38249,7 @@
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:14:31Z#6acdb8bf"
+   "source": "a6:branch:main@2026-12-25T12:16:12Z#6acdb8bf"
   },
   "cs21b043-rattle-bench": {
    "tier": "not-applicable",
@@ -38572,7 +38824,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:22:27Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:21:46Z#44136fa3"
   },
   "cykaan-rust2rattle": {
    "tier": "not-applicable",
@@ -38606,7 +38858,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T07:38:02Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:13:29Z#44136fa3"
   },
   "d-alvhor-rattle-notes": {
    "tier": "not-applicable",
@@ -44596,7 +44848,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:56:33Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T11:50:23Z#44136fa3"
   },
   "divij-bhoj-rattle-playground": {
    "tier": "not-applicable",
@@ -45170,7 +45422,7 @@
    "cli_build": null,
    "tier": "unproved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:16:34Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T11:03:38Z#38b58031"
   },
   "djeada-rattle-video-benchmark": {
    "tier": "not-applicable",
@@ -47218,7 +47470,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T23:09:58Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T10:53:26Z#44136fa3"
   },
   "droptops-rattle-arm64": {
    "tier": "not-applicable",
@@ -63588,10 +63840,10 @@
    "source": "a6:branch:main@2026-12-23T07:43:59Z#38b58031"
   },
   "hopline-ai-mimesis": {
-   "rt_files": 173,
+   "rt_files": 188,
    "rs_dialect_files": 0,
-   "antt_files": 119,
-   "bazel_files": 44,
+   "antt_files": 120,
+   "bazel_files": 45,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": false,
@@ -63634,6 +63886,7 @@
     "//engine/sim/ai:sim_ai",
     "//engine/sim/bike/check:tuningcheck",
     "//engine/sim/bike:sim_bike",
+    "//engine/sim/race:sim_race",
     "//engine/textio:textio",
     "//engine/track/check:trackcheck",
     "//engine/track:track",
@@ -63657,12 +63910,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 720,
-   "partial_fns": 174,
+   "contract_clauses": 743,
+   "partial_fns": 314,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 664,
-   "pub_fns_specified": 330,
+   "pub_fns": 684,
+   "pub_fns_specified": 338,
    "contracts": [
     {
      "fn": "update",
@@ -63980,7 +64233,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:27:48Z#992e3ba2"
+   "source": "a6:branch:main@2026-12-25T11:59:56Z#992e3ba2"
   },
   "hoxxveny-rattle-litewait": {
    "tier": "not-applicable",
@@ -64085,7 +64338,7 @@
    "source": "a6:branch:main@2026-12-22T12:02:14Z#44136fa3"
   },
   "hvckfy-fang-atuin": {
-   "rt_files": 54,
+   "rt_files": 55,
    "rs_dialect_files": 0,
    "antt_files": 8,
    "bazel_files": 8,
@@ -64140,12 +64393,12 @@
     }
    ],
    "mount_paths": {},
-   "contract_clauses": 59,
+   "contract_clauses": 66,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 177,
-   "pub_fns_specified": 59,
+   "pub_fns": 189,
+   "pub_fns_specified": 66,
    "contracts": [
     {
      "fn": "literal_byte",
@@ -64268,6 +64521,76 @@
      ]
     },
     {
+     "fn": "flow_absent",
+     "file": "packages/atuin-auth-codec/src/policy.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (eqb count 0 && exact && not positive)"
+      }
+     ]
+    },
+    {
+     "fn": "flow_commit",
+     "file": "packages/atuin-auth-codec/src/policy.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (sent && exact && idle)"
+      }
+     ]
+    },
+    {
+     "fn": "flow_fresh",
+     "file": "packages/atuin-auth-codec/src/policy.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (exact && identity && session && verifier && binding)"
+      }
+     ]
+    },
+    {
+     "fn": "flow_live",
+     "file": "packages/atuin-auth-codec/src/policy.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (connected && before_deadline && correlated)"
+      }
+     ]
+    },
+    {
+     "fn": "flow_unique",
+     "file": "packages/atuin-auth-codec/src/policy.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (eqb count 1 && exact && positive)"
+      }
+     ]
+    },
+    {
+     "fn": "flow_user_write",
+     "file": "packages/atuin-auth-codec/src/policy.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (eqb count 1 && exact && in_tx && positive)"
+      }
+     ]
+    },
+    {
+     "fn": "flow_write_one",
+     "file": "packages/atuin-auth-codec/src/policy.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (eqb count 1 && exact && in_tx)"
+      }
+     ]
+    },
+    {
      "fn": "header_byte",
      "file": "packages/atuin-auth-codec/src/policy.rt",
      "clauses": [
@@ -64376,82 +64699,12 @@
        "text": "result ≡ cond created false (eqb prefix 22)"
       }
      ]
-    },
-    {
-     "fn": "delete_count_digit",
-     "file": "packages/atuin-postgres-records/src/policy.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ (leb 48 byte && leb byte 57)"
-      }
-     ]
-    },
-    {
-     "fn": "delete_count_len",
-     "file": "packages/atuin-postgres-records/src/policy.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ (leb 1 size && leb size 20)"
-      }
-     ]
-    },
-    {
-     "fn": "delete_count_prefix",
-     "file": "packages/atuin-postgres-records/src/policy.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ cond leading_zero (leb size 1) true"
-      }
-     ]
-    },
-    {
-     "fn": "page_count",
-     "file": "packages/atuin-postgres-records/src/policy.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ leb count 64"
-      }
-     ]
-    },
-    {
-     "fn": "profile_records",
-     "file": "packages/atuin-postgres-records/src/policy.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ ((leb 1 maximum && leb maximum 100) && leb requested maximum)"
-      }
-     ]
-    },
-    {
-     "fn": "profile_rows",
-     "file": "packages/atuin-postgres-records/src/policy.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ ((leb actual requested && eqb actual witnessed) && leb actual 100)"
-      }
-     ]
-    },
-    {
-     "fn": "raw_fits",
-     "file": "packages/atuin-postgres-records/src/policy.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ (leb used limit && leb offered (limit - used))"
-      }
-     ]
     }
    ],
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T05:23:50Z#ffe0abab"
+   "source": "a6:branch:main@2026-12-25T12:20:20Z#ffe0abab"
   },
   "hvckfy-rattle-fang": {
    "rt_files": 148,
@@ -64884,7 +65137,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:57:18Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:13:38Z#44136fa3"
   },
   "iam-dev-rattle-fuzz": {
    "tier": "not-applicable",
@@ -68596,7 +68849,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-19T11:41:19Z#74bc388f"
+   "source": "a6:branch:main@2026-12-25T11:17:40Z#74bc388f"
   },
   "inkspect-code-review-rattle-benchmark": {
    "tier": "not-applicable",
@@ -86700,7 +86953,7 @@
   },
   "jiayaoqijia-eth-rattle": {
    "rt_files": 0,
-   "rs_dialect_files": 134,
+   "rs_dialect_files": 140,
    "antt_files": 0,
    "bazel_files": 19,
    "has_specs": false,
@@ -86746,13 +86999,13 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 1094,
+   "pub_fns": 1182,
    "pub_fns_specified": 0,
    "contracts": [],
    "cli_build": null,
    "tier": "memory-safe",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T20:20:55Z#b9b2d050"
+   "source": "a6:branch:main@2026-12-25T11:03:58Z#b9b2d050"
   },
   "jiayaoqijia-ethereum-ssz-rattle": {
    "rt_files": 5,
@@ -141999,9 +142252,9 @@
    "source": "a6:branch:main@2026-12-24T15:08:16Z#926373f6"
   },
   "jowharshamshiri-flint": {
-   "rt_files": 388,
+   "rt_files": 383,
    "rs_dialect_files": 0,
-   "antt_files": 234,
+   "antt_files": 229,
    "bazel_files": 40,
    "has_specs": true,
    "has_proofs": true,
@@ -142070,12 +142323,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 276,
-   "partial_fns": 1570,
+   "contract_clauses": 252,
+   "partial_fns": 1578,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 3230,
-   "pub_fns_specified": 77,
+   "pub_fns": 3210,
+   "pub_fns_specified": 75,
    "contracts": [
     {
      "fn": "integer",
@@ -142151,26 +142404,6 @@
       {
        "kind": "ensures",
        "text": "length v.old.parts < length v.new.parts"
-      }
-     ]
-    },
-    {
-     "fn": "is",
-     "file": "crates/css/src/parse.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ true → i < length self.now.toks"
-      }
-     ]
-    },
-    {
-     "fn": "len",
-     "file": "crates/css/src/parse.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ length self.now.toks"
       }
      ]
     },
@@ -142326,7 +142559,7 @@
       {
        "kind": "ensures",
        "label": "none_first",
-       "text": "get_elem? result 0 ≢ Some types.linebreak-ALLOWED × get_elem? result 0 ≢ Some types.linebreak-MANDATORY"
+       "text": "(b : text_Break) → get_elem? result 0 ≡ Some b → b ≡ text_Break.None"
       }
      ]
     },
@@ -142409,12 +142642,32 @@
        "text": "(pos 0 -ℤ pos 268435456) ≤ℤ result × result ≤ℤ pos 268435456"
       }
      ]
+    },
+    {
+     "fn": "sub",
+     "file": "crates/layout/src/geom.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "(pos 0 -ℤ pos 268435456) ≤ℤ result × result ≤ℤ pos 268435456"
+      }
+     ]
+    },
+    {
+     "fn": "escape_at",
+     "file": "crates/policy/src/percent.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "(v : ℕ) → result ≡ Some v → at + 2 < length text.now"
+      }
+     ]
     }
    ],
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T05:25:04Z#371a8709"
+   "source": "a6:branch:main@2026-12-25T09:57:02Z#371a8709"
   },
   "jowharshamshiri-hexbite": {
    "rt_files": 1,
@@ -148191,7 +148444,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:24:45Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:23:18Z#44136fa3"
   },
   "kmmuntasir-learning-rust-and-rattle": {
    "tier": "not-applicable",
@@ -148606,9 +148859,9 @@
    "source": "a6:branch:main@2026-12-19T12:12:33Z#c91d71ca"
   },
   "kohbanye-rill": {
-   "rt_files": 72,
+   "rt_files": 74,
    "rs_dialect_files": 0,
-   "antt_files": 233,
+   "antt_files": 238,
    "bazel_files": 14,
    "has_specs": true,
    "has_proofs": true,
@@ -148644,12 +148897,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 961,
+   "contract_clauses": 1001,
    "partial_fns": 43,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 197,
-   "pub_fns_specified": 174,
+   "pub_fns": 210,
+   "pub_fns_specified": 187,
    "contracts": [
     {
      "fn": "echoed",
@@ -148682,12 +148935,42 @@
      ]
     },
     {
+     "fn": "integer_in",
+     "file": "packages/codec/src/conversions.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.integer_within specs.integer_bound text.now"
+      }
+     ]
+    },
+    {
      "fn": "natural_in",
      "file": "packages/codec/src/conversions.rt",
      "clauses": [
       {
        "kind": "ensures",
        "text": "result ≡ specs.natural_in text.now"
+      }
+     ]
+    },
+    {
+     "fn": "short_integer_in",
+     "file": "packages/codec/src/conversions.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.integer_within specs.short_integer_bound text.now"
+      }
+     ]
+    },
+    {
+     "fn": "short_natural_in",
+     "file": "packages/codec/src/conversions.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.short_natural_in text.now"
       }
      ]
     },
@@ -148771,12 +149054,45 @@
      ]
     },
     {
+     "fn": "take_held_fields",
+     "file": "packages/codec/src/enums.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "specs.are_distinct (map (λ name. specs.field_name name.now) spelled.now) ≡ true"
+      },
+      {
+       "kind": "ensures",
+       "text": "result ≡ elim value [ None ↦ None | Some value ↦ specs.fields_of (map (λ name. specs.field_name name.now) spelled.now) value ]"
+      }
+     ]
+    },
+    {
      "fn": "take_variant",
      "file": "packages/codec/src/enums.rt",
      "clauses": [
       {
        "kind": "ensures",
        "text": "result ≡ specs.variant_of value"
+      }
+     ]
+    },
+    {
+     "fn": "write_fields",
+     "file": "packages/codec/src/enums.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "specs.are_distinct (specs.names_of members) ≡ true"
+      },
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.variant_written (specs.field_name spelled.now) (Some (types.Object (types.json-Member-list-back members)))"
+      },
+      {
+       "kind": "ensures",
+       "label": "text",
+       "text": "specs.is_text (specs.field_name spelled.now)"
       }
      ]
     },
@@ -148988,77 +149304,12 @@
        "text": "specs.SkipsSpace input.now result.now"
       }
      ]
-    },
-    {
-     "fn": "read_value",
-     "file": "packages/codec/src/value.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.Fits limits depth begun"
-      },
-      {
-       "kind": "ensures",
-       "label": "found",
-       "text": "(value : _) (rest : _) (count : _) → result ≡ Ok (value, rest, count) → specs.TakesValue input.now value rest.now × (count ≡ begun + specs.values value) × specs.Fits limits (depth + specs.depth value) count"
-      },
-      {
-       "kind": "ensures",
-       "label": "refused",
-       "text": "(error : _) → result ≡ Err error → (start : List ℕ) → specs.Reaches depth begun start → specs.Blames limits (start ++ input.now) error"
-      },
-      {
-       "kind": "ensures",
-       "label": "complete",
-       "text": "(value : types.json-Json) (rest : List ℕ) → specs.ReadsValue input.now value rest → ((left : _) × (result ≡ Ok (value, left, begun + specs.values value)) × (left.now ≡ rest)) ⊎ ((error : _) × (result ≡ Err error) × specs.Exceeds limits (de…"
-      }
-     ]
-    },
-    {
-     "fn": "decoded",
-     "file": "packages/db/src/base64.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.decoded text.now"
-      }
-     ]
-    },
-    {
-     "fn": "encoded",
-     "file": "packages/db/src/base64.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.encoded bytes.now"
-      }
-     ]
-    },
-    {
-     "fn": "may_prepare",
-     "file": "packages/db/src/first_word.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.may_prepare text.now"
-      }
-     ]
-    },
-    {
-     "fn": "bytea",
-     "file": "packages/db/src/hex.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.bytea text.now"
-      }
-     ]
     }
    ],
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:15:58Z#b4c8c9ea"
+   "source": "a6:branch:main@2026-12-25T11:20:42Z#b4c8c9ea"
   },
   "konoyo-014-waverattle": {
    "rt_files": 32,
@@ -171228,7 +171479,7 @@
   "mikolalysenko-ratnes": {
    "rt_files": 283,
    "rs_dialect_files": 0,
-   "antt_files": 991,
+   "antt_files": 1005,
    "bazel_files": 17,
    "has_specs": true,
    "has_proofs": true,
@@ -171629,7 +171880,7 @@
    "cli_build": "unproved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:21:06Z#08b32b1a"
+   "source": "a6:branch:main@2026-12-25T10:19:58Z#08b32b1a"
   },
   "mikro-design-rattle": {
    "tier": "not-applicable",
@@ -175190,7 +175441,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T07:03:22Z#25add73b"
+   "source": "a6:branch:main@2026-12-25T09:13:52Z#25add73b"
   },
   "najemwehbe-keel": {
    "rt_files": 2,
@@ -179575,7 +179826,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T03:16:46Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T10:00:16Z#44136fa3"
   },
   "oh-meh-rattle-unofficial-build": {
    "tier": "not-applicable",
@@ -181538,7 +181789,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:15:27Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:22:08Z#44136fa3"
   },
   "opencolin-rattle-trigger": {
    "rt_files": 5,
@@ -181886,7 +182137,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:27:13Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:27:56Z#44136fa3"
   },
   "openworld-lab-open-rustide": {
    "tier": "not-applicable",
@@ -183672,7 +183923,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:28:58Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T11:46:39Z#44136fa3"
   },
   "papaonlegs-rattle-sqlite": {
    "rt_files": 3,
@@ -185727,9 +185978,9 @@
    "source": "a6:branch:main@2026-12-23T13:47:55Z#44136fa3"
   },
   "po1onius-nanio": {
-   "rt_files": 30,
+   "rt_files": 43,
    "rs_dialect_files": 0,
-   "antt_files": 9,
+   "antt_files": 34,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -185748,13 +185999,63 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 56,
-   "partial_fns": 357,
+   "contract_clauses": 699,
+   "partial_fns": 398,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 102,
-   "pub_fns_specified": 15,
+   "pub_fns": 207,
+   "pub_fns_specified": 127,
    "contracts": [
+    {
+     "fn": "issue",
+     "file": "src/ffi.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "valid",
+       "text": "(2 ^ 32 ≤ id) × (id < 2 ^ 63)"
+      }
+     ]
+    },
+    {
+     "fn": "new",
+     "file": "src/ffi.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ 0"
+      }
+     ]
+    },
+    {
+     "fn": "release",
+     "file": "src/ffi.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "self.new ≡ 0"
+      }
+     ]
+    },
+    {
+     "fn": "advance",
+     "file": "src/job.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "pending",
+       "text": "self.old ≡ false"
+      },
+      {
+       "kind": "ensures",
+       "label": "finished",
+       "text": "self.new ≡ result"
+      }
+     ]
+    },
     {
      "fn": "new",
      "file": "src/job.rt",
@@ -185763,7 +186064,7 @@
       {
        "kind": "requires",
        "label": "ready",
-       "text": "T-Step.valid value"
+       "text": "T-Step.valid value false"
       },
       {
        "kind": "requires",
@@ -185773,7 +186074,96 @@
       {
        "kind": "requires",
        "label": "drop_safe",
-       "text": "(call : _) (it : _) → T-Step.valid it → T-Drop.drop-allows call it panic → ⊥"
+       "text": "(call : _) (it : _) (done : Bool) → T-Step.valid it done → T-Drop.drop-allows call it panic → ⊥"
+      },
+      {
+       "kind": "ensures",
+       "label": "pending",
+       "text": "result ≡ false"
+      }
+     ]
+    },
+    {
+     "fn": "close",
+     "file": "src/output.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "previous",
+       "text": "result ≡ self.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "closed",
+       "text": "self.new ≡ inr None"
+      }
+     ]
+    },
+    {
+     "fn": "done",
+     "file": "src/output.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ elim self.now [ inl _ ↦ false | inr _ ↦ true ]"
+      }
+     ]
+    },
+    {
+     "fn": "publish",
+     "file": "src/output.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "pending",
+       "text": "elim self.old [ inl _ ↦ ⊤ | inr _ ↦ ⊥ ]"
+      },
+      {
+       "kind": "ensures",
+       "label": "saved",
+       "text": "self.new ≡ inr (Some value)"
+      },
+      {
+       "kind": "ensures",
+       "label": "waiter",
+       "text": "self.old ≡ inl result"
+      }
+     ]
+    },
+    {
+     "fn": "subscribe",
+     "file": "src/output.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "pending",
+       "text": "elim self.old [ inl _ ↦ ⊤ | inr _ ↦ ⊥ ]"
+      },
+      {
+       "kind": "ensures",
+       "label": "subscribed",
+       "text": "self.new ≡ inl waiter"
+      }
+     ]
+    },
+    {
+     "fn": "take",
+     "file": "src/output.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "done",
+       "text": "elim self.old [ inl _ ↦ ⊥ | inr _ ↦ ⊤ ]"
+      },
+      {
+       "kind": "ensures",
+       "label": "received",
+       "text": "self.old ≡ inr result"
+      },
+      {
+       "kind": "ensures",
+       "label": "consumed",
+       "text": "self.new ≡ inr None"
       }
      ]
     },
@@ -185783,9 +186173,43 @@
      "partial": true,
      "clauses": [
       {
+       "kind": "ensures",
+       "label": "completed",
+       "text": "(v : _) → result ≡ Ok v → specs.Completed F-Future F-Drop future v"
+      },
+      {
+       "kind": "ensures",
+       "label": "canceled",
+       "text": "(e : _) → result ≡ Err e → F-Drop.dropped future"
+      },
+      {
        "kind": "requires",
        "label": "ready",
        "text": "specs.SafeAt F-Future F-Drop future future"
+      }
+     ]
+    },
+    {
+     "fn": "metrics",
+     "file": "src/runtime.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "configured",
+       "text": "result.workers ≡ self.now.core.workers"
+      }
+     ]
+    },
+    {
+     "fn": "new",
+     "file": "src/runtime.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "configuration",
+       "text": "(rt : _) → result ≡ Ok rt → (rt.core.workers ≡ workers) × (length rt.workers ≡ workers) × (rt.core.depth ≡ 256)"
       }
      ]
     },
@@ -185837,6 +186261,89 @@
        "kind": "requires",
        "label": "output",
        "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+      }
+     ]
+    },
+    {
+     "fn": "spawn_tracked",
+     "file": "src/runtime.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "ready",
+       "text": "specs.SafeAt F-Future F-Drop future future"
+      },
+      {
+       "kind": "requires",
+       "label": "output",
+       "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+      },
+      {
+       "kind": "ensures",
+       "label": "origin",
+       "text": "(handle : _) → result ≡ Ok handle → handle.completion.state.first.source ≡ future"
+      }
+     ]
+    },
+    {
+     "fn": "spawn_tracked",
+     "file": "src/runtime.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "ready",
+       "text": "specs.SafeAt F-Future F-Drop future future"
+      },
+      {
+       "kind": "requires",
+       "label": "output",
+       "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+      },
+      {
+       "kind": "ensures",
+       "label": "origin",
+       "text": "(handle : _) → result ≡ Ok handle → handle.completion.state.first.source ≡ future"
+      }
+     ]
+    },
+    {
+     "fn": "spawn_tracked",
+     "file": "src/runtime.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "ready",
+       "text": "specs.SafeAt F-Future F-Drop future future"
+      },
+      {
+       "kind": "requires",
+       "label": "output",
+       "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+      },
+      {
+       "kind": "ensures",
+       "label": "origin",
+       "text": "(handle : _) → result ≡ Ok handle → handle.completion.state.first.source ≡ future"
+      }
+     ]
+    },
+    {
+     "fn": "with_depth",
+     "file": "src/runtime.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "configuration",
+       "text": "(rt : _) → result ≡ Ok rt → (rt.core.workers ≡ workers) × (length rt.workers ≡ workers) × (rt.core.depth ≡ depth)"
+      },
+      {
+       "kind": "ensures",
+       "label": "bounds",
+       "text": "(rt : _) → result ≡ Ok rt → (0 < workers) × (workers ≤ 256) × (2 ≤ depth) × (depth ≤ 32768)"
       }
      ]
     },
@@ -185847,6 +186354,12 @@
      "clauses": [
       {
        "kind": "ensures",
+       "label": "discarded",
+       "text": "(f : F) → self.old ≡ Some f → F-Drop.dropped f"
+      },
+      {
+       "kind": "ensures",
+       "label": "done",
        "text": "self.new ≡ None"
       }
      ]
@@ -185877,6 +186390,11 @@
       },
       {
        "kind": "ensures",
+       "label": "initialized",
+       "text": "(result.left ≡ Some left) × (result.right ≡ Some right) × (result.first.output ≡ None) × (result.second.output ≡ None)"
+      },
+      {
+       "kind": "ensures",
        "label": "left_live",
        "text": "specs.Active A-Future A-Drop result.left"
       },
@@ -185884,6 +186402,16 @@
        "kind": "ensures",
        "label": "right_live",
        "text": "specs.Active B-Future B-Drop result.right"
+      },
+      {
+       "kind": "ensures",
+       "label": "left_pending",
+       "text": "specs.Branch A-Future A-Drop result.left None result.left None"
+      },
+      {
+       "kind": "ensures",
+       "label": "right_pending",
+       "text": "specs.Branch B-Future B-Drop result.right None result.right None"
       }
      ]
     },
@@ -185904,6 +186432,11 @@
       {
        "kind": "ensures",
        "text": "result ≡ false → self.now ≡ None"
+      },
+      {
+       "kind": "ensures",
+       "label": "running",
+       "text": "result ≡ true → self.now ≡ None → ⊥"
       }
      ]
     },
@@ -185912,6 +186445,31 @@
      "file": "src/task.rt",
      "partial": true,
      "clauses": [
+      {
+       "kind": "ensures",
+       "label": "pending_at",
+       "text": "(s : F) → specs.Polling F-Future s self.old → result ≡ Poll.Pending → specs.Polling F-Future s self.new"
+      },
+      {
+       "kind": "ensures",
+       "label": "completed",
+       "text": "(s : F) → specs.Polling F-Future s self.old → (v : _) → result ≡ Poll.Ready v → specs.Completed F-Future F-Drop s v"
+      },
+      {
+       "kind": "ensures",
+       "label": "witness",
+       "text": "(v : _) → result ≡ Poll.Ready v → (s : F) × specs.Completed F-Future F-Drop s v"
+      },
+      {
+       "kind": "ensures",
+       "label": "suspended",
+       "text": "result ≡ Poll.Pending → self.new ≡ None → self.old ≡ None"
+      },
+      {
+       "kind": "ensures",
+       "label": "inactive",
+       "text": "self.old ≡ None → (result ≡ Poll.Pending) × (self.new ≡ None)"
+      },
       {
        "kind": "ensures",
        "label": "next",
@@ -185940,6 +186498,11 @@
       },
       {
        "kind": "ensures",
+       "label": "initialized",
+       "text": "(result.left ≡ Some left) × (result.right ≡ Some right)"
+      },
+      {
+       "kind": "ensures",
        "label": "left_live",
        "text": "specs.Active A-Future A-Drop result.left"
       },
@@ -185947,6 +186510,28 @@
        "kind": "ensures",
        "label": "right_live",
        "text": "specs.Active B-Future B-Drop result.right"
+      },
+      {
+       "kind": "ensures",
+       "label": "left_pending",
+       "text": "specs.Running A-Future result.left result.left"
+      },
+      {
+       "kind": "ensures",
+       "label": "right_pending",
+       "text": "specs.Running B-Future result.right result.right"
+      }
+     ]
+    },
+    {
+     "fn": "interval",
+     "file": "src/time.rt",
+     "partial": true,
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "step",
+       "text": "(it : _) → result ≡ Ok it → (it.period ≡ period) × (0 < specs.nanos period)"
       }
      ]
     },
@@ -185961,43 +186546,46 @@
       },
       {
        "kind": "ensures",
+       "label": "initial",
+       "text": "result.future ≡ Some future"
+      },
+      {
+       "kind": "ensures",
+       "label": "live",
        "text": "specs.Active F-Future F-Drop result.future"
       }
      ]
     },
     {
-     "fn": "spawn_std",
-     "file": "src/runtime/standard.rt",
+     "fn": "copy_result",
+     "file": "src/driver/operation.rt",
      "partial": true,
      "clauses": [
       {
-       "kind": "requires",
-       "label": "output",
-       "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+       "kind": "ensures",
+       "label": "valid",
+       "text": "(v : ℤ) → result ≡ Ok v → pos 0 ≤ℤ v"
       }
      ]
     },
     {
-     "fn": "spawn_std",
-     "file": "src/runtime/standard.rt",
-     "partial": true,
+     "fn": "into_buffer",
+     "file": "src/driver/operation.rt",
      "clauses": [
       {
        "kind": "requires",
-       "label": "output",
-       "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
-      }
-     ]
-    },
-    {
-     "fn": "spawn_std",
-     "file": "src/runtime/standard.rt",
-     "partial": true,
-     "clauses": [
+       "label": "fresh",
+       "text": "self.registration ≡ None"
+      },
       {
        "kind": "requires",
-       "label": "output",
-       "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+       "label": "empty",
+       "text": "self.transfer.output ≡ None"
+      },
+      {
+       "kind": "ensures",
+       "label": "retained",
+       "text": "(result.registration ≡ None) × (result.transfer.output ≡ Some output)"
       }
      ]
     }
@@ -186005,7 +186593,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T07:00:47Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T12:21:52Z#38b58031"
   },
   "po1onius-rattle-release": {
    "tier": "not-applicable",
@@ -196605,6 +197193,46 @@
     {
      "module": "rattle_datalog",
      "path": "crates/rattle-datalog"
+    },
+    {
+     "module": "rattle_securitytxt",
+     "path": "crates/rattle-securitytxt"
+    },
+    {
+     "module": "rattle_stomp",
+     "path": "crates/rattle-stomp"
+    },
+    {
+     "module": "rattle_sha2",
+     "path": "crates/rattle-sha2"
+    },
+    {
+     "module": "rattle_ccm",
+     "path": "crates/rattle-ccm"
+    },
+    {
+     "module": "rattle_cid",
+     "path": "crates/rattle-cid"
+    },
+    {
+     "module": "rattle_qoi",
+     "path": "crates/rattle-qoi"
+    },
+    {
+     "module": "rattle_sexp",
+     "path": "crates/rattle-sexp"
+    },
+    {
+     "module": "rattle_kalman",
+     "path": "crates/rattle-kalman"
+    },
+    {
+     "module": "rattle_hungarian",
+     "path": "crates/rattle-hungarian"
+    },
+    {
+     "module": "rattle_wavelet",
+     "path": "crates/rattle-wavelet"
     }
    ],
    "mount_paths": {},
@@ -196617,8 +197245,8 @@
    "contracts": [],
    "cli_build": null,
    "tier": "antt-proved",
-   "ref": "v2.5.0",
-   "source": "a6:tag:v2.5.0@0eea676c38c947313320ed03e368a9676e5f5cc4#f074da99"
+   "ref": "v2.6.0",
+   "source": "a6:tag:v2.6.0@3775d04337fbca0bad8e1c943ed8c3f464d3fe70#f074da99"
   },
   "praxisgrove-rattle-stun": {
    "rt_files": 1,
@@ -198680,7 +199308,7 @@
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T09:04:40Z#6a4cef8f"
+   "source": "a6:branch:main@2026-12-25T10:29:25Z#6a4cef8f"
   },
   "psiloceyeben-rattle-compiler": {
    "tier": "not-applicable",
@@ -198884,7 +199512,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "arm64-macos",
-   "source": "a6:branch:arm64-macos@2026-12-25T08:06:33Z#44136fa3"
+   "source": "a6:branch:arm64-macos@2026-12-25T10:43:46Z#44136fa3"
   },
   "qcaine13-rattle-post": {
    "tier": "not-applicable",
@@ -200234,7 +200862,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T13:39:41Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T10:38:46Z#44136fa3"
   },
   "rattle-foundation-containers": {
    "tier": "not-applicable",
@@ -202962,9 +203590,9 @@
    "source": "a6:tag:v0.1.0@933d46e75f3851f197e30b625b3deb1a45673a26#9c60bed6"
   },
   "rattlebell-fundamentals": {
-   "rt_files": 532,
+   "rt_files": 533,
    "rs_dialect_files": 0,
-   "antt_files": 528,
+   "antt_files": 577,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -202983,12 +203611,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 1089,
+   "contract_clauses": 1125,
    "partial_fns": 9,
    "holes": 0,
    "label_style": null,
    "pub_fns": 1398,
-   "pub_fns_specified": 536,
+   "pub_fns_specified": 550,
    "contracts": [
     {
      "fn": "encrypt",
@@ -203306,7 +203934,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T06:15:03Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T12:26:04Z#38b58031"
   },
   "rattlebell-homebrew-rattlebell": {
    "tier": "not-applicable",
@@ -203408,10 +204036,10 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T22:33:14Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T10:04:03Z#44136fa3"
   },
   "rattlebell-rattlevel": {
-   "rt_files": 906,
+   "rt_files": 919,
    "rs_dialect_files": 0,
    "antt_files": 13,
    "bazel_files": 0,
@@ -203436,16 +204064,16 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 2643,
+   "pub_fns": 2667,
    "pub_fns_specified": 0,
    "contracts": [],
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:26:48Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T12:11:02Z#38b58031"
   },
   "rattlebell-sqlite": {
-   "rt_files": 622,
+   "rt_files": 623,
    "rs_dialect_files": 0,
    "antt_files": 1,
    "bazel_files": 0,
@@ -203470,13 +204098,13 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 2377,
+   "pub_fns": 2380,
    "pub_fns_specified": 0,
    "contracts": [],
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:55:22Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T12:08:51Z#38b58031"
   },
   "rattlefive-dev-rattlefive": {
    "tier": "not-applicable",
@@ -203578,7 +204206,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:26:35Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:31:52Z#44136fa3"
   },
   "rattlelang-rattleup": {
    "tier": "not-applicable",
@@ -204087,7 +204715,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T01:03:08Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T10:57:08Z#44136fa3"
   },
   "rattlerack-rack": {
    "tier": "not-applicable",
@@ -204155,7 +204783,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "rattlerack",
-   "source": "a6:branch:rattlerack@2026-12-25T04:26:24Z#44136fa3"
+   "source": "a6:branch:rattlerack@2026-12-25T10:16:58Z#44136fa3"
   },
   "rattlerun-rattle-run": {
    "tier": "not-applicable",
@@ -211703,7 +212331,7 @@
    "source": "a6:tag:v0.2.0@7277129833b935d9ad3145978fb15d86c6ba3297#2d40a69b"
   },
   "rois1995-cfd-rattle": {
-   "rt_files": 20,
+   "rt_files": 23,
    "rs_dialect_files": 0,
    "antt_files": 29,
    "bazel_files": 10,
@@ -211720,12 +212348,15 @@
     "//burgers1d:burgers1d",
     "//euler1d/solver:euler1d_solver",
     "//euler1d/solver:euler1d_solver.bad_array",
+    "//euler1d/solver:euler1d_solver.bad_balance",
     "//euler1d/solver:euler1d_solver.bad_bound",
+    "//euler1d/solver:euler1d_solver.bad_cfl",
     "//euler1d/solver:euler1d_solver.bad_domain",
     "//euler1d/solver:euler1d_solver.bad_face",
     "//euler1d/solver:euler1d_solver.bad_face_bound",
     "//euler1d/solver:euler1d_solver.bad_flux",
     "//euler1d/solver:euler1d_solver.bad_flux_bound",
+    "//euler1d/solver:euler1d_solver.bad_step_bound",
     "//euler1d/solver:euler1d_solver.bad_unchecked",
     "//euler1d/solver:euler1d_solver.bad_wave_bound",
     "//euler1d/sound_speed:sound_speed_smoke",
@@ -211749,12 +212380,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 377,
+   "contract_clauses": 476,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 242,
-   "pub_fns_specified": 242,
+   "pub_fns": 308,
+   "pub_fns_specified": 308,
    "contracts": [
     {
      "fn": "physical_flux_f64",
@@ -212112,7 +212743,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:02:07Z#b4acfd13"
+   "source": "a6:branch:main@2026-12-25T12:12:35Z#b4acfd13"
   },
   "romansklenar-advent-of-code-2026": {
    "tier": "not-applicable",
@@ -212214,7 +212845,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "arm64-verified",
-   "source": "a6:branch:arm64-verified@2026-12-25T09:30:06Z#44136fa3"
+   "source": "a6:branch:arm64-verified@2026-12-25T12:30:50Z#44136fa3"
   },
   "rudycelekli-rattle-lang": {
    "tier": "not-applicable",
@@ -217106,7 +217737,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:31:18Z#38b58031"
+   "source": "a6:branch:main@2026-12-25T10:09:15Z#38b58031"
   },
   "saintgo7-rust-vs-rattle": {
    "tier": "not-applicable",
@@ -217176,12 +217807,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 511,
+   "contract_clauses": 634,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 224,
-   "pub_fns_specified": 210,
+   "pub_fns": 279,
+   "pub_fns_specified": 262,
    "contracts": [
     {
      "fn": "adaptive_bounds_u16",
@@ -217189,7 +217820,7 @@
      "clauses": [
       {
        "kind": "ensures",
-       "text": "(result.0 ≤ 4294967296) × (result.1 ≤ 4294967296) × (result.2 ≤ 8589934592) × (result.3 ≤ 8589934592)"
+       "text": "(result.0 ≤ 4294967296) × (result.1 ≤ 4294967296) × (result.2 ≤ 8589934592) × (result.3 ≤ 8589934592) × (result.0 ≤ result.1) × (result.2 ≤ result.3)"
       }
      ]
     },
@@ -217204,6 +217835,16 @@
      ]
     },
     {
+     "fn": "adaptive_classify_u16",
+     "file": "metrics/src/lib.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "(result ≤ 2) × (q ≤ p → result ≡ 0)"
+      }
+     ]
+    },
+    {
      "fn": "adaptive_nms_f64",
      "file": "metrics/src/lib.rt",
      "clauses": [
@@ -217213,7 +217854,7 @@
       },
       {
        "kind": "ensures",
-       "text": "result.0 ≤ n"
+       "text": "(result.0 ≤ n) × (result.2 ≤ result.1) × (length out_ids.new ≡ n) × specs.AdaptiveKept scores.now out_ids.new n minimum result.0"
       }
      ]
     },
@@ -217532,22 +218173,12 @@
        "text": "result ≡ specs.eligible a.now b.now p q"
       }
      ]
-    },
-    {
-     "fn": "from_rect",
-     "file": "tracker/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(0 < init_var_p) × (init_var_p ≤ 100000000) × (0 < init_var_v) × (init_var_v ≤ 100000000)"
-      }
-     ]
     }
    ],
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:08:15Z#10e5a409"
+   "source": "a6:branch:main@2026-12-25T12:23:15Z#10e5a409"
   },
   "salimovartem-rattle-gitcall-proofs": {
    "tier": "not-applicable",
@@ -221524,7 +222155,7 @@
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:27:55Z#3962db71"
+   "source": "a6:branch:main@2026-12-25T12:02:48Z#3962db71"
   },
   "shubhs650-struct-solver-rattle": {
    "rt_files": 287,
@@ -226231,6 +226862,9 @@
    "mounts": [],
    "module_deps": [
     {
+     "module": "gazelle"
+    },
+    {
      "module": "rules_go"
     }
    ],
@@ -226245,7 +226879,7 @@
    "cli_build": null,
    "tier": "memory-safe",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:13:15Z#67885b4a"
+   "source": "a6:branch:main@2026-12-25T12:21:17Z#67885b4a"
   },
   "swetlana-ai-the-perfect-liar": {
    "rt_files": 1,
@@ -226305,9 +226939,9 @@
    "source": "a6:branch:main@2026-12-19T19:24:26Z#0fa97912"
   },
   "swmmbobswmm6-swmm5-xsect-rattle": {
-   "rt_files": 1,
+   "rt_files": 2,
    "rs_dialect_files": 0,
-   "antt_files": 7,
+   "antt_files": 13,
    "bazel_files": 1,
    "has_specs": true,
    "has_proofs": true,
@@ -226338,16 +226972,16 @@
     "RattleIeee": "../../rattle/rattle/logic/semantics/ieee",
     "RattleIntegers": "../../rattle/rattle/logic/semantics/integers"
    },
-   "contract_clauses": 31,
+   "contract_clauses": 38,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 7,
-   "pub_fns_specified": 7,
+   "pub_fns": 9,
+   "pub_fns_specified": 9,
    "contracts": [
     {
      "fn": "circ_area_of_depth",
-     "file": "rattle/src/lib.rt",
+     "file": "draft/lib.rt",
      "clauses": [
       {
        "kind": "requires",
@@ -226356,7 +226990,7 @@
       {
        "kind": "ensures",
        "label": "value",
-       "text": "result ≡ specs.area_of_depth types.A_CIRC y y_full a_full"
+       "text": "result ≡ specs.area_of_depth specs.a_circ y y_full a_full"
       },
       {
        "kind": "ensures",
@@ -226367,7 +227001,7 @@
     },
     {
      "fn": "circ_ycrit",
-     "file": "rattle/src/lib.rt",
+     "file": "draft/lib.rt",
      "clauses": [
       {
        "kind": "requires",
@@ -226382,7 +227016,7 @@
     },
     {
      "fn": "circ_ycrit_guarded",
-     "file": "rattle/src/lib.rt",
+     "file": "draft/lib.rt",
      "clauses": [
       {
        "kind": "requires",
@@ -226392,6 +227026,105 @@
        "kind": "ensures",
        "label": "value",
        "text": "result ≡ specs.circ_ycrit specs.cap_guarded y_full a_full w_max q y_est"
+      }
+     ]
+    },
+    {
+     "fn": "lookup",
+     "file": "draft/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "domain",
+       "text": "specs.InDomain x"
+      },
+      {
+       "kind": "requires",
+       "label": "table_ok",
+       "text": "specs.ModerateTable table.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "value",
+       "text": "result ≡ specs.lookup table.now x"
+      },
+      {
+       "kind": "ensures",
+       "label": "not_nan",
+       "text": "specs.NotNan result"
+      }
+     ]
+    },
+    {
+     "fn": "lookup_guarded",
+     "file": "draft/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "table_ok",
+       "text": "specs.ModerateTable table.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "value",
+       "text": "result ≡ specs.lookup_guarded table.now x"
+      },
+      {
+       "kind": "ensures",
+       "label": "not_nan",
+       "text": "specs.NotNan result"
+      }
+     ]
+    },
+    {
+     "fn": "tabular_dsda",
+     "file": "draft/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "args",
+       "text": "specs.DsdaArgs a_full s_full a"
+      },
+      {
+       "kind": "requires",
+       "label": "table_ok",
+       "text": "specs.ModerateTable table.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "value",
+       "text": "result ≡ specs.tabular_dsda table.now a_full s_full a"
+      },
+      {
+       "kind": "ensures",
+       "label": "not_nan",
+       "text": "specs.NotNan result"
+      }
+     ]
+    },
+    {
+     "fn": "tabular_dsda_guarded",
+     "file": "draft/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "label": "shape",
+       "text": "specs.DsdaShape a_full s_full"
+      },
+      {
+       "kind": "requires",
+       "label": "table_ok",
+       "text": "specs.ModerateTable table.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "value",
+       "text": "result ≡ specs.tabular_dsda_guarded table.now a_full s_full a"
+      },
+      {
+       "kind": "ensures",
+       "label": "not_nan",
+       "text": "specs.NotNan result"
       }
      ]
     },
@@ -226441,64 +227174,12 @@
        "text": "specs.NotNan result"
       }
      ]
-    },
-    {
-     "fn": "tabular_dsda",
-     "file": "rattle/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "label": "args",
-       "text": "specs.DsdaArgs a_full s_full a"
-      },
-      {
-       "kind": "requires",
-       "label": "table_ok",
-       "text": "specs.ModerateTable table.now"
-      },
-      {
-       "kind": "ensures",
-       "label": "value",
-       "text": "result ≡ specs.tabular_dsda table.now a_full s_full a"
-      },
-      {
-       "kind": "ensures",
-       "label": "not_nan",
-       "text": "specs.NotNan result"
-      }
-     ]
-    },
-    {
-     "fn": "tabular_dsda_guarded",
-     "file": "rattle/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "label": "shape",
-       "text": "specs.DsdaShape a_full s_full"
-      },
-      {
-       "kind": "requires",
-       "label": "table_ok",
-       "text": "specs.ModerateTable table.now"
-      },
-      {
-       "kind": "ensures",
-       "label": "value",
-       "text": "result ≡ specs.tabular_dsda_guarded table.now a_full s_full a"
-      },
-      {
-       "kind": "ensures",
-       "label": "not_nan",
-       "text": "specs.NotNan result"
-      }
-     ]
     }
    ],
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T15:28:40Z#a42a0c86"
+   "source": "a6:branch:main@2026-12-25T10:29:21Z#a42a0c86"
   },
   "swordintel-xsave-avx2-shim": {
    "tier": "not-applicable",
@@ -226736,7 +227417,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:55:25Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T11:49:19Z#44136fa3"
   },
   "tann2019-coil": {
    "rt_files": 2,
@@ -228778,7 +229459,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T08:58:48Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T11:49:40Z#44136fa3"
   },
   "the-despicable-antt-sandbox": {
    "tier": "not-applicable",
@@ -228851,7 +229532,7 @@
   "thegoat-cipher-rattle-idea": {
    "rt_files": 4,
    "rs_dialect_files": 0,
-   "antt_files": 42,
+   "antt_files": 45,
    "bazel_files": 0,
    "has_specs": false,
    "has_proofs": false,
@@ -228916,7 +229597,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T21:16:36Z#3d6bfc14"
+   "source": "a6:branch:main@2026-12-25T12:31:18Z#3d6bfc14"
   },
   "thetradoor-rattle-contract-review": {
    "rt_files": 1,
@@ -229056,7 +229737,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:08:05Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:14:44Z#44136fa3"
   },
   "thomasparas-qoi": {
    "rt_files": 6,
@@ -234038,9 +234719,9 @@
    "source": "a6:branch:main@2026-12-25T03:40:31Z#44136fa3"
   },
   "velobyteai-evolve-llm": {
-   "rt_files": 602,
+   "rt_files": 610,
    "rs_dialect_files": 0,
-   "antt_files": 2883,
+   "antt_files": 2911,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -234059,12 +234740,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 8209,
+   "contract_clauses": 8275,
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 820,
-   "pub_fns_specified": 779,
+   "pub_fns": 849,
+   "pub_fns_specified": 794,
    "contracts": [
     {
      "fn": "open_all",
@@ -234424,7 +235105,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T09:09:27Z#44136fa3"
+   "source": "a6:branch:main@2026-12-25T12:18:45Z#44136fa3"
   },
   "velofy-fastdive": {
    "rt_files": 19,
@@ -236713,8 +237394,8 @@
    "contracts": [],
    "cli_build": null,
    "label_style": null,
-   "ref": "v0.6.7",
-   "source": "a6:tag:v0.6.7@f278bd1fc971687be4c1218ae3dc0ab0a2fe14a7#44136fa3"
+   "ref": "v0.6.9",
+   "source": "a6:tag:v0.6.9@0ce5bbe0d9fd66b35bd1ba24618e1f04cc8ba182#44136fa3"
   },
   "wurly200a-rattle-demos": {
    "tier": "not-applicable",

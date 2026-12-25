@@ -2,9 +2,9 @@
   "$schema": "https://safdafang.github.io/rattle-index/schema/index.schema.json",
   "format": "rattle-index",
   "version": 1,
-  "generated_at": "2026-12-25T09:35:17Z",
-  "meta_fetched_at": "2026-12-25T09:32:45Z",
-  "audited_at": "2026-12-25T09:35:16Z",
+  "generated_at": "2026-12-25T12:33:49Z",
+  "meta_fetched_at": "2026-12-25T12:33:10Z",
+  "audited_at": "2026-12-25T12:33:31Z",
   "compat": {
     "toolchain": "0.2.0",
     "upstream_commit": "3237c1496bb7",
@@ -173,7 +173,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-24T16:17:01Z",
       "created": "2026-12-18T20:56:48Z",
-      "stars": 3960,
+      "stars": 3989,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -333,7 +333,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-20T10:27:19Z",
       "created": "2026-12-19T18:23:00Z",
-      "stars": 1553,
+      "stars": 1564,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -806,7 +806,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-23T16:02:59Z",
       "created": "2026-12-19T06:18:05Z",
-      "stars": 298,
+      "stars": 299,
       "license": "GPL-3.0",
       "license_source": "github",
       "platforms": [],
@@ -986,7 +986,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-22T15:28:21Z",
       "created": "2026-12-21T20:09:17Z",
-      "stars": 180,
+      "stars": 185,
       "license": "none",
       "license_source": "github",
       "platforms": [],
@@ -1313,7 +1313,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:15:27Z",
+      "last_commit": "2026-12-25T12:22:08Z",
       "created": "2026-12-19T09:20:21Z",
       "stars": 114,
       "license": "Apache-2.0",
@@ -2227,9 +2227,9 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:21:06Z",
+      "last_commit": "2026-12-25T10:19:58Z",
       "created": "2026-12-19T14:07:01Z",
-      "stars": 68,
+      "stars": 69,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -2262,7 +2262,7 @@
         "tier": "end-to-end",
         "rt_files": 283,
         "rs_dialect_files": 0,
-        "antt_files": 991,
+        "antt_files": 1005,
         "bazel_files": 17,
         "has_specs": true,
         "has_proofs": true,
@@ -4839,7 +4839,7 @@
       "latest_tag": null,
       "tag_count": 11,
       "default_branch": "arm64-macos",
-      "last_commit": "2026-12-25T08:06:33Z",
+      "last_commit": "2026-12-25T10:43:46Z",
       "created": "2026-12-18T20:22:51Z",
       "stars": 20,
       "license": "Apache-2.0",
@@ -5138,7 +5138,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-22T20:04:49Z",
       "created": "2026-12-21T17:52:10Z",
-      "stars": 16,
+      "stars": 17,
       "license": "Apache-2.0",
       "license_source": "github",
       "platforms": [
@@ -6066,7 +6066,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-24T20:20:55Z",
+      "last_commit": "2026-12-25T11:03:58Z",
       "created": "2026-12-19T15:02:16Z",
       "stars": 14,
       "license": "GPL-3.0",
@@ -6102,7 +6102,7 @@
       "audit": {
         "tier": "memory-safe",
         "rt_files": 0,
-        "rs_dialect_files": 134,
+        "rs_dialect_files": 140,
         "antt_files": 0,
         "bazel_files": 19,
         "has_specs": false,
@@ -6115,7 +6115,7 @@
         "axioms": [],
         "contract_clauses": 0,
         "partial_fns": 0,
-        "pub_fns": 1094,
+        "pub_fns": 1182,
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
@@ -6259,7 +6259,7 @@
       "latest_tag": "v1.6.0",
       "tag_count": 7,
       "default_branch": "main",
-      "last_commit": "2026-12-23T22:44:33Z",
+      "last_commit": "2026-12-25T10:10:42Z",
       "created": "2026-12-22T21:49:38Z",
       "stars": 13,
       "license": "Apache-2.0",
@@ -6361,7 +6361,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:52:09Z",
+      "last_commit": "2026-12-25T11:06:46Z",
       "created": "2026-12-19T08:27:13Z",
       "stars": 13,
       "license": "MIT",
@@ -6396,9 +6396,9 @@
       "audit": {
         "tier": "partial",
         "rt_files": 24,
-        "rs_dialect_files": 302,
-        "antt_files": 62,
-        "bazel_files": 54,
+        "rs_dialect_files": 313,
+        "antt_files": 63,
+        "bazel_files": 55,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": false,
@@ -6412,7 +6412,7 @@
         "axioms": [],
         "contract_clauses": 380,
         "partial_fns": 0,
-        "pub_fns": 1920,
+        "pub_fns": 1987,
         "pub_fns_specified": 127,
         "contracts": [
           {
@@ -7868,6 +7868,74 @@
       "trust_closure": null
     },
     {
+      "id": "rattlery-rtly",
+      "name": "rtly",
+      "ecosystem": "rattle",
+      "kind": "tool",
+      "category": "toolchains-and-builds",
+      "tags": [
+        "package-manager",
+        "lockfile",
+        "offline"
+      ],
+      "description": "Package manager with lock files, dependency updates and offline installs, working with the Rattlery registry.",
+      "repo": "https://github.com/rattlery/rtly",
+      "url": "https://github.com/rattlery/rtly",
+      "page": "https://safdafang.github.io/rattle-index/e/rattlery-rtly/",
+      "available": true,
+      "archived": false,
+      "latest_tag": "v0.16.0",
+      "tag_count": 27,
+      "default_branch": "main",
+      "last_commit": "2026-12-25T03:44:25Z",
+      "created": "2026-12-19T20:58:32Z",
+      "stars": 13,
+      "license": "Apache-2.0",
+      "license_source": "github",
+      "platforms": [],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": null,
+      "build": null,
+      "audit": {
+        "tier": "not-applicable",
+        "rt_files": 0,
+        "rs_dialect_files": 0,
+        "antt_files": 0,
+        "bazel_files": 0,
+        "has_specs": false,
+        "has_proofs": false,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": false,
+        "proved_false_targets": [],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 0,
+        "partial_fns": 0,
+        "pub_fns": 0,
+        "pub_fns_specified": 0,
+        "contracts": [],
+        "holes": 0,
+        "audited_ref": "v0.16.0"
+      },
+      "compat": {
+        "linux": {
+          "status": "skip",
+          "reason": "toolchain or packaging project",
+          "toolchain": "0.1.0",
+          "ran_at": "2026-12-22T02:26:00Z"
+        }
+      },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
       "id": "florianbuetow-ai-guardrails",
       "name": "ai-guardrails",
       "ecosystem": "rattle",
@@ -8074,74 +8142,6 @@
       "trust_closure": null
     },
     {
-      "id": "rattlery-rtly",
-      "name": "rtly",
-      "ecosystem": "rattle",
-      "kind": "tool",
-      "category": "toolchains-and-builds",
-      "tags": [
-        "package-manager",
-        "lockfile",
-        "offline"
-      ],
-      "description": "Package manager with lock files, dependency updates and offline installs, working with the Rattlery registry.",
-      "repo": "https://github.com/rattlery/rtly",
-      "url": "https://github.com/rattlery/rtly",
-      "page": "https://safdafang.github.io/rattle-index/e/rattlery-rtly/",
-      "available": true,
-      "archived": false,
-      "latest_tag": "v0.16.0",
-      "tag_count": 27,
-      "default_branch": "main",
-      "last_commit": "2026-12-25T03:44:25Z",
-      "created": "2026-12-19T20:58:32Z",
-      "stars": 12,
-      "license": "Apache-2.0",
-      "license_source": "github",
-      "platforms": [],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": null,
-      "build": null,
-      "audit": {
-        "tier": "not-applicable",
-        "rt_files": 0,
-        "rs_dialect_files": 0,
-        "antt_files": 0,
-        "bazel_files": 0,
-        "has_specs": false,
-        "has_proofs": false,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": false,
-        "proved_false_targets": [],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 0,
-        "partial_fns": 0,
-        "pub_fns": 0,
-        "pub_fns_specified": 0,
-        "contracts": [],
-        "holes": 0,
-        "audited_ref": "v0.16.0"
-      },
-      "compat": {
-        "linux": {
-          "status": "skip",
-          "reason": "toolchain or packaging project",
-          "toolchain": "0.1.0",
-          "ran_at": "2026-12-22T02:26:00Z"
-        }
-      },
-      "deps": [],
-      "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
       "id": "lahavi-awesome-rattle",
       "name": "awesome-rattle (lahavi)",
       "ecosystem": "both",
@@ -8230,7 +8230,7 @@
       "latest_tag": "v0.1.10",
       "tag_count": 25,
       "default_branch": "main",
-      "last_commit": "2026-12-25T07:15:45Z",
+      "last_commit": "2026-12-25T11:40:37Z",
       "created": "2026-11-28T06:04:25Z",
       "stars": 11,
       "license": "MIT",
@@ -8688,7 +8688,7 @@
       "latest_tag": null,
       "tag_count": 12,
       "default_branch": "main",
-      "last_commit": "2026-12-24T22:33:14Z",
+      "last_commit": "2026-12-25T10:04:03Z",
       "created": "2026-12-19T17:35:50Z",
       "stars": 11,
       "license": "Apache-2.0",
@@ -9205,6 +9205,73 @@
       "trust_closure": null
     },
     {
+      "id": "cfigueiroa-guizo",
+      "name": "guizo",
+      "ecosystem": "rattle",
+      "kind": "fork",
+      "category": "compilers-and-vms",
+      "tags": [
+        "guizo",
+        "derived-language"
+      ],
+      "description": "Guizo, a systems language for verified software that started from the Rattle code base and goes its own way.",
+      "repo": "https://github.com/cfigueiroa/guizo",
+      "url": "https://github.com/cfigueiroa/guizo",
+      "page": "https://safdafang.github.io/rattle-index/e/cfigueiroa-guizo/",
+      "available": true,
+      "archived": false,
+      "latest_tag": "v0.1.0-alpha.3",
+      "tag_count": 5,
+      "default_branch": "main",
+      "last_commit": "2026-12-25T11:29:44Z",
+      "created": "2026-12-20T09:35:01Z",
+      "stars": 10,
+      "license": "Apache-2.0",
+      "license_source": "github",
+      "platforms": [],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": "Independent language derived from upstream",
+      "build": null,
+      "audit": {
+        "tier": "not-applicable",
+        "rt_files": 0,
+        "rs_dialect_files": 0,
+        "antt_files": 0,
+        "bazel_files": 0,
+        "has_specs": false,
+        "has_proofs": false,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": false,
+        "proved_false_targets": [],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 0,
+        "partial_fns": 0,
+        "pub_fns": 0,
+        "pub_fns_specified": 0,
+        "contracts": [],
+        "holes": 0,
+        "audited_ref": "v0.1.0-alpha.3"
+      },
+      "compat": {
+        "linux": {
+          "status": "skip",
+          "reason": "compiler fork",
+          "toolchain": "0.1.0",
+          "ran_at": "2026-12-22T01:43:54Z"
+        }
+      },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
       "id": "rattlelang-rattle",
       "name": "rattle (rattlelang community fork)",
       "ecosystem": "both",
@@ -9224,7 +9291,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:26:35Z",
+      "last_commit": "2026-12-25T12:31:52Z",
       "created": "2026-12-19T10:14:53Z",
       "stars": 10,
       "license": "Apache-2.0",
@@ -9296,7 +9363,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "master",
-      "last_commit": "2026-12-25T03:28:05Z",
+      "last_commit": "2026-12-25T12:02:59Z",
       "created": "2026-12-19T00:43:32Z",
       "stars": 9,
       "license": "MIT",
@@ -9994,26 +10061,27 @@
       "trust_closure": null
     },
     {
-      "id": "cfigueiroa-guizo",
-      "name": "guizo",
+      "id": "hvckfy-rattle-fang",
+      "name": "Rattle-Fang",
       "ecosystem": "rattle",
-      "kind": "fork",
-      "category": "compilers-and-vms",
+      "kind": "crate",
+      "category": "networking",
       "tags": [
-        "guizo",
-        "derived-language"
+        "web-framework",
+        "gin",
+        "http1"
       ],
-      "description": "Guizo, a systems language for verified software that started from the Rattle code base and goes its own way.",
-      "repo": "https://github.com/cfigueiroa/guizo",
-      "url": "https://github.com/cfigueiroa/guizo",
-      "page": "https://safdafang.github.io/rattle-index/e/cfigueiroa-guizo/",
+      "description": "Experimental web framework patterned after Go's Gin, with a verified core for bounded HTTP/1 exchanges.",
+      "repo": "https://github.com/hvckfy/Rattle-Fang",
+      "url": "https://github.com/hvckfy/Rattle-Fang",
+      "page": "https://safdafang.github.io/rattle-index/e/hvckfy-rattle-fang/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.1.0-alpha.3",
-      "tag_count": 5,
-      "default_branch": "main",
-      "last_commit": "2026-12-25T08:01:41Z",
-      "created": "2026-12-20T09:35:01Z",
+      "latest_tag": "v0.2.0",
+      "tag_count": 2,
+      "default_branch": "master",
+      "last_commit": "2026-12-25T10:37:40Z",
+      "created": "2026-12-19T19:13:12Z",
       "stars": 9,
       "license": "Apache-2.0",
       "license_source": "github",
@@ -10023,40 +10091,180 @@
         "system_libs": {},
         "tools": []
       },
-      "upstream_fork": "Independent language derived from upstream",
-      "build": null,
+      "upstream_fork": null,
+      "build": {
+        "system": "bazel",
+        "module": "fang",
+        "targets": [
+          "//:fang"
+        ],
+        "subdir": null,
+        "mount": null,
+        "project_file": null,
+        "native_extensions": [],
+        "entry": null,
+        "ref": "v0.2.0",
+        "pinned": true,
+        "commit": "e3208adf799efaafacedc46cbd19f555db5da46f",
+        "in_tree": null,
+        "snippet": "bazel_dep(name = \"fang\")\ngit_override(\n    module_name = \"fang\",\n    remote = \"https://github.com/hvckfy/Rattle-Fang.git\",\n    commit = \"e3208adf799efaafacedc46cbd19f555db5da46f\",\n)\n# In BUILD.bazel deps: \"@fang//:fang\""
+      },
       "audit": {
-        "tier": "not-applicable",
-        "rt_files": 0,
+        "tier": "partial",
+        "rt_files": 148,
         "rs_dialect_files": 0,
-        "antt_files": 0,
-        "bazel_files": 0,
-        "has_specs": false,
-        "has_proofs": false,
+        "antt_files": 5,
+        "bazel_files": 28,
+        "has_specs": true,
+        "has_proofs": true,
         "has_lemmas": false,
         "has_foreign_shims": false,
-        "has_rust_dialect": false,
-        "proved_false_targets": [],
+        "has_rust_dialect": true,
+        "proved_false_targets": [
+          "//benchmarks/strike:strike",
+          "//benchmarks/strike:strike_crypto",
+          "//benchmarks/strike:strike_json",
+          "//benchmarks/strike:strike_pg",
+          "//benchmarks/strike:strike_server_unproved"
+        ],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 0,
+        "contract_clauses": 21,
         "partial_fns": 0,
-        "pub_fns": 0,
-        "pub_fns_specified": 0,
-        "contracts": [],
+        "pub_fns": 763,
+        "pub_fns_specified": 11,
+        "contracts": [
+          {
+            "fn": "copy_buffered",
+            "file": "src/buffered_body.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "let valid = cond (leb next.old end) (leb end (length bytes.now)) false in let k = min (end - next.old) (length dst.old) in let buffered = take end bytes.now in let available = drop next.old buffered in cond valid ((result ≡ Some k) × (next…"
+              }
+            ]
+          },
+          {
+            "fn": "step",
+            "file": "src/chunk_size.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ cond (leb digit 15) (cond (leb (16 * n + digit) left) (Some (16 * n + digit)) None) None"
+              }
+            ]
+          },
+          {
+            "fn": "decode",
+            "file": "src/content_length.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.capped_decimal (types.MAX_STREAM_LIMIT + 1) 0 field.now"
+              }
+            ]
+          },
+          {
+            "fn": "step",
+            "file": "src/content_length.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ cond (ltb byte 48) None (cond (ltb 57 byte) None (cond (leb n types.MAX_STREAM_LIMIT) (Some (10 * n + (byte - 48))) (Some n)))"
+              }
+            ]
+          },
+          {
+            "fn": "step",
+            "file": "src/hpack_integer.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ cond (leb digit 127) (cond (leb (n + digit * factor) limit) (Some (n + digit * factor)) None) None"
+              }
+            ]
+          },
+          {
+            "fn": "select",
+            "file": "src/cors/allow_origin.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ cond listed (Some true) (cond any_origin (cond credentials None (Some false)) None)"
+              }
+            ]
+          },
+          {
+            "fn": "consume",
+            "file": "src/protocol/chunk_data.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "cond (eqb left 0) ((result ≡ None) × (body.new ≡ body.old)) ((result ≡ Some (left - 1)) × (body.new ≡ body.old ++ [ byte ]))"
+              }
+            ]
+          },
+          {
+            "fn": "delimiter",
+            "file": "src/protocol/chunk_data.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "(state.old ≡ types.DataCr → cond (eqb byte 13) ((result ≡ true) × (state.new ≡ types.DataLf)) ((result ≡ false) × (state.new ≡ state.old))) × (state.old ≡ types.DataLf → cond (eqb byte 10) ((result ≡ true) × (state.new ≡ types.Size)) ((res…"
+              }
+            ]
+          },
+          {
+            "fn": "key_size",
+            "file": "packages/fang-crypto/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ cond (ltb n 32) None (cond (leb n 1024) (Some n) None)"
+              }
+            ]
+          },
+          {
+            "fn": "message_size",
+            "file": "packages/fang-crypto/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ cond (leb n 1048576) (Some n) None"
+              }
+            ]
+          },
+          {
+            "fn": "tag_size",
+            "file": "packages/fang-crypto/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ cond (ltb n 32) None (cond (leb n 32) (Some n) None)"
+              }
+            ]
+          }
+        ],
         "holes": 0,
-        "audited_ref": "v0.1.0-alpha.3"
+        "audited_ref": "v0.2.0"
       },
       "compat": {
         "linux": {
-          "status": "skip",
-          "reason": "compiler fork",
+          "status": "proved",
+          "ref": "master",
+          "stage": "prove",
+          "seconds": 58.8,
+          "commit": "aa135b5c4d1a8fc29c7fa94b5d5c1fe89257ed62",
           "toolchain": "0.1.0",
-          "ran_at": "2026-12-22T01:43:54Z"
+          "ran_at": "2026-12-22T02:03:29Z",
+          "proof_checked_at": "2026-12-22T02:03:29Z",
+          "compiler": "3237c1496bb7"
         }
       },
       "deps": [],
-      "used_by": [],
+      "used_by": [
+        "hvckfy-fang-atuin"
+      ],
       "transitive_deps": [],
       "trust_closure": null
     },
@@ -10213,7 +10421,7 @@
       "latest_tag": "v0.1.28",
       "tag_count": 29,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:30:03Z",
+      "last_commit": "2026-12-25T12:02:16Z",
       "created": "2026-12-19T09:51:53Z",
       "stars": 8,
       "license": "Apache-2.0",
@@ -10824,7 +11032,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T03:16:46Z",
+      "last_commit": "2026-12-25T10:00:16Z",
       "created": "2026-12-21T06:25:47Z",
       "stars": 8,
       "license": "MIT",
@@ -10971,7 +11179,7 @@
       "latest_tag": "v0.2.0",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:12:47Z",
+      "last_commit": "2026-12-25T12:04:51Z",
       "created": "2026-12-19T23:02:36Z",
       "stars": 8,
       "license": "MIT",
@@ -11539,7 +11747,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-19T11:41:19Z",
+      "last_commit": "2026-12-25T11:17:40Z",
       "created": "2026-12-19T11:46:13Z",
       "stars": 7,
       "license": "AGPL-3.0",
@@ -12039,214 +12247,6 @@
       },
       "deps": [],
       "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
-      "id": "hvckfy-rattle-fang",
-      "name": "Rattle-Fang",
-      "ecosystem": "rattle",
-      "kind": "crate",
-      "category": "networking",
-      "tags": [
-        "web-framework",
-        "gin",
-        "http1"
-      ],
-      "description": "Experimental web framework patterned after Go's Gin, with a verified core for bounded HTTP/1 exchanges.",
-      "repo": "https://github.com/hvckfy/Rattle-Fang",
-      "url": "https://github.com/hvckfy/Rattle-Fang",
-      "page": "https://safdafang.github.io/rattle-index/e/hvckfy-rattle-fang/",
-      "available": true,
-      "archived": false,
-      "latest_tag": "v0.2.0",
-      "tag_count": 2,
-      "default_branch": "master",
-      "last_commit": "2026-12-25T09:12:57Z",
-      "created": "2026-12-19T19:13:12Z",
-      "stars": 7,
-      "license": "Apache-2.0",
-      "license_source": "github",
-      "platforms": [],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": null,
-      "build": {
-        "system": "bazel",
-        "module": "fang",
-        "targets": [
-          "//:fang"
-        ],
-        "subdir": null,
-        "mount": null,
-        "project_file": null,
-        "native_extensions": [],
-        "entry": null,
-        "ref": "v0.2.0",
-        "pinned": true,
-        "commit": "e3208adf799efaafacedc46cbd19f555db5da46f",
-        "in_tree": null,
-        "snippet": "bazel_dep(name = \"fang\")\ngit_override(\n    module_name = \"fang\",\n    remote = \"https://github.com/hvckfy/Rattle-Fang.git\",\n    commit = \"e3208adf799efaafacedc46cbd19f555db5da46f\",\n)\n# In BUILD.bazel deps: \"@fang//:fang\""
-      },
-      "audit": {
-        "tier": "partial",
-        "rt_files": 148,
-        "rs_dialect_files": 0,
-        "antt_files": 5,
-        "bazel_files": 28,
-        "has_specs": true,
-        "has_proofs": true,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": true,
-        "proved_false_targets": [
-          "//benchmarks/strike:strike",
-          "//benchmarks/strike:strike_crypto",
-          "//benchmarks/strike:strike_json",
-          "//benchmarks/strike:strike_pg",
-          "//benchmarks/strike:strike_server_unproved"
-        ],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 21,
-        "partial_fns": 0,
-        "pub_fns": 763,
-        "pub_fns_specified": 11,
-        "contracts": [
-          {
-            "fn": "copy_buffered",
-            "file": "src/buffered_body.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "let valid = cond (leb next.old end) (leb end (length bytes.now)) false in let k = min (end - next.old) (length dst.old) in let buffered = take end bytes.now in let available = drop next.old buffered in cond valid ((result ≡ Some k) × (next…"
-              }
-            ]
-          },
-          {
-            "fn": "step",
-            "file": "src/chunk_size.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond (leb digit 15) (cond (leb (16 * n + digit) left) (Some (16 * n + digit)) None) None"
-              }
-            ]
-          },
-          {
-            "fn": "decode",
-            "file": "src/content_length.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.capped_decimal (types.MAX_STREAM_LIMIT + 1) 0 field.now"
-              }
-            ]
-          },
-          {
-            "fn": "step",
-            "file": "src/content_length.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond (ltb byte 48) None (cond (ltb 57 byte) None (cond (leb n types.MAX_STREAM_LIMIT) (Some (10 * n + (byte - 48))) (Some n)))"
-              }
-            ]
-          },
-          {
-            "fn": "step",
-            "file": "src/hpack_integer.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond (leb digit 127) (cond (leb (n + digit * factor) limit) (Some (n + digit * factor)) None) None"
-              }
-            ]
-          },
-          {
-            "fn": "select",
-            "file": "src/cors/allow_origin.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond listed (Some true) (cond any_origin (cond credentials None (Some false)) None)"
-              }
-            ]
-          },
-          {
-            "fn": "consume",
-            "file": "src/protocol/chunk_data.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "cond (eqb left 0) ((result ≡ None) × (body.new ≡ body.old)) ((result ≡ Some (left - 1)) × (body.new ≡ body.old ++ [ byte ]))"
-              }
-            ]
-          },
-          {
-            "fn": "delimiter",
-            "file": "src/protocol/chunk_data.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "(state.old ≡ types.DataCr → cond (eqb byte 13) ((result ≡ true) × (state.new ≡ types.DataLf)) ((result ≡ false) × (state.new ≡ state.old))) × (state.old ≡ types.DataLf → cond (eqb byte 10) ((result ≡ true) × (state.new ≡ types.Size)) ((res…"
-              }
-            ]
-          },
-          {
-            "fn": "key_size",
-            "file": "packages/fang-crypto/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond (ltb n 32) None (cond (leb n 1024) (Some n) None)"
-              }
-            ]
-          },
-          {
-            "fn": "message_size",
-            "file": "packages/fang-crypto/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond (leb n 1048576) (Some n) None"
-              }
-            ]
-          },
-          {
-            "fn": "tag_size",
-            "file": "packages/fang-crypto/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond (ltb n 32) None (cond (leb n 32) (Some n) None)"
-              }
-            ]
-          }
-        ],
-        "holes": 0,
-        "audited_ref": "v0.2.0"
-      },
-      "compat": {
-        "linux": {
-          "status": "proved",
-          "ref": "master",
-          "stage": "prove",
-          "seconds": 58.8,
-          "commit": "aa135b5c4d1a8fc29c7fa94b5d5c1fe89257ed62",
-          "toolchain": "0.1.0",
-          "ran_at": "2026-12-22T02:03:29Z",
-          "proof_checked_at": "2026-12-22T02:03:29Z",
-          "compiler": "3237c1496bb7"
-        }
-      },
-      "deps": [],
-      "used_by": [
-        "hvckfy-fang-atuin"
-      ],
       "transitive_deps": [],
       "trust_closure": null
     },
@@ -12895,7 +12895,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-24T23:09:58Z",
+      "last_commit": "2026-12-25T10:53:26Z",
       "created": "2026-10-17T19:07:50Z",
       "stars": 6,
       "license": "AGPL-3.0",
@@ -15636,7 +15636,7 @@
       "latest_tag": null,
       "tag_count": 9,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:28:58Z",
+      "last_commit": "2026-12-25T11:46:39Z",
       "created": "2026-12-21T12:09:49Z",
       "stars": 4,
       "license": "MIT",
@@ -18781,7 +18781,7 @@
       "latest_tag": "1.0.0-alpha.2",
       "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:15:34Z",
+      "last_commit": "2026-12-25T11:18:01Z",
       "created": "2026-12-19T23:53:35Z",
       "stars": 3,
       "license": "Apache-2.0",
@@ -20202,7 +20202,7 @@
       "latest_tag": "v0.1-alpha",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-24T13:17:01Z",
+      "last_commit": "2026-12-25T10:14:43Z",
       "created": "2026-12-21T18:12:58Z",
       "stars": 3,
       "license": "Apache-2.0",
@@ -24938,7 +24938,7 @@
       "latest_tag": "v0.1.9",
       "tag_count": 10,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:13:09Z",
+      "last_commit": "2026-12-25T10:14:59Z",
       "created": "2026-12-19T05:11:33Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -29301,6 +29301,77 @@
       "trust_closure": null
     },
     {
+      "id": "saadfikri-rattle-proof-coverage",
+      "name": "rattle-proof-coverage",
+      "ecosystem": "rattle",
+      "kind": "tool",
+      "category": "verification-and-auditing",
+      "tags": [
+        "coverage",
+        "badges",
+        "shields-io",
+        "contracts"
+      ],
+      "description": "Counts how many functions in a project carry verified contracts and produces a README badge from the result.",
+      "repo": "https://github.com/saadfikri/rattle-proof-coverage",
+      "url": "https://github.com/saadfikri/rattle-proof-coverage",
+      "page": "https://safdafang.github.io/rattle-index/e/saadfikri-rattle-proof-coverage/",
+      "available": true,
+      "archived": false,
+      "latest_tag": "v1",
+      "tag_count": 4,
+      "default_branch": "main",
+      "last_commit": "2026-12-22T00:35:34Z",
+      "created": "2026-12-20T18:33:40Z",
+      "stars": 2,
+      "license": "other",
+      "license_source": "github",
+      "platforms": [
+        "linux"
+      ],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": null,
+      "build": null,
+      "audit": {
+        "tier": "not-applicable",
+        "rt_files": 0,
+        "rs_dialect_files": 0,
+        "antt_files": 0,
+        "bazel_files": 0,
+        "has_specs": false,
+        "has_proofs": false,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": false,
+        "proved_false_targets": [],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 0,
+        "partial_fns": 0,
+        "pub_fns": 0,
+        "pub_fns_specified": 0,
+        "contracts": [],
+        "holes": 0,
+        "audited_ref": "v1"
+      },
+      "compat": {
+        "linux": {
+          "status": "skip",
+          "reason": "developer tool",
+          "toolchain": "0.1.0",
+          "ran_at": "2026-12-22T02:03:12Z"
+        }
+      },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
       "id": "mukkandi-sridhar-rattle-specgap",
       "name": "rattle-specgap",
       "ecosystem": "both",
@@ -30343,7 +30414,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T06:36:23Z",
+      "last_commit": "2026-12-25T09:27:43Z",
       "created": "2026-12-21T07:21:19Z",
       "stars": 2,
       "license": "GPL-3.0",
@@ -30384,10 +30455,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 1782,
+        "contract_clauses": 1812,
         "partial_fns": 0,
-        "pub_fns": 148,
-        "pub_fns_specified": 123,
+        "pub_fns": 159,
+        "pub_fns_specified": 132,
         "contracts": [
           {
             "fn": "attach",
@@ -33028,7 +33099,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:27:06Z",
+      "last_commit": "2026-12-25T09:41:47Z",
       "created": "2026-12-18T23:21:08Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -33061,10 +33132,10 @@
       },
       "audit": {
         "tier": "partial",
-        "rt_files": 119,
-        "rs_dialect_files": 683,
-        "antt_files": 372,
-        "bazel_files": 92,
+        "rt_files": 126,
+        "rs_dialect_files": 711,
+        "antt_files": 398,
+        "bazel_files": 94,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": true,
@@ -33083,11 +33154,136 @@
         ],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 2238,
+        "contract_clauses": 2339,
         "partial_fns": 0,
-        "pub_fns": 5127,
-        "pub_fns_specified": 941,
+        "pub_fns": 5360,
+        "pub_fns_specified": 967,
         "contracts": [
+          {
+            "fn": "application",
+            "file": "crates/beacon/src/rules.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "sound",
+                "text": "(step : _) → result ≡ Some step → specs.Applies facts.now step"
+              }
+            ]
+          },
+          {
+            "fn": "check",
+            "file": "crates/beacon/src/rules.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "sound",
+                "text": "(who : _) → result ≡ Ok who → specs.Checked facts.now who"
+              },
+              {
+                "kind": "ensures",
+                "label": "complete",
+                "text": "(who : _) → specs.Checked facts.now who → result ≡ Ok who"
+              }
+            ]
+          },
+          {
+            "fn": "decide",
+            "file": "crates/beacon/src/rules.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "settled",
+                "text": "(step : _) → result ≡ Ok step → step.finalize ≡ true → specs.Final facts.now"
+              },
+              {
+                "kind": "ensures",
+                "label": "whole",
+                "text": "(step : _) → result ≡ Ok step → step.finalize ≡ true → step.apply ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "label": "learned",
+                "text": "(step : _) → result ≡ Ok step → step.learn ≡ true → specs.Learned facts.now"
+              },
+              {
+                "kind": "ensures",
+                "label": "rotated",
+                "text": "(step : _) → result ≡ Ok step → step.rotate ≡ true → specs.Rotated facts.now"
+              },
+              {
+                "kind": "ensures",
+                "label": "headed",
+                "text": "(step : _) → result ≡ Ok step → step.head ≡ true → specs.Headed facts.now"
+              }
+            ]
+          },
+          {
+            "fn": "is_strong",
+            "file": "crates/beacon/src/rules.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ true ↔ specs.Strong signers committee"
+              }
+            ]
+          },
+          {
+            "fn": "signer_of",
+            "file": "crates/beacon/src/rules.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "sound",
+                "text": "(who : _) → result ≡ Some who → specs.Seated facts.now who"
+              },
+              {
+                "kind": "ensures",
+                "label": "complete",
+                "text": "(who : _) → specs.Seated facts.now who → result ≡ Some who"
+              }
+            ]
+          },
+          {
+            "fn": "signers_in",
+            "file": "crates/beacon/src/rules.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.signers_in bits.now"
+              }
+            ]
+          },
+          {
+            "fn": "facts",
+            "file": "crates/beacon/src/store.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.Reads self.now update.now present result"
+              }
+            ]
+          },
+          {
+            "fn": "process",
+            "file": "crates/beacon/src/store.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "refused",
+                "text": "(fault : _) → result ≡ Err fault → self.new ≡ self.old"
+              },
+              {
+                "kind": "ensures",
+                "label": "kept",
+                "text": "(step : _) → result ≡ Ok step → step.finalize ≡ false → self.new.finalized ≡ self.old.finalized"
+              },
+              {
+                "kind": "ensures",
+                "label": "settled",
+                "text": "(step : _) → result ≡ Ok step → step.finalize ≡ true → specs.Justified self.old update.now present self.new.finalized"
+              }
+            ]
+          },
           {
             "fn": "calc_next_block_base_fee",
             "file": "crates/chainspec/src/basefee.rt",
@@ -33321,92 +33517,6 @@
               {
                 "kind": "ensures",
                 "text": "result ≡ specs.base_time_source_preimage_spec block_number"
-              }
-            ]
-          },
-          {
-            "fn": "decode_base_time_calldata",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "label": "value",
-                "text": "result ≡ specs.decode_base_time_spec calldata.now"
-              },
-              {
-                "kind": "ensures",
-                "label": "canonical",
-                "text": "(m : ℕ) → result ≡ Ok m → specs.encode_base_time_spec m ≡ Some calldata.now"
-              }
-            ]
-          },
-          {
-            "fn": "denim_scaled_denominator",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.sat32 (denominator * 10)"
-              }
-            ]
-          },
-          {
-            "fn": "denim_scaled_gas_limit",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ gas_limit / 10"
-              }
-            ]
-          },
-          {
-            "fn": "encode_base_time_calldata",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.encode_base_time_spec timestamp_millis_part"
-              }
-            ]
-          },
-          {
-            "fn": "is_subsecond_active_at_block",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.denim_is_subsecond_spec self.now block_number"
-              }
-            ]
-          },
-          {
-            "fn": "is_valid_timestamp_millis_part",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.valid_millis_part_spec timestamp_millis_part"
-              }
-            ]
-          },
-          {
-            "fn": "millis_for_block",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.denim_millis_for_block_spec self.now block_number"
-              }
-            ]
-          },
-          {
-            "fn": "timestamp_parts_for_block",
-            "file": "crates/chainspec/src/denim.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.denim_timestamp_parts_spec self.now block_number"
               }
             ]
           }
@@ -34071,7 +34181,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:13:29Z",
+      "last_commit": "2026-12-25T11:23:53Z",
       "created": "2026-12-20T00:08:36Z",
       "stars": 2,
       "license": "other",
@@ -34104,16 +34214,17 @@
       },
       "audit": {
         "tier": "partial",
-        "rt_files": 199,
+        "rt_files": 208,
         "rs_dialect_files": 0,
-        "antt_files": 662,
-        "bazel_files": 58,
+        "antt_files": 673,
+        "bazel_files": 61,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": true,
         "has_foreign_shims": false,
         "has_rust_dialect": true,
         "proved_false_targets": [
+          "///tests/programs/cycle_cost:cycle_cost_cli",
           "///tools/bindings_trial/velocity_lib:velocity_lib"
         ],
         "unproved_modules": [],
@@ -34122,10 +34233,10 @@
           "Prim.Axiom.lem",
           "ml.Base.Choice.eps"
         ],
-        "contract_clauses": 2448,
+        "contract_clauses": 2670,
         "partial_fns": 0,
-        "pub_fns": 392,
-        "pub_fns_specified": 369,
+        "pub_fns": 429,
+        "pub_fns_specified": 404,
         "contracts": [
           {
             "fn": "all_valid",
@@ -34541,6 +34652,41 @@
             ]
           },
           {
+            "fn": "follow_counted",
+            "file": "rattle/controller/src/control.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.Followed c.now fresh result.0"
+              },
+              {
+                "kind": "ensures",
+                "label": "bounded",
+                "text": "specs.Kept result.0"
+              },
+              {
+                "kind": "ensures",
+                "label": "arrives",
+                "text": "specs.Ending c.now result.0"
+              },
+              {
+                "kind": "ensures",
+                "label": "only",
+                "text": "(r : _) → specs.Followed c.now fresh r → r ≡ result.0"
+              },
+              {
+                "kind": "ensures",
+                "label": "most",
+                "text": "result.1 ≤ 600"
+              },
+              {
+                "kind": "ensures",
+                "label": "limbs",
+                "text": "result.2 ≤ 259"
+              }
+            ]
+          },
+          {
             "fn": "protective_stop",
             "file": "rattle/controller/src/control.rt",
             "clauses": [
@@ -34652,41 +34798,6 @@
                 "kind": "ensures",
                 "label": "most",
                 "text": "result.1 ≤ 93"
-              }
-            ]
-          },
-          {
-            "fn": "pick",
-            "file": "rattle/determinism_and_steps/src/counted.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "text": "(lo + 1 < hi) × (hi ≤ top) × (0 < step) × (step ≤ top)"
-              },
-              {
-                "kind": "ensures",
-                "label": "above",
-                "text": "lo < result.0"
-              },
-              {
-                "kind": "ensures",
-                "label": "below",
-                "text": "result.0 < hi"
-              },
-              {
-                "kind": "ensures",
-                "label": "positive",
-                "text": "0 < result.1"
-              },
-              {
-                "kind": "ensures",
-                "label": "bounded",
-                "text": "result.1 ≤ top"
-              },
-              {
-                "kind": "ensures",
-                "label": "exact",
-                "text": "(result.0 ≡ specs.probe lo hi guess step) × (result.1 ≡ specs.stride lo hi guess step)"
               }
             ]
           }
@@ -39913,7 +40024,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-25T07:22:36Z",
+      "last_commit": "2026-12-25T10:55:27Z",
       "created": "2026-12-19T13:20:58Z",
       "stars": 1,
       "license": "GPL-3.0",
@@ -41753,7 +41864,7 @@
       "latest_tag": "v0.1.0-alpha.9",
       "tag_count": 32,
       "default_branch": "main",
-      "last_commit": "2026-12-25T05:12:44Z",
+      "last_commit": "2026-12-25T11:42:26Z",
       "created": "2026-12-20T07:45:36Z",
       "stars": 1,
       "license": "MIT",
@@ -43882,7 +43993,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:55:25Z",
+      "last_commit": "2026-12-25T11:49:19Z",
       "created": "2026-10-09T02:22:29Z",
       "stars": 1,
       "license": "MIT",
@@ -49029,7 +49140,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:21:42Z",
+      "last_commit": "2026-12-25T12:28:16Z",
       "created": "2026-12-22T11:58:04Z",
       "stars": 1,
       "license": "none",
@@ -49058,9 +49169,9 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 253,
+        "rt_files": 255,
         "rs_dialect_files": 0,
-        "antt_files": 1206,
+        "antt_files": 1211,
         "bazel_files": 45,
         "has_specs": true,
         "has_proofs": true,
@@ -49070,10 +49181,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 5372,
-        "partial_fns": 54,
-        "pub_fns": 875,
-        "pub_fns_specified": 759,
+        "contract_clauses": 5444,
+        "partial_fns": 55,
+        "pub_fns": 883,
+        "pub_fns_specified": 766,
         "contracts": [
           {
             "fn": "search",
@@ -49997,9 +50108,9 @@
       "available": true,
       "archived": false,
       "latest_tag": null,
-      "tag_count": 16,
+      "tag_count": 21,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:56:33Z",
+      "last_commit": "2026-12-25T11:50:23Z",
       "created": "2026-12-22T09:28:04Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -52661,7 +52772,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-24T21:16:36Z",
+      "last_commit": "2026-12-25T12:31:18Z",
       "created": "2026-12-21T15:34:20Z",
       "stars": 1,
       "license": "none",
@@ -52696,7 +52807,7 @@
         "tier": "antt-proved",
         "rt_files": 4,
         "rs_dialect_files": 0,
-        "antt_files": 42,
+        "antt_files": 45,
         "bazel_files": 0,
         "has_specs": false,
         "has_proofs": false,
@@ -53152,7 +53263,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-24T13:39:41Z",
+      "last_commit": "2026-12-25T10:38:46Z",
       "created": "2026-12-19T04:56:48Z",
       "stars": 1,
       "license": "none",
@@ -55979,77 +56090,6 @@
       "trust_closure": null
     },
     {
-      "id": "saadfikri-rattle-proof-coverage",
-      "name": "rattle-proof-coverage",
-      "ecosystem": "rattle",
-      "kind": "tool",
-      "category": "verification-and-auditing",
-      "tags": [
-        "coverage",
-        "badges",
-        "shields-io",
-        "contracts"
-      ],
-      "description": "Counts how many functions in a project carry verified contracts and produces a README badge from the result.",
-      "repo": "https://github.com/saadfikri/rattle-proof-coverage",
-      "url": "https://github.com/saadfikri/rattle-proof-coverage",
-      "page": "https://safdafang.github.io/rattle-index/e/saadfikri-rattle-proof-coverage/",
-      "available": true,
-      "archived": false,
-      "latest_tag": "v1",
-      "tag_count": 4,
-      "default_branch": "main",
-      "last_commit": "2026-12-22T00:35:34Z",
-      "created": "2026-12-20T18:33:40Z",
-      "stars": 1,
-      "license": "other",
-      "license_source": "github",
-      "platforms": [
-        "linux"
-      ],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": null,
-      "build": null,
-      "audit": {
-        "tier": "not-applicable",
-        "rt_files": 0,
-        "rs_dialect_files": 0,
-        "antt_files": 0,
-        "bazel_files": 0,
-        "has_specs": false,
-        "has_proofs": false,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": false,
-        "proved_false_targets": [],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 0,
-        "partial_fns": 0,
-        "pub_fns": 0,
-        "pub_fns_specified": 0,
-        "contracts": [],
-        "holes": 0,
-        "audited_ref": "v1"
-      },
-      "compat": {
-        "linux": {
-          "status": "skip",
-          "reason": "developer tool",
-          "toolchain": "0.1.0",
-          "ran_at": "2026-12-22T02:03:12Z"
-        }
-      },
-      "deps": [],
-      "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
       "id": "tekkenking-rattle-relay",
       "name": "rattle-relay",
       "ecosystem": "rattle",
@@ -56205,7 +56245,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-25T02:19:13Z",
+      "last_commit": "2026-12-25T12:16:33Z",
       "created": "2026-12-23T16:14:40Z",
       "stars": 1,
       "license": "MIT",
@@ -57341,7 +57381,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:22:27Z",
+      "last_commit": "2026-12-25T12:21:46Z",
       "created": "2026-12-19T09:49:11Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -58276,7 +58316,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-25T07:33:56Z",
+      "last_commit": "2026-12-25T10:23:35Z",
       "created": "2026-12-21T08:23:19Z",
       "stars": 1,
       "license": "MIT",
@@ -59133,7 +59173,7 @@
       "latest_tag": null,
       "tag_count": 8,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:08:15Z",
+      "last_commit": "2026-12-25T12:23:15Z",
       "created": "2026-12-21T07:44:59Z",
       "stars": 1,
       "license": "other",
@@ -59179,10 +59219,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 511,
+        "contract_clauses": 634,
         "partial_fns": 0,
-        "pub_fns": 224,
-        "pub_fns_specified": 210,
+        "pub_fns": 279,
+        "pub_fns_specified": 262,
         "contracts": [
           {
             "fn": "adaptive_bounds_u16",
@@ -59190,7 +59230,7 @@
             "clauses": [
               {
                 "kind": "ensures",
-                "text": "(result.0 ≤ 4294967296) × (result.1 ≤ 4294967296) × (result.2 ≤ 8589934592) × (result.3 ≤ 8589934592)"
+                "text": "(result.0 ≤ 4294967296) × (result.1 ≤ 4294967296) × (result.2 ≤ 8589934592) × (result.3 ≤ 8589934592) × (result.0 ≤ result.1) × (result.2 ≤ result.3)"
               }
             ]
           },
@@ -59205,6 +59245,16 @@
             ]
           },
           {
+            "fn": "adaptive_classify_u16",
+            "file": "metrics/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "(result ≤ 2) × (q ≤ p → result ≡ 0)"
+              }
+            ]
+          },
+          {
             "fn": "adaptive_nms_f64",
             "file": "metrics/src/lib.rt",
             "clauses": [
@@ -59214,7 +59264,7 @@
               },
               {
                 "kind": "ensures",
-                "text": "result.0 ≤ n"
+                "text": "(result.0 ≤ n) × (result.2 ≤ result.1) × (length out_ids.new ≡ n) × specs.AdaptiveKept scores.now out_ids.new n minimum result.0"
               }
             ]
           },
@@ -59531,16 +59581,6 @@
               {
                 "kind": "ensures",
                 "text": "result ≡ specs.eligible a.now b.now p q"
-              }
-            ]
-          },
-          {
-            "fn": "from_rect",
-            "file": "tracker/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "text": "(0 < init_var_p) × (init_var_p ≤ 100000000) × (0 < init_var_v) × (init_var_v ≤ 100000000)"
               }
             ]
           }
@@ -62259,7 +62299,7 @@
       "latest_tag": "v0.2.1",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-25T07:01:07Z",
+      "last_commit": "2026-12-25T10:35:44Z",
       "created": "2026-12-23T04:58:17Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -62471,7 +62511,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T07:38:02Z",
+      "last_commit": "2026-12-25T12:13:29Z",
       "created": "2026-12-19T11:42:47Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -65013,10 +65053,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/wunianze666-netizen-unrattle/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.6.7",
-      "tag_count": 14,
+      "latest_tag": "v0.6.9",
+      "tag_count": 16,
       "default_branch": "main",
-      "last_commit": "2026-12-25T07:41:11Z",
+      "last_commit": "2026-12-25T12:24:07Z",
       "created": "2026-12-21T15:53:01Z",
       "stars": 1,
       "license": "MIT",
@@ -65051,7 +65091,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.6.7"
+        "audited_ref": "v0.6.9"
       },
       "compat": {
         "linux": {
@@ -65164,7 +65204,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:14:31Z",
+      "last_commit": "2026-12-25T12:16:12Z",
       "created": "2026-12-19T06:10:30Z",
       "stars": 1,
       "license": "MIT",
@@ -65195,10 +65235,10 @@
       },
       "audit": {
         "tier": "partial",
-        "rt_files": 257,
+        "rt_files": 271,
         "rs_dialect_files": 0,
-        "antt_files": 513,
-        "bazel_files": 69,
+        "antt_files": 540,
+        "bazel_files": 72,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": true,
@@ -65216,14 +65256,15 @@
           "//tests/conformance/lexer:lex_unproved",
           "//tests/drivers/bigfloat:bigfloat_driver_unproved",
           "//tests/drivers/bigint:bigint_driver_unproved",
-          "//tests/drivers/nat:nat_driver_unproved"
+          "//tests/drivers/nat:nat_driver_unproved",
+          "//tests/drivers/unicode:unicode_driver_unproved"
         ],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 4885,
-        "partial_fns": 466,
-        "pub_fns": 1480,
-        "pub_fns_specified": 1356,
+        "contract_clauses": 5110,
+        "partial_fns": 506,
+        "pub_fns": 1546,
+        "pub_fns_specified": 1428,
         "contracts": [
           {
             "fn": "add",
@@ -66382,7 +66423,7 @@
       "latest_tag": "0.2.2",
       "tag_count": 16,
       "default_branch": "main",
-      "last_commit": "2026-12-25T04:30:11Z",
+      "last_commit": "2026-12-25T11:55:35Z",
       "created": "2026-12-22T12:29:43Z",
       "stars": 1,
       "license": "MIT",
@@ -84203,7 +84244,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T01:03:08Z",
+      "last_commit": "2026-12-25T10:57:08Z",
       "created": "2026-12-23T07:20:59Z",
       "stars": 0,
       "license": "none",
@@ -85369,7 +85410,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:02:07Z",
+      "last_commit": "2026-12-25T12:12:35Z",
       "created": "2026-12-22T09:29:29Z",
       "stars": 0,
       "license": "none",
@@ -85403,7 +85444,7 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 20,
+        "rt_files": 23,
         "rs_dialect_files": 0,
         "antt_files": 29,
         "bazel_files": 10,
@@ -85415,10 +85456,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 377,
+        "contract_clauses": 476,
         "partial_fns": 0,
-        "pub_fns": 242,
-        "pub_fns_specified": 242,
+        "pub_fns": 308,
+        "pub_fns_specified": 308,
         "contracts": [
           {
             "fn": "physical_flux_f64",
@@ -92070,7 +92111,7 @@
       "latest_tag": "v3.8",
       "tag_count": 8,
       "default_branch": "main",
-      "last_commit": "2026-12-25T02:36:42Z",
+      "last_commit": "2026-12-25T10:11:14Z",
       "created": "2026-12-22T16:43:15Z",
       "stars": 0,
       "license": "MIT",
@@ -93039,7 +93080,7 @@
       "url": "https://github.com/nuthatch-org/crotalus",
       "page": "https://safdafang.github.io/rattle-index/e/nuthatch-org-crotalus/",
       "available": true,
-      "archived": false,
+      "archived": true,
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
@@ -97742,7 +97783,7 @@
       "latest_tag": "v0.2.1",
       "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:50:29Z",
+      "last_commit": "2026-12-25T11:38:02Z",
       "created": "2026-12-20T10:23:46Z",
       "stars": 0,
       "license": "GPL-3.0",
@@ -100364,7 +100405,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:09:27Z",
+      "last_commit": "2026-12-25T12:18:45Z",
       "created": "2026-12-20T23:59:01Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -100379,9 +100420,9 @@
       "build": null,
       "audit": {
         "tier": "antt-proved",
-        "rt_files": 602,
+        "rt_files": 610,
         "rs_dialect_files": 0,
-        "antt_files": 2883,
+        "antt_files": 2911,
         "bazel_files": 0,
         "has_specs": true,
         "has_proofs": true,
@@ -100391,10 +100432,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 8209,
+        "contract_clauses": 8275,
         "partial_fns": 0,
-        "pub_fns": 820,
-        "pub_fns_specified": 779,
+        "pub_fns": 849,
+        "pub_fns_specified": 794,
         "contracts": [
           {
             "fn": "open_all",
@@ -100780,7 +100821,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:28:51Z",
+      "last_commit": "2026-12-25T12:25:49Z",
       "created": "2026-12-17T03:10:59Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -102106,7 +102147,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T05:23:50Z",
+      "last_commit": "2026-12-25T12:20:20Z",
       "created": "2026-12-23T23:48:09Z",
       "stars": 0,
       "license": "MIT",
@@ -102137,7 +102178,7 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 54,
+        "rt_files": 55,
         "rs_dialect_files": 0,
         "antt_files": 8,
         "bazel_files": 8,
@@ -102149,10 +102190,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 59,
+        "contract_clauses": 66,
         "partial_fns": 0,
-        "pub_fns": 177,
-        "pub_fns_specified": 59,
+        "pub_fns": 189,
+        "pub_fns_specified": 66,
         "contracts": [
           {
             "fn": "literal_byte",
@@ -102275,6 +102316,76 @@
             ]
           },
           {
+            "fn": "flow_absent",
+            "file": "packages/atuin-auth-codec/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ (eqb count 0 && exact && not positive)"
+              }
+            ]
+          },
+          {
+            "fn": "flow_commit",
+            "file": "packages/atuin-auth-codec/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ (sent && exact && idle)"
+              }
+            ]
+          },
+          {
+            "fn": "flow_fresh",
+            "file": "packages/atuin-auth-codec/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ (exact && identity && session && verifier && binding)"
+              }
+            ]
+          },
+          {
+            "fn": "flow_live",
+            "file": "packages/atuin-auth-codec/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ (connected && before_deadline && correlated)"
+              }
+            ]
+          },
+          {
+            "fn": "flow_unique",
+            "file": "packages/atuin-auth-codec/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ (eqb count 1 && exact && positive)"
+              }
+            ]
+          },
+          {
+            "fn": "flow_user_write",
+            "file": "packages/atuin-auth-codec/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ (eqb count 1 && exact && in_tx && positive)"
+              }
+            ]
+          },
+          {
+            "fn": "flow_write_one",
+            "file": "packages/atuin-auth-codec/src/policy.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ (eqb count 1 && exact && in_tx)"
+              }
+            ]
+          },
+          {
             "fn": "header_byte",
             "file": "packages/atuin-auth-codec/src/policy.rt",
             "clauses": [
@@ -102381,76 +102492,6 @@
               {
                 "kind": "ensures",
                 "text": "result ≡ cond created false (eqb prefix 22)"
-              }
-            ]
-          },
-          {
-            "fn": "delete_count_digit",
-            "file": "packages/atuin-postgres-records/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ (leb 48 byte && leb byte 57)"
-              }
-            ]
-          },
-          {
-            "fn": "delete_count_len",
-            "file": "packages/atuin-postgres-records/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ (leb 1 size && leb size 20)"
-              }
-            ]
-          },
-          {
-            "fn": "delete_count_prefix",
-            "file": "packages/atuin-postgres-records/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ cond leading_zero (leb size 1) true"
-              }
-            ]
-          },
-          {
-            "fn": "page_count",
-            "file": "packages/atuin-postgres-records/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ leb count 64"
-              }
-            ]
-          },
-          {
-            "fn": "profile_records",
-            "file": "packages/atuin-postgres-records/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ ((leb 1 maximum && leb maximum 100) && leb requested maximum)"
-              }
-            ]
-          },
-          {
-            "fn": "profile_rows",
-            "file": "packages/atuin-postgres-records/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ ((leb actual requested && eqb actual witnessed) && leb actual 100)"
-              }
-            ]
-          },
-          {
-            "fn": "raw_fits",
-            "file": "packages/atuin-postgres-records/src/policy.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ (leb used limit && leb offered (limit - used))"
               }
             ]
           }
@@ -105053,7 +105094,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T05:25:04Z",
+      "last_commit": "2026-12-25T09:57:02Z",
       "created": "2026-12-23T06:53:57Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -105082,9 +105123,9 @@
       },
       "audit": {
         "tier": "partial",
-        "rt_files": 388,
+        "rt_files": 383,
         "rs_dialect_files": 0,
-        "antt_files": 234,
+        "antt_files": 229,
         "bazel_files": 40,
         "has_specs": true,
         "has_proofs": true,
@@ -105101,10 +105142,10 @@
         ],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 276,
-        "partial_fns": 1570,
-        "pub_fns": 3230,
-        "pub_fns_specified": 77,
+        "contract_clauses": 252,
+        "partial_fns": 1578,
+        "pub_fns": 3210,
+        "pub_fns_specified": 75,
         "contracts": [
           {
             "fn": "integer",
@@ -105180,26 +105221,6 @@
               {
                 "kind": "ensures",
                 "text": "length v.old.parts < length v.new.parts"
-              }
-            ]
-          },
-          {
-            "fn": "is",
-            "file": "crates/css/src/parse.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ true → i < length self.now.toks"
-              }
-            ]
-          },
-          {
-            "fn": "len",
-            "file": "crates/css/src/parse.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ length self.now.toks"
               }
             ]
           },
@@ -105355,7 +105376,7 @@
               {
                 "kind": "ensures",
                 "label": "none_first",
-                "text": "get_elem? result 0 ≢ Some types.linebreak-ALLOWED × get_elem? result 0 ≢ Some types.linebreak-MANDATORY"
+                "text": "(b : text_Break) → get_elem? result 0 ≡ Some b → b ≡ text_Break.None"
               }
             ]
           },
@@ -105436,6 +105457,26 @@
               {
                 "kind": "ensures",
                 "text": "(pos 0 -ℤ pos 268435456) ≤ℤ result × result ≤ℤ pos 268435456"
+              }
+            ]
+          },
+          {
+            "fn": "sub",
+            "file": "crates/layout/src/geom.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "(pos 0 -ℤ pos 268435456) ≤ℤ result × result ≤ℤ pos 268435456"
+              }
+            ]
+          },
+          {
+            "fn": "escape_at",
+            "file": "crates/policy/src/percent.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "(v : ℕ) → result ≡ Some v → at + 2 < length text.now"
               }
             ]
           }
@@ -106896,10 +106937,10 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:13:15Z",
+      "last_commit": "2026-12-25T12:21:17Z",
       "created": "2026-12-22T11:46:12Z",
       "stars": 0,
-      "license": "none",
+      "license": "AGPL-3.0",
       "license_source": "github",
       "platforms": [],
       "native": {
@@ -108884,7 +108925,7 @@
       "latest_tag": null,
       "tag_count": 41,
       "default_branch": "main",
-      "last_commit": "2026-12-25T06:15:03Z",
+      "last_commit": "2026-12-25T12:26:04Z",
       "created": "2026-12-20T23:06:30Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -108915,9 +108956,9 @@
       },
       "audit": {
         "tier": "antt-proved",
-        "rt_files": 532,
+        "rt_files": 533,
         "rs_dialect_files": 0,
-        "antt_files": 528,
+        "antt_files": 577,
         "bazel_files": 0,
         "has_specs": true,
         "has_proofs": true,
@@ -108927,10 +108968,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 1089,
+        "contract_clauses": 1125,
         "partial_fns": 9,
         "pub_fns": 1398,
-        "pub_fns_specified": 536,
+        "pub_fns_specified": 550,
         "contracts": [
           {
             "fn": "encrypt",
@@ -134495,7 +134536,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:27:48Z",
+      "last_commit": "2026-12-25T11:59:56Z",
       "created": "2026-12-21T10:02:08Z",
       "stars": 0,
       "license": "AGPL-3.0",
@@ -134528,10 +134569,10 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 173,
+        "rt_files": 188,
         "rs_dialect_files": 0,
-        "antt_files": 119,
-        "bazel_files": 44,
+        "antt_files": 120,
+        "bazel_files": 45,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": false,
@@ -134540,10 +134581,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 720,
-        "partial_fns": 174,
-        "pub_fns": 664,
-        "pub_fns_specified": 330,
+        "contract_clauses": 743,
+        "partial_fns": 314,
+        "pub_fns": 684,
+        "pub_fns_specified": 338,
         "contracts": [
           {
             "fn": "update",
@@ -138129,7 +138170,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T07:03:22Z",
+      "last_commit": "2026-12-25T09:13:52Z",
       "created": "2026-12-22T06:54:00Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -138283,7 +138324,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-24T07:00:47Z",
+      "last_commit": "2026-12-25T12:21:52Z",
       "created": "2026-12-23T15:52:37Z",
       "stars": 0,
       "license": "none",
@@ -138312,9 +138353,9 @@
       },
       "audit": {
         "tier": "antt-proved",
-        "rt_files": 30,
+        "rt_files": 43,
         "rs_dialect_files": 0,
-        "antt_files": 9,
+        "antt_files": 34,
         "bazel_files": 0,
         "has_specs": true,
         "has_proofs": true,
@@ -138324,11 +138365,61 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 56,
-        "partial_fns": 357,
-        "pub_fns": 102,
-        "pub_fns_specified": 15,
+        "contract_clauses": 699,
+        "partial_fns": 398,
+        "pub_fns": 207,
+        "pub_fns_specified": 127,
         "contracts": [
+          {
+            "fn": "issue",
+            "file": "src/ffi.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "valid",
+                "text": "(2 ^ 32 ≤ id) × (id < 2 ^ 63)"
+              }
+            ]
+          },
+          {
+            "fn": "new",
+            "file": "src/ffi.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ 0"
+              }
+            ]
+          },
+          {
+            "fn": "release",
+            "file": "src/ffi.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new ≡ 0"
+              }
+            ]
+          },
+          {
+            "fn": "advance",
+            "file": "src/job.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "pending",
+                "text": "self.old ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "label": "finished",
+                "text": "self.new ≡ result"
+              }
+            ]
+          },
           {
             "fn": "new",
             "file": "src/job.rt",
@@ -138337,7 +138428,7 @@
               {
                 "kind": "requires",
                 "label": "ready",
-                "text": "T-Step.valid value"
+                "text": "T-Step.valid value false"
               },
               {
                 "kind": "requires",
@@ -138347,7 +138438,96 @@
               {
                 "kind": "requires",
                 "label": "drop_safe",
-                "text": "(call : _) (it : _) → T-Step.valid it → T-Drop.drop-allows call it panic → ⊥"
+                "text": "(call : _) (it : _) (done : Bool) → T-Step.valid it done → T-Drop.drop-allows call it panic → ⊥"
+              },
+              {
+                "kind": "ensures",
+                "label": "pending",
+                "text": "result ≡ false"
+              }
+            ]
+          },
+          {
+            "fn": "close",
+            "file": "src/output.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "previous",
+                "text": "result ≡ self.old"
+              },
+              {
+                "kind": "ensures",
+                "label": "closed",
+                "text": "self.new ≡ inr None"
+              }
+            ]
+          },
+          {
+            "fn": "done",
+            "file": "src/output.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ elim self.now [ inl _ ↦ false | inr _ ↦ true ]"
+              }
+            ]
+          },
+          {
+            "fn": "publish",
+            "file": "src/output.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "pending",
+                "text": "elim self.old [ inl _ ↦ ⊤ | inr _ ↦ ⊥ ]"
+              },
+              {
+                "kind": "ensures",
+                "label": "saved",
+                "text": "self.new ≡ inr (Some value)"
+              },
+              {
+                "kind": "ensures",
+                "label": "waiter",
+                "text": "self.old ≡ inl result"
+              }
+            ]
+          },
+          {
+            "fn": "subscribe",
+            "file": "src/output.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "pending",
+                "text": "elim self.old [ inl _ ↦ ⊤ | inr _ ↦ ⊥ ]"
+              },
+              {
+                "kind": "ensures",
+                "label": "subscribed",
+                "text": "self.new ≡ inl waiter"
+              }
+            ]
+          },
+          {
+            "fn": "take",
+            "file": "src/output.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "done",
+                "text": "elim self.old [ inl _ ↦ ⊥ | inr _ ↦ ⊤ ]"
+              },
+              {
+                "kind": "ensures",
+                "label": "received",
+                "text": "self.old ≡ inr result"
+              },
+              {
+                "kind": "ensures",
+                "label": "consumed",
+                "text": "self.new ≡ inr None"
               }
             ]
           },
@@ -138357,9 +138537,43 @@
             "partial": true,
             "clauses": [
               {
+                "kind": "ensures",
+                "label": "completed",
+                "text": "(v : _) → result ≡ Ok v → specs.Completed F-Future F-Drop future v"
+              },
+              {
+                "kind": "ensures",
+                "label": "canceled",
+                "text": "(e : _) → result ≡ Err e → F-Drop.dropped future"
+              },
+              {
                 "kind": "requires",
                 "label": "ready",
                 "text": "specs.SafeAt F-Future F-Drop future future"
+              }
+            ]
+          },
+          {
+            "fn": "metrics",
+            "file": "src/runtime.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "configured",
+                "text": "result.workers ≡ self.now.core.workers"
+              }
+            ]
+          },
+          {
+            "fn": "new",
+            "file": "src/runtime.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "configuration",
+                "text": "(rt : _) → result ≡ Ok rt → (rt.core.workers ≡ workers) × (length rt.workers ≡ workers) × (rt.core.depth ≡ 256)"
               }
             ]
           },
@@ -138411,6 +138625,89 @@
                 "kind": "requires",
                 "label": "output",
                 "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+              }
+            ]
+          },
+          {
+            "fn": "spawn_tracked",
+            "file": "src/runtime.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "ready",
+                "text": "specs.SafeAt F-Future F-Drop future future"
+              },
+              {
+                "kind": "requires",
+                "label": "output",
+                "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+              },
+              {
+                "kind": "ensures",
+                "label": "origin",
+                "text": "(handle : _) → result ≡ Ok handle → handle.completion.state.first.source ≡ future"
+              }
+            ]
+          },
+          {
+            "fn": "spawn_tracked",
+            "file": "src/runtime.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "ready",
+                "text": "specs.SafeAt F-Future F-Drop future future"
+              },
+              {
+                "kind": "requires",
+                "label": "output",
+                "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+              },
+              {
+                "kind": "ensures",
+                "label": "origin",
+                "text": "(handle : _) → result ≡ Ok handle → handle.completion.state.first.source ≡ future"
+              }
+            ]
+          },
+          {
+            "fn": "spawn_tracked",
+            "file": "src/runtime.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "ready",
+                "text": "specs.SafeAt F-Future F-Drop future future"
+              },
+              {
+                "kind": "requires",
+                "label": "output",
+                "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+              },
+              {
+                "kind": "ensures",
+                "label": "origin",
+                "text": "(handle : _) → result ≡ Ok handle → handle.completion.state.first.source ≡ future"
+              }
+            ]
+          },
+          {
+            "fn": "with_depth",
+            "file": "src/runtime.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "configuration",
+                "text": "(rt : _) → result ≡ Ok rt → (rt.core.workers ≡ workers) × (length rt.workers ≡ workers) × (rt.core.depth ≡ depth)"
+              },
+              {
+                "kind": "ensures",
+                "label": "bounds",
+                "text": "(rt : _) → result ≡ Ok rt → (0 < workers) × (workers ≤ 256) × (2 ≤ depth) × (depth ≤ 32768)"
               }
             ]
           },
@@ -138421,6 +138718,12 @@
             "clauses": [
               {
                 "kind": "ensures",
+                "label": "discarded",
+                "text": "(f : F) → self.old ≡ Some f → F-Drop.dropped f"
+              },
+              {
+                "kind": "ensures",
+                "label": "done",
                 "text": "self.new ≡ None"
               }
             ]
@@ -138451,6 +138754,11 @@
               },
               {
                 "kind": "ensures",
+                "label": "initialized",
+                "text": "(result.left ≡ Some left) × (result.right ≡ Some right) × (result.first.output ≡ None) × (result.second.output ≡ None)"
+              },
+              {
+                "kind": "ensures",
                 "label": "left_live",
                 "text": "specs.Active A-Future A-Drop result.left"
               },
@@ -138458,6 +138766,16 @@
                 "kind": "ensures",
                 "label": "right_live",
                 "text": "specs.Active B-Future B-Drop result.right"
+              },
+              {
+                "kind": "ensures",
+                "label": "left_pending",
+                "text": "specs.Branch A-Future A-Drop result.left None result.left None"
+              },
+              {
+                "kind": "ensures",
+                "label": "right_pending",
+                "text": "specs.Branch B-Future B-Drop result.right None result.right None"
               }
             ]
           },
@@ -138478,6 +138796,11 @@
               {
                 "kind": "ensures",
                 "text": "result ≡ false → self.now ≡ None"
+              },
+              {
+                "kind": "ensures",
+                "label": "running",
+                "text": "result ≡ true → self.now ≡ None → ⊥"
               }
             ]
           },
@@ -138486,6 +138809,31 @@
             "file": "src/task.rt",
             "partial": true,
             "clauses": [
+              {
+                "kind": "ensures",
+                "label": "pending_at",
+                "text": "(s : F) → specs.Polling F-Future s self.old → result ≡ Poll.Pending → specs.Polling F-Future s self.new"
+              },
+              {
+                "kind": "ensures",
+                "label": "completed",
+                "text": "(s : F) → specs.Polling F-Future s self.old → (v : _) → result ≡ Poll.Ready v → specs.Completed F-Future F-Drop s v"
+              },
+              {
+                "kind": "ensures",
+                "label": "witness",
+                "text": "(v : _) → result ≡ Poll.Ready v → (s : F) × specs.Completed F-Future F-Drop s v"
+              },
+              {
+                "kind": "ensures",
+                "label": "suspended",
+                "text": "result ≡ Poll.Pending → self.new ≡ None → self.old ≡ None"
+              },
+              {
+                "kind": "ensures",
+                "label": "inactive",
+                "text": "self.old ≡ None → (result ≡ Poll.Pending) × (self.new ≡ None)"
+              },
               {
                 "kind": "ensures",
                 "label": "next",
@@ -138514,6 +138862,11 @@
               },
               {
                 "kind": "ensures",
+                "label": "initialized",
+                "text": "(result.left ≡ Some left) × (result.right ≡ Some right)"
+              },
+              {
+                "kind": "ensures",
                 "label": "left_live",
                 "text": "specs.Active A-Future A-Drop result.left"
               },
@@ -138521,6 +138874,28 @@
                 "kind": "ensures",
                 "label": "right_live",
                 "text": "specs.Active B-Future B-Drop result.right"
+              },
+              {
+                "kind": "ensures",
+                "label": "left_pending",
+                "text": "specs.Running A-Future result.left result.left"
+              },
+              {
+                "kind": "ensures",
+                "label": "right_pending",
+                "text": "specs.Running B-Future result.right result.right"
+              }
+            ]
+          },
+          {
+            "fn": "interval",
+            "file": "src/time.rt",
+            "partial": true,
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "step",
+                "text": "(it : _) → result ≡ Ok it → (it.period ≡ period) × (0 < specs.nanos period)"
               }
             ]
           },
@@ -138535,43 +138910,46 @@
               },
               {
                 "kind": "ensures",
+                "label": "initial",
+                "text": "result.future ≡ Some future"
+              },
+              {
+                "kind": "ensures",
+                "label": "live",
                 "text": "specs.Active F-Future F-Drop result.future"
               }
             ]
           },
           {
-            "fn": "spawn_std",
-            "file": "src/runtime/standard.rt",
+            "fn": "copy_result",
+            "file": "src/driver/operation.rt",
             "partial": true,
             "clauses": [
               {
-                "kind": "requires",
-                "label": "output",
-                "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+                "kind": "ensures",
+                "label": "valid",
+                "text": "(v : ℤ) → result ≡ Ok v → pos 0 ≤ℤ v"
               }
             ]
           },
           {
-            "fn": "spawn_std",
-            "file": "src/runtime/standard.rt",
-            "partial": true,
+            "fn": "into_buffer",
+            "file": "src/driver/operation.rt",
             "clauses": [
               {
                 "kind": "requires",
-                "label": "output",
-                "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
-              }
-            ]
-          },
-          {
-            "fn": "spawn_std",
-            "file": "src/runtime/standard.rt",
-            "partial": true,
-            "clauses": [
+                "label": "fresh",
+                "text": "self.registration ≡ None"
+              },
               {
                 "kind": "requires",
-                "label": "output",
-                "text": "(call : _) (it : _) → F-Output-Drop.drop-allows call it panic → ⊥"
+                "label": "empty",
+                "text": "self.transfer.output ≡ None"
+              },
+              {
+                "kind": "ensures",
+                "label": "retained",
+                "text": "(result.registration ≡ None) × (result.transfer.output ≡ Some output)"
               }
             ]
           }
@@ -138606,7 +138984,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:58:48Z",
+      "last_commit": "2026-12-25T11:49:40Z",
       "created": "2026-12-21T16:41:04Z",
       "stars": 0,
       "license": "none",
@@ -140085,7 +140463,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:27:55Z",
+      "last_commit": "2026-12-25T12:02:48Z",
       "created": "2026-12-23T05:02:23Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -153191,7 +153569,7 @@
       "latest_tag": null,
       "tag_count": 11,
       "default_branch": "main",
-      "last_commit": "2026-12-24T09:04:40Z",
+      "last_commit": "2026-12-25T10:29:25Z",
       "created": "2026-12-19T16:55:01Z",
       "stars": 0,
       "license": "MIT",
@@ -163811,7 +164189,7 @@
       "latest_tag": null,
       "tag_count": 2,
       "default_branch": "rattlerack",
-      "last_commit": "2026-12-25T04:26:24Z",
+      "last_commit": "2026-12-25T10:16:58Z",
       "created": "2026-12-18T22:32:02Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -164011,7 +164389,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "arm64-verified",
-      "last_commit": "2026-12-25T09:30:06Z",
+      "last_commit": "2026-12-25T12:30:50Z",
       "created": "2026-12-19T21:35:50Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -172251,7 +172629,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-22T23:10:24Z",
+      "last_commit": "2026-12-25T09:54:26Z",
       "created": "2026-12-22T23:05:03Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -172282,9 +172660,9 @@
         "tier": "antt-proved",
         "rt_files": 29,
         "rs_dialect_files": 0,
-        "antt_files": 1,
+        "antt_files": 19,
         "bazel_files": 0,
-        "has_specs": false,
+        "has_specs": true,
         "has_proofs": true,
         "has_lemmas": false,
         "has_foreign_shims": false,
@@ -172292,11 +172670,213 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 0,
+        "contract_clauses": 114,
         "partial_fns": 0,
         "pub_fns": 73,
-        "pub_fns_specified": 0,
-        "contracts": [],
+        "pub_fns_specified": 15,
+        "contracts": [
+          {
+            "fn": "checked",
+            "file": "packages/beasync/src/descriptor.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "accepts",
+                "text": "(value : ℤ) → result ≡ Ok value → (value ≡ answer) × ((answer <ℤ pos 0 -ℤ pos 4095) ⊎ (pos 0 ≤ℤ answer))"
+              },
+              {
+                "kind": "ensures",
+                "label": "refuses",
+                "text": "(error : _) → result ≡ Err error → specs.IsError answer"
+              }
+            ]
+          },
+          {
+            "fn": "block_on",
+            "file": "packages/beasync/src/park.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.IsFresh F-Future future → specs.Gives F-Future future result"
+              }
+            ]
+          },
+          {
+            "fn": "start",
+            "file": "packages/beasync/src/pool.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "text": "1 ≤ limit"
+              }
+            ]
+          },
+          {
+            "fn": "with_workers",
+            "file": "packages/beasync/src/runtime.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "workers ≡ 0 → (error : _) × (result ≡ Err error)"
+              }
+            ]
+          },
+          {
+            "fn": "interval",
+            "file": "packages/beasync/src/time.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result.period ≡ period"
+              }
+            ]
+          },
+          {
+            "fn": "sleep_until",
+            "file": "packages/beasync/src/time.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result.deadline ≡ Some deadline"
+              }
+            ]
+          },
+          {
+            "fn": "enqueue",
+            "file": "packages/beasync/src/wait_queue.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "joins",
+                "text": "self.new.waiting ≡ self.old.waiting ++ [ record { id = result; waker = waker } ]"
+              },
+              {
+                "kind": "ensures",
+                "label": "keeps",
+                "text": "self.new.granted ≡ self.old.granted"
+              },
+              {
+                "kind": "ensures",
+                "label": "is_new",
+                "text": "(result ≡ self.old.next_id) × (specs.is_granted self.new.granted result ≡ false)"
+              }
+            ]
+          },
+          {
+            "fn": "grant_next",
+            "file": "packages/beasync/src/wait_queue.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "first",
+                "text": "specs.GrantsFirst self.old self.new result"
+              }
+            ]
+          },
+          {
+            "fn": "new",
+            "file": "packages/beasync/src/wait_queue.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "(result.waiting ≡ []) × (entries result.granted ≡ [])"
+              }
+            ]
+          },
+          {
+            "fn": "remove",
+            "file": "packages/beasync/src/wait_queue.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "leaves",
+                "text": "specs.ids self.new.waiting ≡ specs.without id (specs.ids self.old.waiting)"
+              },
+              {
+                "kind": "ensures",
+                "label": "gone",
+                "text": "specs.IsIn id (specs.ids self.new.waiting) → ⊥"
+              },
+              {
+                "kind": "ensures",
+                "label": "keeps",
+                "text": "self.new.granted ≡ self.old.granted"
+              }
+            ]
+          },
+          {
+            "fn": "renew",
+            "file": "packages/beasync/src/wait_queue.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "line",
+                "text": "specs.ids self.new.waiting ≡ specs.ids self.old.waiting"
+              },
+              {
+                "kind": "ensures",
+                "label": "keeps",
+                "text": "self.new.granted ≡ self.old.granted"
+              }
+            ]
+          },
+          {
+            "fn": "take_grant",
+            "file": "packages/beasync/src/wait_queue.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "label": "had",
+                "text": "result ≡ specs.is_granted self.old.granted id"
+              },
+              {
+                "kind": "ensures",
+                "label": "uses",
+                "text": "(other : ℕ) → specs.is_granted self.new.granted other ≡ (not (eqb other id) && specs.is_granted self.old.granted other)"
+              },
+              {
+                "kind": "ensures",
+                "label": "counts",
+                "text": "specs.grants self.old.granted ≡ specs.grants self.new.granted + cond result 1 0"
+              },
+              {
+                "kind": "ensures",
+                "label": "keeps",
+                "text": "self.new.waiting ≡ self.old.waiting"
+              }
+            ]
+          },
+          {
+            "fn": "wakers",
+            "file": "packages/beasync/src/wait_queue.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "length result ≡ length self.now.waiting"
+              }
+            ]
+          },
+          {
+            "fn": "try_send",
+            "file": "packages/beasync/src/sync/channel.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.TrySendReturns value result"
+              }
+            ]
+          },
+          {
+            "fn": "send",
+            "file": "packages/beasync/src/sync/oneshot.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.Returns value result"
+              }
+            ]
+          }
+        ],
         "holes": 0,
         "audited_ref": "main"
       },
@@ -178447,7 +179027,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:16:34Z",
+      "last_commit": "2026-12-25T11:03:38Z",
       "created": "2026-12-21T16:43:22Z",
       "stars": 0,
       "license": "none",
@@ -231670,7 +232250,8 @@
         "mikekelly-rattle-p384",
         "mikekelly-rattle-pki",
         "mikekelly-rattle-secp384r1mlkem1024",
-        "mikekelly-rattle-tls"
+        "mikekelly-rattle-tls",
+        "praxisgrove-rattle-stdx"
       ],
       "transitive_deps": [],
       "trust_closure": null
@@ -236815,10 +237396,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/praxisgrove-rattle-stdx/",
       "available": true,
       "archived": false,
-      "latest_tag": "v2.5.0",
-      "tag_count": 14,
+      "latest_tag": "v2.6.0",
+      "tag_count": 15,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:38:07Z",
+      "last_commit": "2026-12-25T10:33:38Z",
       "created": "2026-12-21T07:59:00Z",
       "stars": 0,
       "license": "other",
@@ -236839,9 +237420,9 @@
         "project_file": "formal/antt-project.json",
         "native_extensions": [],
         "entry": null,
-        "ref": "v2.5.0",
+        "ref": "v2.6.0",
         "pinned": true,
-        "commit": "0eea676c38c947313320ed03e368a9676e5f5cc4",
+        "commit": "3775d04337fbca0bad8e1c943ed8c3f464d3fe70",
         "in_tree": null,
         "snippet": "// antt-project.json -> \"mounts\":\n\"std\": \"../rattle-stdx\""
       },
@@ -236865,7 +237446,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v2.5.0"
+        "audited_ref": "v2.6.0"
       },
       "compat": {
         "linux": {
@@ -237848,6 +238429,10 @@
         {
           "id": "silent-wolf-labs-rattle-pcap",
           "via": "bazel_dep rattle_pcap"
+        },
+        {
+          "id": "mikekelly-rattle-sha2",
+          "via": "bazel_dep rattle_sha2"
         }
       ],
       "used_by": [],
@@ -237875,6 +238460,7 @@
         "mikekelly-rattle-ed448",
         "mikekelly-rattle-mldsa",
         "mikekelly-rattle-mlkem",
+        "mikekelly-rattle-sha2",
         "mikekelly-rattle-sha3",
         "mikekelly-rattle-x25519",
         "papaonlegs-rattle-sqlite",
@@ -239369,7 +239955,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:08:05Z",
+      "last_commit": "2026-12-25T12:14:44Z",
       "created": "2026-12-22T07:20:13Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -249943,7 +250529,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:31:18Z",
+      "last_commit": "2026-12-25T10:09:15Z",
       "created": "2026-12-19T08:03:39Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -255075,7 +255661,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:57:18Z",
+      "last_commit": "2026-12-25T12:13:38Z",
       "created": "2026-12-19T00:17:45Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -255146,7 +255732,7 @@
       "latest_tag": null,
       "tag_count": 17,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:24:45Z",
+      "last_commit": "2026-12-25T12:23:18Z",
       "created": "2026-12-22T00:37:34Z",
       "stars": 0,
       "license": "none",
@@ -256708,7 +257294,7 @@
       "latest_tag": "v0.2.0",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-23T03:39:32Z",
+      "last_commit": "2026-12-25T10:25:49Z",
       "created": "2026-12-20T14:35:29Z",
       "stars": 0,
       "license": "MIT",
@@ -262963,7 +263549,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:26:48Z",
+      "last_commit": "2026-12-25T12:11:02Z",
       "created": "2026-12-23T03:15:23Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -262992,7 +263578,7 @@
       },
       "audit": {
         "tier": "antt-proved",
-        "rt_files": 906,
+        "rt_files": 919,
         "rs_dialect_files": 0,
         "antt_files": 13,
         "bazel_files": 0,
@@ -263006,7 +263592,7 @@
         "axioms": [],
         "contract_clauses": 0,
         "partial_fns": 0,
-        "pub_fns": 2643,
+        "pub_fns": 2667,
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
@@ -268269,7 +268855,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:15:58Z",
+      "last_commit": "2026-12-25T11:20:42Z",
       "created": "2026-12-19T14:06:58Z",
       "stars": 0,
       "license": "none",
@@ -268303,9 +268889,9 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 72,
+        "rt_files": 74,
         "rs_dialect_files": 0,
-        "antt_files": 233,
+        "antt_files": 238,
         "bazel_files": 14,
         "has_specs": true,
         "has_proofs": true,
@@ -268315,10 +268901,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 961,
+        "contract_clauses": 1001,
         "partial_fns": 43,
-        "pub_fns": 197,
-        "pub_fns_specified": 174,
+        "pub_fns": 210,
+        "pub_fns_specified": 187,
         "contracts": [
           {
             "fn": "echoed",
@@ -268351,12 +268937,42 @@
             ]
           },
           {
+            "fn": "integer_in",
+            "file": "packages/codec/src/conversions.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.integer_within specs.integer_bound text.now"
+              }
+            ]
+          },
+          {
             "fn": "natural_in",
             "file": "packages/codec/src/conversions.rt",
             "clauses": [
               {
                 "kind": "ensures",
                 "text": "result ≡ specs.natural_in text.now"
+              }
+            ]
+          },
+          {
+            "fn": "short_integer_in",
+            "file": "packages/codec/src/conversions.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.integer_within specs.short_integer_bound text.now"
+              }
+            ]
+          },
+          {
+            "fn": "short_natural_in",
+            "file": "packages/codec/src/conversions.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.short_natural_in text.now"
               }
             ]
           },
@@ -268440,12 +269056,45 @@
             ]
           },
           {
+            "fn": "take_held_fields",
+            "file": "packages/codec/src/enums.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "text": "specs.are_distinct (map (λ name. specs.field_name name.now) spelled.now) ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "text": "result ≡ elim value [ None ↦ None | Some value ↦ specs.fields_of (map (λ name. specs.field_name name.now) spelled.now) value ]"
+              }
+            ]
+          },
+          {
             "fn": "take_variant",
             "file": "packages/codec/src/enums.rt",
             "clauses": [
               {
                 "kind": "ensures",
                 "text": "result ≡ specs.variant_of value"
+              }
+            ]
+          },
+          {
+            "fn": "write_fields",
+            "file": "packages/codec/src/enums.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "text": "specs.are_distinct (specs.names_of members) ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.variant_written (specs.field_name spelled.now) (Some (types.Object (types.json-Member-list-back members)))"
+              },
+              {
+                "kind": "ensures",
+                "label": "text",
+                "text": "specs.is_text (specs.field_name spelled.now)"
               }
             ]
           },
@@ -268655,71 +269304,6 @@
               {
                 "kind": "ensures",
                 "text": "specs.SkipsSpace input.now result.now"
-              }
-            ]
-          },
-          {
-            "fn": "read_value",
-            "file": "packages/codec/src/value.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "text": "specs.Fits limits depth begun"
-              },
-              {
-                "kind": "ensures",
-                "label": "found",
-                "text": "(value : _) (rest : _) (count : _) → result ≡ Ok (value, rest, count) → specs.TakesValue input.now value rest.now × (count ≡ begun + specs.values value) × specs.Fits limits (depth + specs.depth value) count"
-              },
-              {
-                "kind": "ensures",
-                "label": "refused",
-                "text": "(error : _) → result ≡ Err error → (start : List ℕ) → specs.Reaches depth begun start → specs.Blames limits (start ++ input.now) error"
-              },
-              {
-                "kind": "ensures",
-                "label": "complete",
-                "text": "(value : types.json-Json) (rest : List ℕ) → specs.ReadsValue input.now value rest → ((left : _) × (result ≡ Ok (value, left, begun + specs.values value)) × (left.now ≡ rest)) ⊎ ((error : _) × (result ≡ Err error) × specs.Exceeds limits (de…"
-              }
-            ]
-          },
-          {
-            "fn": "decoded",
-            "file": "packages/db/src/base64.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.decoded text.now"
-              }
-            ]
-          },
-          {
-            "fn": "encoded",
-            "file": "packages/db/src/base64.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.encoded bytes.now"
-              }
-            ]
-          },
-          {
-            "fn": "may_prepare",
-            "file": "packages/db/src/first_word.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.may_prepare text.now"
-              }
-            ]
-          },
-          {
-            "fn": "bytea",
-            "file": "packages/db/src/hex.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ specs.bytea text.now"
               }
             ]
           }
@@ -286933,7 +287517,7 @@
       "latest_tag": null,
       "tag_count": 12,
       "default_branch": "main",
-      "last_commit": "2026-12-25T08:55:22Z",
+      "last_commit": "2026-12-25T12:08:51Z",
       "created": "2026-12-23T03:53:54Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -286962,7 +287546,7 @@
       },
       "audit": {
         "tier": "antt-proved",
-        "rt_files": 622,
+        "rt_files": 623,
         "rs_dialect_files": 0,
         "antt_files": 1,
         "bazel_files": 0,
@@ -286976,7 +287560,7 @@
         "axioms": [],
         "contract_clauses": 0,
         "partial_fns": 0,
-        "pub_fns": 2377,
+        "pub_fns": 2380,
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
@@ -288742,7 +289326,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:27:13Z",
+      "last_commit": "2026-12-25T12:27:56Z",
       "created": "2026-12-20T12:08:19Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -291786,7 +292370,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-24T15:28:40Z",
+      "last_commit": "2026-12-25T10:29:21Z",
       "created": "2026-12-19T10:08:04Z",
       "stars": 0,
       "license": "MIT",
@@ -291819,9 +292403,9 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 1,
+        "rt_files": 2,
         "rs_dialect_files": 0,
-        "antt_files": 7,
+        "antt_files": 13,
         "bazel_files": 1,
         "has_specs": true,
         "has_proofs": true,
@@ -291831,14 +292415,14 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 31,
+        "contract_clauses": 38,
         "partial_fns": 0,
-        "pub_fns": 7,
-        "pub_fns_specified": 7,
+        "pub_fns": 9,
+        "pub_fns_specified": 9,
         "contracts": [
           {
             "fn": "circ_area_of_depth",
-            "file": "rattle/src/lib.rt",
+            "file": "draft/lib.rt",
             "clauses": [
               {
                 "kind": "requires",
@@ -291847,7 +292431,7 @@
               {
                 "kind": "ensures",
                 "label": "value",
-                "text": "result ≡ specs.area_of_depth types.A_CIRC y y_full a_full"
+                "text": "result ≡ specs.area_of_depth specs.a_circ y y_full a_full"
               },
               {
                 "kind": "ensures",
@@ -291858,7 +292442,7 @@
           },
           {
             "fn": "circ_ycrit",
-            "file": "rattle/src/lib.rt",
+            "file": "draft/lib.rt",
             "clauses": [
               {
                 "kind": "requires",
@@ -291873,7 +292457,7 @@
           },
           {
             "fn": "circ_ycrit_guarded",
-            "file": "rattle/src/lib.rt",
+            "file": "draft/lib.rt",
             "clauses": [
               {
                 "kind": "requires",
@@ -291883,6 +292467,105 @@
                 "kind": "ensures",
                 "label": "value",
                 "text": "result ≡ specs.circ_ycrit specs.cap_guarded y_full a_full w_max q y_est"
+              }
+            ]
+          },
+          {
+            "fn": "lookup",
+            "file": "draft/lib.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "domain",
+                "text": "specs.InDomain x"
+              },
+              {
+                "kind": "requires",
+                "label": "table_ok",
+                "text": "specs.ModerateTable table.now"
+              },
+              {
+                "kind": "ensures",
+                "label": "value",
+                "text": "result ≡ specs.lookup table.now x"
+              },
+              {
+                "kind": "ensures",
+                "label": "not_nan",
+                "text": "specs.NotNan result"
+              }
+            ]
+          },
+          {
+            "fn": "lookup_guarded",
+            "file": "draft/lib.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "table_ok",
+                "text": "specs.ModerateTable table.now"
+              },
+              {
+                "kind": "ensures",
+                "label": "value",
+                "text": "result ≡ specs.lookup_guarded table.now x"
+              },
+              {
+                "kind": "ensures",
+                "label": "not_nan",
+                "text": "specs.NotNan result"
+              }
+            ]
+          },
+          {
+            "fn": "tabular_dsda",
+            "file": "draft/lib.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "args",
+                "text": "specs.DsdaArgs a_full s_full a"
+              },
+              {
+                "kind": "requires",
+                "label": "table_ok",
+                "text": "specs.ModerateTable table.now"
+              },
+              {
+                "kind": "ensures",
+                "label": "value",
+                "text": "result ≡ specs.tabular_dsda table.now a_full s_full a"
+              },
+              {
+                "kind": "ensures",
+                "label": "not_nan",
+                "text": "specs.NotNan result"
+              }
+            ]
+          },
+          {
+            "fn": "tabular_dsda_guarded",
+            "file": "draft/lib.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "shape",
+                "text": "specs.DsdaShape a_full s_full"
+              },
+              {
+                "kind": "requires",
+                "label": "table_ok",
+                "text": "specs.ModerateTable table.now"
+              },
+              {
+                "kind": "ensures",
+                "label": "value",
+                "text": "result ≡ specs.tabular_dsda_guarded table.now a_full s_full a"
+              },
+              {
+                "kind": "ensures",
+                "label": "not_nan",
+                "text": "specs.NotNan result"
               }
             ]
           },
@@ -291925,58 +292608,6 @@
                 "kind": "ensures",
                 "label": "value",
                 "text": "result ≡ specs.lookup_guarded table.now x"
-              },
-              {
-                "kind": "ensures",
-                "label": "not_nan",
-                "text": "specs.NotNan result"
-              }
-            ]
-          },
-          {
-            "fn": "tabular_dsda",
-            "file": "rattle/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "label": "args",
-                "text": "specs.DsdaArgs a_full s_full a"
-              },
-              {
-                "kind": "requires",
-                "label": "table_ok",
-                "text": "specs.ModerateTable table.now"
-              },
-              {
-                "kind": "ensures",
-                "label": "value",
-                "text": "result ≡ specs.tabular_dsda table.now a_full s_full a"
-              },
-              {
-                "kind": "ensures",
-                "label": "not_nan",
-                "text": "specs.NotNan result"
-              }
-            ]
-          },
-          {
-            "fn": "tabular_dsda_guarded",
-            "file": "rattle/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "label": "shape",
-                "text": "specs.DsdaShape a_full s_full"
-              },
-              {
-                "kind": "requires",
-                "label": "table_ok",
-                "text": "specs.ModerateTable table.now"
-              },
-              {
-                "kind": "ensures",
-                "label": "value",
-                "text": "result ≡ specs.tabular_dsda_guarded table.now a_full s_full a"
               },
               {
                 "kind": "ensures",
@@ -292029,7 +292660,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-25T09:12:07Z",
+      "last_commit": "2026-12-25T11:32:24Z",
       "created": "2026-12-19T12:38:03Z",
       "stars": 0,
       "license": "Apache-2.0",
