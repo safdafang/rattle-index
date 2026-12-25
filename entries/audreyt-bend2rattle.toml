@@ -5,8 +5,8 @@ kind = "tool"
 category = "compilers-and-vms"
 tags = ["bend", "transpiler", "certificates", "self-hosting"]
 repo = "https://github.com/audreyt/bend2rattle"
-description = "Translates a subset of the Bend 2 language into Rattle and AnTT, issuing certificates for scalar code that can be replayed independently."
-platforms = []
+description = "Translates Bend 2 programs, and the laws about them, into Rattle crates with contracts and proofs. On request, Bend first proves that the translation agrees with the original, and nothing is written if it cannot."
+platforms = ["linux", "macos"]
 
 [native]
 foreign_shims = false
