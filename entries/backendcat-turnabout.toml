@@ -1,0 +1,17 @@
+id = "backendcat-turnabout"
+name = "turnabout"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["terminal", "image-viewer", "3d-viewer", "video", "ffmpeg"]
+repo = "https://github.com/BackendCat/turnabout"
+description = "Terminal viewer for GLB, OBJ and STL models, photos and, through an installed ffmpeg, films. Draws with blocks, dots, letters or real pixels. The program itself is built without proofs; some of its parts have them."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "turnabout"
+targets = ["//app:turnabout.linked", "//keys:keys", "//photo:photo", "//room:room", "//shell:shell", "//y4m:y4m"]
+
+[native]
+foreign_shims = true

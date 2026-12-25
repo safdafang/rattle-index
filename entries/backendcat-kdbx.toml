@@ -1,0 +1,17 @@
+id = "backendcat-kdbx"
+name = "kdbx"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["keepass", "kdbx", "password-manager", "parser"]
+repo = "https://github.com/BackendCat/kdbx"
+description = "Opens and edits the password files of KeePass and KeePassXC, KDBX 4.0 and 4.1, from Rattle code or in a terminal. Proved: each value stands in its own entry, none is missing, and an edit leaves every other piece of the document as it was. Unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "kdbx"
+targets = ["//:kdbx", "//programs/kdbx_cli:kdbx_cli"]
+
+[native]
+foreign_shims = false

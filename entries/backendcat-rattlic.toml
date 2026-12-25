@@ -1,0 +1,17 @@
+id = "backendcat-rattlic"
+name = "rattlic"
+ecosystem = "rattle"
+kind = "app"
+category = "compression-and-archives"
+tags = ["backup", "restic", "recovery", "restore"]
+repo = "https://github.com/BackendCat/rattlic"
+description = "Makes backups in restic repositories without restic, restores files, searches all snapshots for a lost one, tests a repository for damage, and removes old snapshots and the packs that nothing needs, with a proof that no needed one goes. One static file. Early and unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattlic"
+targets = ["//programs/rattlic:rattlic"]
+
+[native]
+foreign_shims = false

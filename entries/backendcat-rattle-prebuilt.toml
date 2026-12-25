@@ -1,0 +1,15 @@
+id = "backendcat-rattle-prebuilt"
+name = "rattle-prebuilt (BackendCat)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "github-actions", "ci", "container"]
+repo = "https://github.com/BackendCat/rattle-prebuilt"
+description = "Unofficial Linux build of the compiler with an action that unpacks it in a workflow after a checksum test, so a proved build fits on a free GitHub runner. Also comes as a container image."
+platforms = ["linux"]
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

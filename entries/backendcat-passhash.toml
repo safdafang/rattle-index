@@ -1,0 +1,17 @@
+id = "backendcat-passhash"
+name = "passhash"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["argon2", "scrypt", "password-hashing", "kdf"]
+repo = "https://github.com/BackendCat/passhash"
+description = "Argon2id and scrypt for storing and checking passwords, in the usual text format of hashes. A theorem ties each result to definitions that follow the RFCs. Unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "passhash"
+targets = ["//:passhash"]
+
+[native]
+foreign_shims = false

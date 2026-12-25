@@ -1,0 +1,17 @@
+id = "backendcat-rejoin"
+name = "rejoin"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["crdt", "replication", "offline-first", "sync", "list"]
+repo = "https://github.com/BackendCat/rejoin"
+description = "CRDTs for programs whose copies are edited apart and merged later: counters, registers, sets, maps, and lists with inserts and moves. Convergence is proved, and so is that saved bytes read back as the same state."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rejoin"
+targets = ["//:rejoin"]
+
+[native]
+foreign_shims = false
