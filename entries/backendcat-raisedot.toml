@@ -1,0 +1,17 @@
+id = "backendcat-raisedot"
+name = "raisedot"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["terminal", "braille", "drawing", "canvas", "tui", "3d"]
+repo = "https://github.com/BackendCat/raisedot"
+description = "Draws in the terminal: lines, filled shapes, pictures, film frames and simple 3D models, as Braille dots, coloured blocks or letters. Redraws only the cells that changed, and the update is proved to leave the new frame on the screen."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "raisedot"
+targets = ["//:raisedot", "//solid:solid", "//pixels:pixels"]
+
+[native]
+foreign_shims = false

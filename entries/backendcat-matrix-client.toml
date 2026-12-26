@@ -1,0 +1,17 @@
+id = "backendcat-matrix-client"
+name = "matrix-client"
+ecosystem = "rattle"
+kind = "app"
+category = "networking"
+tags = ["matrix", "chat", "end-to-end-encryption", "terminal"]
+repo = "https://github.com/BackendCat/matrix-client"
+description = "Terminal client for the chat protocol Matrix, and the library under it, with end-to-end encryption. Proved: what you write in an encrypted room goes out encrypted, and its key goes only to people and devices that you agreed to. Secrecy is not proved. Unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "matrix_client"
+targets = ["//matrix_client:matrix_client", "//programs/matrix:matrix"]
+
+[native]
+foreign_shims = false
