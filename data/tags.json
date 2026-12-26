@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-26T09:06:13Z",
+ "fetched_at": "2026-12-26T11:53:46Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -2960,8 +2960,18 @@
    }
   },
   "disturbing-rattle": {
+   "toolchain-c2ea4fecc": {
+    "commit": "c2ea4fecc4388c8f9aa0f13bc185edfe2716ca85",
+    "first_seen": "2026-12-26",
+    "date": "2026-12-26"
+   },
    "compiler-fb0d5186edcd0db7": {
     "commit": "32f58dcb10d46d027cea3356c42bc1f25aafa9f8",
+    "first_seen": "2026-12-26",
+    "date": "2026-12-26"
+   },
+   "compiler-e758ea8988edd16e": {
+    "commit": "acd3ee6debef981cadecb78ac4d33fe4f91aeb8f",
     "first_seen": "2026-12-26",
     "date": "2026-12-26"
    },
@@ -11113,6 +11123,16 @@
    }
   },
   "velofy-fastdive": {
+   "v2.0.0": {
+    "commit": "2a226fa29af6131c9b939a782470acf2c878e9a9",
+    "first_seen": "2026-12-26",
+    "date": "2026-12-26"
+   },
+   "v1.9.1": {
+    "commit": "bc2bcfcab57fd3f7ced04422ac998eb2b7bdd905",
+    "first_seen": "2026-12-26",
+    "date": "2026-12-26"
+   },
    "v1.9.0": {
     "commit": "43f34e8569001bdb799d6b58534198d563203042",
     "first_seen": "2026-12-26",
@@ -11461,6 +11481,16 @@
    }
   },
   "wunianze666-netizen-unrattle": {
+   "v0.6.12": {
+    "commit": "4dd7012c449816e58509320b1d50bb5653fc99b3",
+    "first_seen": "2026-12-26",
+    "date": "2026-12-26"
+   },
+   "v0.6.11": {
+    "commit": "b8b72d4d3b26c99b0eb5d0dfe8f5c9132d72fa2b",
+    "first_seen": "2026-12-26",
+    "date": "2026-12-26"
+   },
    "v0.6.10": {
     "commit": "597342a3785cff62b0aa690e5352021562161b10",
     "first_seen": "2026-12-26",

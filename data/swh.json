@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T12:33:47Z",
+ "updated_at": "2026-12-26T11:54:14Z",
  "entries": {
   "0xr3da-rattle-linalg": {
    "url": "https://github.com/0xR3da/rattle-linalg",
@@ -25,15 +25,23 @@
   },
   "ajaycse29-rattle-ptx": {
    "url": "https://github.com/AjayCSE29/rattle-ptx",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:33:42Z",
-   "checked_at": "2026-12-25T12:33:42Z"
+   "status": "archived",
+   "snapshot": "ec121d806dc9c8908ba4a46925d6eec78a974f96",
+   "last_visit": "2026-12-25T12:33:48Z",
+   "checked_at": "2026-12-26T11:54:03Z"
   },
   "alexvresearch-rattle-dataframe": {
    "url": "https://github.com/alexvresearch/rattle-dataframe",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:33:44Z",
-   "checked_at": "2026-12-25T12:33:44Z"
+   "status": "archived",
+   "snapshot": "26c19930e146935569a18859c05d4cfbd6541162",
+   "last_visit": "2026-12-25T12:33:48Z",
+   "checked_at": "2026-12-26T11:54:04Z",
+   "refresh_requested_at": "2026-12-26T11:54:04Z"
+  },
+  "alexvresearch-rattle-tensor": {
+   "url": "https://github.com/alexvresearch/rattle-tensor",
+   "status": "none",
+   "checked_at": "2026-12-26T11:53:58Z"
   },
   "amir-bk-fangengine": {
    "url": "https://github.com/Amir-BK/FangEngine",
@@ -91,6 +99,11 @@
    "snapshot": "7ab35ff7cdd7cc24ab6b4b32f07d86d4e3e602ec",
    "last_visit": "2026-12-21T13:26:06Z",
    "checked_at": "2026-12-22T12:56:39Z"
+  },
+  "autcir-rattle-proof-engine": {
+   "url": "https://github.com/autcir/rattle-proof-engine",
+   "status": "none",
+   "checked_at": "2026-12-26T11:53:59Z"
   },
   "avias8-rpui": {
    "url": "https://github.com/avias8/rpui",
@@ -150,15 +163,17 @@
   },
   "danieljohnmorris-rattle-async": {
    "url": "https://github.com/danieljohnmorris/rattle-async",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:33:45Z",
-   "checked_at": "2026-12-25T12:33:45Z"
+   "status": "archived",
+   "snapshot": "710106cda5041403825f05cf980e676b7e6a0fe3",
+   "last_visit": "2026-12-25T12:33:48Z",
+   "checked_at": "2026-12-26T11:54:06Z"
   },
   "duckki-rattle-lean": {
    "url": "https://github.com/duckki/rattle-lean",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:33:43Z",
-   "checked_at": "2026-12-25T12:33:43Z"
+   "status": "archived",
+   "snapshot": "5958ff829a2979a1926bdf6ab4a824e99b39650f",
+   "last_visit": "2026-12-25T12:33:48Z",
+   "checked_at": "2026-12-26T11:54:03Z"
   },
   "hvckfy-rattle-fang": {
    "url": "https://github.com/hvckfy/Rattle-Fang",
@@ -170,9 +185,10 @@
   },
   "jiayaoqijia-aes-gcm-siv-rattle": {
    "url": "https://github.com/jiayaoqijia/aes-gcm-siv-rattle",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:33:46Z",
-   "checked_at": "2026-12-25T12:33:46Z"
+   "status": "archived",
+   "snapshot": "470ee3dcbed17b4cae9fd1a2eab61b818705abfa",
+   "last_visit": "2026-12-25T12:33:48Z",
+   "checked_at": "2026-12-26T11:54:06Z"
   },
   "jiayaoqijia-base32-rattle": {
    "url": "https://github.com/jiayaoqijia/base32-rattle",
@@ -202,6 +218,12 @@
    "last_visit": "2026-12-24T12:49:17Z",
    "checked_at": "2026-12-25T12:33:41Z"
   },
+  "jiayaoqijia-zip-rattle": {
+   "url": "https://github.com/jiayaoqijia/zip-rattle",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:54:07Z",
+   "checked_at": "2026-12-26T11:54:07Z"
+  },
   "johnpyp-rattle-libs": {
    "url": "https://github.com/johnpyp/rattle-libs",
    "status": "archived",
@@ -215,6 +237,11 @@
    "snapshot": "19dddec4c05a79204e2a880ac0924352318d1c06",
    "last_visit": "2026-12-23T12:38:13Z",
    "checked_at": "2026-12-25T12:33:38Z"
+  },
+  "lijiabao1998-rattle-lts-lijiabao": {
+   "url": "https://github.com/lijiabao1998/Rattle-LTS-LiJiaBao",
+   "status": "none",
+   "checked_at": "2026-12-26T11:54:00Z"
   },
   "liubf21-rattle-bpe": {
    "url": "https://github.com/liubf21/rattle-bpe",
@@ -230,6 +257,12 @@
    "url": "https://github.com/Lobotomy-Labs/verified-core-rs",
    "status": "none",
    "checked_at": "2026-12-25T12:33:31Z"
+  },
+  "maratlotr-rattle-hyphenation": {
+   "url": "https://github.com/MaratLOTR/rattle-hyphenation",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:54:08Z",
+   "checked_at": "2026-12-26T11:54:08Z"
   },
   "mikamika06-awesome-rattle": {
    "url": "https://github.com/mikamika06/awesome-rattle",
@@ -271,6 +304,24 @@
    "status": "none",
    "checked_at": "2026-12-25T12:33:34Z"
   },
+  "ndokutovich-definitely-proved": {
+   "url": "https://github.com/ndokutovich/definitely-proved",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:54:10Z",
+   "checked_at": "2026-12-26T11:54:10Z"
+  },
+  "olivetty-ecmascript-parser": {
+   "url": "https://github.com/olivetty/ecmascript-parser",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:54:11Z",
+   "checked_at": "2026-12-26T11:54:11Z"
+  },
+  "olivetty-ecmascript-regex": {
+   "url": "https://github.com/olivetty/ecmascript-regex",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:54:13Z",
+   "checked_at": "2026-12-26T11:54:13Z"
+  },
   "openworld-lab-open-rustide": {
    "url": "https://github.com/OpenWorld-lab/Open-RustIDE",
    "status": "none",
@@ -292,7 +343,7 @@
    "url": "https://github.com/RattleSQL/RattleSQL",
    "status": "pending",
    "requested_at": "2026-12-23T12:38:05Z",
-   "checked_at": "2026-12-25T12:33:36Z"
+   "checked_at": "2026-12-26T11:54:01Z"
   },
   "saintgo7-rust-vs-rattle": {
    "url": "https://github.com/saintgo7/rust-vs-rattle",
@@ -325,6 +376,11 @@
    "url": "https://github.com/shubhs650/thermal-solver-rattle",
    "status": "none",
    "checked_at": "2026-12-24T12:47:43Z"
+  },
+  "superflipbench-superflipbench": {
+   "url": "https://github.com/superflipbench/superflipbench",
+   "status": "none",
+   "checked_at": "2026-12-26T11:54:00Z"
   },
   "wenxingyu-rattle-deepresearch": {
    "url": "https://github.com/wenxingyu/rattle-deepresearch",

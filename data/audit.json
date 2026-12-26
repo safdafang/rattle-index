@@ -1,7 +1,7 @@
 {
  "version": 1,
  "algorithm": 6,
- "audited_at": "2026-12-26T09:06:54Z",
+ "audited_at": "2026-12-26T11:53:58Z",
  "entries": {
   "05yuki-llm-fold12": {
    "rt_files": 0,
@@ -2517,7 +2517,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T17:05:54Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T09:16:28Z#44136fa3"
   },
   "aeyakovenko-percolator-antt": {
    "rt_files": 0,
@@ -7292,10 +7292,10 @@
    "source": "a6:branch:main@2026-12-19T22:30:34Z#44136fa3"
   },
   "allwinlucious-verified-trajectories": {
-   "rt_files": 269,
+   "rt_files": 259,
    "rs_dialect_files": 0,
-   "antt_files": 854,
-   "bazel_files": 69,
+   "antt_files": 819,
+   "bazel_files": 67,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -7329,7 +7329,6 @@
     "///tests/attacks/position_jerk:attack_position_jerk",
     "///tests/attacks/position_jerk_directional:attack_position_jerk_directional",
     "///tests/attacks/position_jerk_general:attack_position_jerk_general",
-    "///tests/attacks/position_jerk_state:attack_position_jerk_state",
     "///tests/attacks/queries:attack_queries",
     "///tests/attacks/reasons:attack_reasons",
     "///tests/attacks/recovery:attack_recovery",
@@ -7378,8 +7377,6 @@
     "//position_jerk_directional:position_jerk_directional_timing",
     "//position_jerk_general:position_jerk_general",
     "//position_jerk_general:position_jerk_general_cli",
-    "//position_jerk_state:position_jerk_state",
-    "//position_jerk_state:position_jerk_state_cli",
     "//queries:queries",
     "//queries:queries_cli",
     "//ramps:ramps",
@@ -7421,12 +7418,12 @@
     "reals_classical": "../antt/lib/reals-classical",
     "ml": "../ml"
    },
-   "contract_clauses": 4331,
+   "contract_clauses": 4197,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 660,
-   "pub_fns_specified": 629,
+   "pub_fns": 631,
+   "pub_fns_specified": 603,
    "contracts": [
     {
      "fn": "all_valid",
@@ -8221,7 +8218,7 @@
    "cli_build": "proved",
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T06:16:30Z#cec53be5"
+   "source": "a6:branch:main@2026-12-26T11:39:23Z#cec53be5"
   },
   "alsopgroup-rattle-policy-gate-experiment": {
    "tier": "not-applicable",
@@ -8360,9 +8357,9 @@
    "source": "a6:branch:main@2026-12-20T22:49:31Z#44136fa3"
   },
   "amir-bk-fangengine": {
-   "rt_files": 50,
+   "rt_files": 52,
    "rs_dialect_files": 5,
-   "antt_files": 46,
+   "antt_files": 47,
    "bazel_files": 21,
    "has_specs": true,
    "has_proofs": true,
@@ -8403,12 +8400,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 673,
+   "contract_clauses": 812,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 237,
-   "pub_fns_specified": 137,
+   "pub_fns": 312,
+   "pub_fns_specified": 169,
    "contracts": [
     {
      "fn": "find",
@@ -8645,6 +8642,264 @@
      ]
     },
     {
+     "fn": "add",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "added",
+       "text": "result ≡ true → (fleet.new ≡ fleet.old ++ [ v ]) × specs.vacant v.seats × specs.well v × (length fleet.old < 256)"
+      },
+      {
+       "kind": "ensures",
+       "label": "new_id",
+       "text": "result ≡ true → specs.ids v.id fleet.old ≡ 0"
+      },
+      {
+       "kind": "ensures",
+       "label": "new_home",
+       "text": "result ≡ true → specs.homes v.home.kind v.home.area_x v.home.area_y v.home.n fleet.old ≡ 0"
+      },
+      {
+       "kind": "ensures",
+       "label": "nothing",
+       "text": "result ≡ false → fleet.new ≡ fleet.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "specs.sound_fleet fleet.old → specs.sound_fleet fleet.new"
+      }
+     ]
+    },
+    {
+     "fn": "at_home",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "hit",
+       "text": "(i : ℕ) → result ≡ Some i → (i < length fleet.now) × ((v : types.fleet-Vehicle) × (get_elem? fleet.now i ≡ Some v) × specs.OfHome v home)"
+      },
+      {
+       "kind": "ensures",
+       "label": "miss",
+       "text": "result ≡ None → (i : ℕ) (v : types.fleet-Vehicle) → get_elem? fleet.now i ≡ Some v → specs.OfHome v home → ⊥"
+      }
+     ]
+    },
+    {
+     "fn": "clear_seats",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "emptied",
+       "text": "fleet.new ≡ specs.unseated fleet.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "nobody",
+       "text": "(who : ℕ) → 0 < who → specs.places who fleet.new ≡ 0"
+      },
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "specs.sound_fleet fleet.old → specs.sound_fleet fleet.new"
+      }
+     ]
+    },
+    {
+     "fn": "copy",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "short",
+       "text": "(length result ≤ 256) × specs.all_of specs.vehicle_short result"
+      },
+      {
+       "kind": "ensures",
+       "label": "same",
+       "text": "specs.sound_fleet fleet.now → result ≡ fleet.now"
+      }
+     ]
+    },
+    {
+     "fn": "enter",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "entered",
+       "text": "result ≡ true → (v : types.fleet-Vehicle) × (get_elem? fleet.old i ≡ Some v) × (0 < who) × (get_elem? v.seats place ≡ Some 0) × (fleet.new ≡ set fleet.old i (specs.reseated v (set v.seats place who) now))"
+      },
+      {
+       "kind": "ensures",
+       "label": "alone",
+       "text": "result ≡ true → specs.all_of specs.well fleet.old → specs.places who fleet.old ≡ 0"
+      },
+      {
+       "kind": "ensures",
+       "label": "nothing",
+       "text": "result ≡ false → fleet.new ≡ fleet.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "specs.sound_fleet fleet.old → specs.sound_fleet fleet.new"
+      }
+     ]
+    },
+    {
+     "fn": "find",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "hit",
+       "text": "(i : ℕ) → result ≡ Some i → (i < length fleet.now) × ((v : types.fleet-Vehicle) × (get_elem? fleet.now i ≡ Some v) × (v.id ≡ id))"
+      },
+      {
+       "kind": "ensures",
+       "label": "miss",
+       "text": "result ≡ None → (i : ℕ) (v : types.fleet-Vehicle) → get_elem? fleet.now i ≡ Some v → v.id ≡ id → ⊥"
+      }
+     ]
+    },
+    {
+     "fn": "is_sound",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "right",
+       "text": "result ≡ true → specs.sound_fleet fleet.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "all",
+       "text": "result ≡ false → specs.sound_fleet fleet.now → ⊥"
+      }
+     ]
+    },
+    {
+     "fn": "leave",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "left",
+       "text": "(s : types.fleet-Sat) → result ≡ Some s → (s.at < length fleet.old) × (s.place < 8) × ((v : types.fleet-Vehicle) × (get_elem? fleet.old s.at ≡ Some v) × (get_elem? v.seats s.place ≡ Some who) × (fleet.new ≡ set fleet.old s.at (specs.reseat…"
+      },
+      {
+       "kind": "ensures",
+       "label": "nothing",
+       "text": "result ≡ None → fleet.new ≡ fleet.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "gone",
+       "text": "specs.sound_fleet fleet.old → 0 < who → specs.places who fleet.new ≡ 0"
+      },
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "specs.sound_fleet fleet.old → specs.sound_fleet fleet.new"
+      }
+     ]
+    },
+    {
+     "fn": "moved",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "done",
+       "text": "result ≡ true → (v : types.fleet-Vehicle) × (get_elem? fleet.old i ≡ Some v) × (length ride ≤ 200) × (fleet.new ≡ set fleet.old i (specs.carried v how ride area_x area_y))"
+      },
+      {
+       "kind": "ensures",
+       "label": "nothing",
+       "text": "result ≡ false → fleet.new ≡ fleet.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "specs.sound_fleet fleet.old → specs.sound_fleet fleet.new"
+      }
+     ]
+    },
+    {
+     "fn": "over",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "moved",
+       "text": "result ≡ true → (s : types.fleet-Sat) × (v : types.fleet-Vehicle) × (get_elem? fleet.old s.at ≡ Some v) × (get_elem? v.seats s.place ≡ Some who) × (get_elem? v.seats place ≡ Some 0) × (fleet.new ≡ set fleet.old s.at (specs.reseated v (set …"
+      },
+      {
+       "kind": "ensures",
+       "label": "nothing",
+       "text": "result ≡ false → fleet.new ≡ fleet.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "specs.sound_fleet fleet.old → specs.sound_fleet fleet.new"
+      }
+     ]
+    },
+    {
+     "fn": "seat_of",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "hit",
+       "text": "(s : types.fleet-Sat) → result ≡ Some s → (0 < who) × (s.at < length fleet.now) × (s.place < 8) × ((v : types.fleet-Vehicle) × (get_elem? fleet.now s.at ≡ Some v) × (get_elem? v.seats s.place ≡ Some who))"
+      },
+      {
+       "kind": "ensures",
+       "label": "miss",
+       "text": "result ≡ None → 0 < who → specs.all_of specs.well fleet.now → specs.places who fleet.now ≡ 0"
+      }
+     ]
+    },
+    {
+     "fn": "seats_told",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "short",
+       "text": "length result ≤ 8"
+      },
+      {
+       "kind": "ensures",
+       "label": "same",
+       "text": "specs.well v.now → result ≡ v.now.seats"
+      }
+     ]
+    },
+    {
+     "fn": "vacant",
+     "file": "world/areas/src/fleet.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "yes",
+       "text": "result ≡ true → specs.vacant seats.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "no",
+       "text": "result ≡ false → specs.vacant seats.now → ⊥"
+      }
+     ]
+    },
+    {
      "fn": "find",
      "file": "world/areas/src/goods.rt",
      "clauses": [
@@ -8792,289 +9047,12 @@
        "text": "length graves.old ≤ 4096 → length graves.new ≤ 4096"
       }
      ]
-    },
-    {
-     "fn": "is_dead",
-     "file": "world/areas/src/graves.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "dead",
-       "text": "result ≡ true → (i : ℕ) × (g : types.graves-Grave) × (get_elem? graves.now i ≡ Some g) × (g.id ≡ id)"
-      },
-      {
-       "kind": "ensures",
-       "label": "alive",
-       "text": "result ≡ false → specs.NoGrave graves.now id"
-      }
-     ]
-    },
-    {
-     "fn": "crowd",
-     "file": "world/areas/src/ground.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ specs.crowd area_x area_y things.now"
-      }
-     ]
-    },
-    {
-     "fn": "drag",
-     "file": "world/areas/src/ground.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "together",
-       "text": "(x : ℕ) → specs.count_in x bag.new + specs.lying x things.new ≡ specs.count_in x bag.old + specs.lying x things.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ false → (bag.new ≡ bag.old) × (things.new ≡ things.old)"
-      },
-      {
-       "kind": "ensures",
-       "label": "neat",
-       "text": "specs.Neat bag.old → specs.Neat bag.new"
-      }
-     ]
-    },
-    {
-     "fn": "dress",
-     "file": "world/areas/src/ground.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "together",
-       "text": "(x : ℕ) → specs.count_in x bag.new + specs.lying x things.new ≡ specs.count_in x bag.old + specs.lying x things.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ false → (bag.new ≡ bag.old) × (things.new ≡ things.old)"
-      },
-      {
-       "kind": "ensures",
-       "label": "neat",
-       "text": "specs.Neat bag.old → specs.Neat bag.new"
-      }
-     ]
-    },
-    {
-     "fn": "find",
-     "file": "world/areas/src/ground.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "hit",
-       "text": "(i : ℕ) → result ≡ Some i → (i < length things.now) × specs.FirstThing things.now i id"
-      },
-      {
-       "kind": "ensures",
-       "label": "miss",
-       "text": "result ≡ None → specs.NoThing things.now id"
-      }
-     ]
-    },
-    {
-     "fn": "lay",
-     "file": "world/areas/src/ground.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "together",
-       "text": "(x : ℕ) → specs.owed_in x owed.new + specs.lying x things.new ≡ specs.owed_in x owed.old + specs.lying x things.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ false → things.new ≡ things.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "room",
-       "text": "length things.old ≤ 4096 → length things.new ≤ 4096"
-      },
-      {
-       "kind": "ensures",
-       "label": "crowd",
-       "text": "(x y : ℕ) → specs.crowd x y things.old ≤ 64 → specs.crowd x y things.new ≤ 64"
-      },
-      {
-       "kind": "ensures",
-       "label": "long",
-       "text": "length owed.new ≤ length owed.old"
-      }
-     ]
-    },
-    {
-     "fn": "pick",
-     "file": "world/areas/src/ground.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "together",
-       "text": "(x : ℕ) → specs.count_in x bag.new + specs.lying x things.new ≡ specs.count_in x bag.old + specs.lying x things.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ false → (bag.new ≡ bag.old) × (things.new ≡ things.old)"
-      },
-      {
-       "kind": "ensures",
-       "label": "neat",
-       "text": "specs.Neat bag.old → specs.Neat bag.new"
-      },
-      {
-       "kind": "ensures",
-       "label": "picked",
-       "text": "result ≡ true → (i : ℕ) × specs.FirstThing things.old i id × ((things.new ≡ specs.but things.old i) ⊎ ((t : types.ground-Thing) × (things.new ≡ set things.old i t) × (t.id ≡ id)))"
-      }
-     ]
-    },
-    {
-     "fn": "put",
-     "file": "world/areas/src/ground.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "together",
-       "text": "(x : ℕ) → specs.count_in x bag.new + specs.lying x things.new ≡ specs.count_in x bag.old + specs.lying x things.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ false → (bag.new ≡ bag.old) × (things.new ≡ things.old)"
-      },
-      {
-       "kind": "ensures",
-       "label": "neat",
-       "text": "specs.Neat bag.old → specs.Neat bag.new"
-      },
-      {
-       "kind": "ensures",
-       "label": "placed",
-       "text": "result ≡ true → (t : types.ground-Thing) × (things.new ≡ things.old ++ [ t ]) × (t.id ≡ spot.id) × (0 < length t.list) × specs.NoThing things.old spot.id × (specs.Neat bag.old → specs.Loose t.list)"
-      },
-      {
-       "kind": "ensures",
-       "label": "room",
-       "text": "length things.old ≤ 4096 → length things.new ≤ 4096"
-      },
-      {
-       "kind": "ensures",
-       "label": "crowd",
-       "text": "(x y : ℕ) → specs.crowd x y things.old ≤ 64 → specs.crowd x y things.new ≤ 64"
-      }
-     ]
-    },
-    {
-     "fn": "door",
-     "file": "world/areas/src/resets.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "due",
-       "text": "(d : types.save-Door) → result ≡ Some d → (get_elem? doors.old i ≡ Some d) × specs.Due eyes.now d.area_x d.area_y d.touched after now × (doors.new ≡ specs.but doors.old i)"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ None → doors.new ≡ doors.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "waits",
-       "text": "result ≡ None → (d : types.save-Door) → get_elem? doors.old i ≡ Some d → specs.Due eyes.now d.area_x d.area_y d.touched after now → ⊥"
-      }
-     ]
-    },
-    {
-     "fn": "grave",
-     "file": "world/areas/src/resets.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "due",
-       "text": "(g : types.graves-Grave) → result ≡ Some g → (get_elem? graves.old i ≡ Some g) × specs.Due eyes.now g.area_x g.area_y g.touched after now × (graves.new ≡ specs.but graves.old i)"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ None → graves.new ≡ graves.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "waits",
-       "text": "result ≡ None → (g : types.graves-Grave) → get_elem? graves.old i ≡ Some g → specs.Due eyes.now g.area_x g.area_y g.touched after now → ⊥"
-      }
-     ]
-    },
-    {
-     "fn": "house",
-     "file": "world/areas/src/resets.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "due",
-       "text": "result ≡ true → (h : types.goods-House) × (get_elem? houses.old i ≡ Some h) × specs.Due eyes.now h.area_x h.area_y h.touched after now × (0 < length h.marks) × (houses.new ≡ set houses.old i (specs.refilled h))"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ false → houses.new ≡ houses.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "waits",
-       "text": "result ≡ false → (h : types.goods-House) → get_elem? houses.old i ≡ Some h → specs.Due eyes.now h.area_x h.area_y h.touched after now → length h.marks ≡ 0"
-      }
-     ]
-    },
-    {
-     "fn": "is_due",
-     "file": "world/areas/src/resets.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "yes",
-       "text": "result ≡ true → specs.Due eyes.now area_x area_y touched after now"
-      },
-      {
-       "kind": "ensures",
-       "label": "no",
-       "text": "result ≡ false → specs.Due eyes.now area_x area_y touched after now → ⊥"
-      }
-     ]
-    },
-    {
-     "fn": "thing",
-     "file": "world/areas/src/resets.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "due",
-       "text": "(t : types.ground-Thing) → result ≡ Some t → (get_elem? things.old i ≡ Some t) × specs.Due eyes.now t.area_x t.area_y t.touched after now × (things.new ≡ specs.but things.old i)"
-      },
-      {
-       "kind": "ensures",
-       "label": "nothing",
-       "text": "result ≡ None → things.new ≡ things.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "waits",
-       "text": "result ≡ None → (t : types.ground-Thing) → get_elem? things.old i ≡ Some t → specs.Due eyes.now t.area_x t.area_y t.touched after now → ⊥"
-      }
-     ]
     }
    ],
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "master",
-   "source": "a6:branch:master@2026-12-26T03:24:31Z#f3c23bf4"
+   "source": "a6:branch:master@2026-12-26T11:22:05Z#f3c23bf4"
   },
   "amising6-ai-financial-formal-verification": {
    "tier": "not-applicable",
@@ -10607,7 +10585,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:15:18Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:45:35Z#44136fa3"
   },
   "apenugon-maraca-rt": {
    "rt_files": 1,
@@ -31738,10 +31716,10 @@
    "source": "a6:branch:master@2026-12-22T02:42:53Z#44136fa3"
   },
   "clar17y-pocketrealm-rattle": {
-   "rt_files": 396,
+   "rt_files": 414,
    "rs_dialect_files": 0,
-   "antt_files": 302,
-   "bazel_files": 199,
+   "antt_files": 310,
+   "bazel_files": 203,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": false,
@@ -31869,6 +31847,8 @@
     "//realm/pack:pack",
     "//realm/places/probe:probe",
     "//realm/places:places",
+    "//realm/pvp/probe:probe",
+    "//realm/pvp:pvp",
     "//realm/quests/probe:probe",
     "//realm/quests:quests",
     "//realm/relics/probe:probe",
@@ -31887,6 +31867,8 @@
     "//realm/shares:shares",
     "//realm/sitegate/probe:probe",
     "//realm/sitegate:sitegate",
+    "//realm/siteplay/probe:probe",
+    "//realm/siteplay:siteplay",
     "//realm/smith/probe:probe",
     "//realm/smith:smith",
     "//realm/spoils:spoils",
@@ -31961,12 +31943,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 4558,
+   "contract_clauses": 4674,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 1322,
-   "pub_fns_specified": 435,
+   "pub_fns": 1452,
+   "pub_fns_specified": 467,
    "contracts": [
     {
      "fn": "read_champion",
@@ -33038,7 +33020,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T22:45:11Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T09:44:29Z#44136fa3"
   },
   "clasp-rt-clasp": {
    "rt_files": 39,
@@ -33199,9 +33181,9 @@
    "source": "a6:branch:main@2026-12-20T23:04:17Z#44136fa3"
   },
   "co-dh-ratrel": {
-   "rt_files": 301,
+   "rt_files": 303,
    "rs_dialect_files": 0,
-   "antt_files": 1381,
+   "antt_files": 1386,
    "bazel_files": 46,
    "has_specs": true,
    "has_proofs": true,
@@ -33268,12 +33250,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 6375,
+   "contract_clauses": 6431,
    "partial_fns": 66,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 1120,
-   "pub_fns_specified": 963,
+   "pub_fns": 1133,
+   "pub_fns_specified": 968,
    "contracts": [
     {
      "fn": "search",
@@ -33660,7 +33642,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:37:56Z#38b58031"
+   "source": "a6:branch:main@2026-12-26T11:13:18Z#38b58031"
   },
   "codechad101-rattle-bootstrap-study": {
    "tier": "not-applicable",
@@ -38589,7 +38571,7 @@
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T02:03:13Z#5c2f1cd5"
+   "source": "a6:branch:main@2026-12-26T10:29:56Z#5c2f1cd5"
   },
   "cre47e-rattle-prog-lang": {
    "tier": "not-applicable",
@@ -38763,9 +38745,9 @@
    "source": "a6:branch:main@2026-12-19T23:46:22Z#78a44c2b"
   },
   "crutcher-jattle": {
-   "rt_files": 318,
+   "rt_files": 320,
    "rs_dialect_files": 0,
-   "antt_files": 721,
+   "antt_files": 738,
    "bazel_files": 83,
    "has_specs": true,
    "has_proofs": true,
@@ -38879,12 +38861,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 6424,
-   "partial_fns": 619,
+   "contract_clauses": 6659,
+   "partial_fns": 631,
    "holes": 1,
    "label_style": "external",
-   "pub_fns": 1929,
-   "pub_fns_specified": 1790,
+   "pub_fns": 1963,
+   "pub_fns_specified": 1817,
    "contracts": [
     {
      "fn": "add",
@@ -39319,7 +39301,7 @@
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:52:06Z#6acdb8bf"
+   "source": "a6:branch:main@2026-12-26T11:45:48Z#6acdb8bf"
   },
   "cs21b043-rattle-bench": {
    "tier": "not-applicable",
@@ -39894,7 +39876,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:08:14Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T10:18:11Z#44136fa3"
   },
   "cykaan-rust2rattle": {
    "tier": "not-applicable",
@@ -39928,7 +39910,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:44:51Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T10:11:13Z#44136fa3"
   },
   "d-alvhor-rattle-notes": {
    "tier": "not-applicable",
@@ -45965,7 +45947,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:32:11Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T10:51:28Z#44136fa3"
   },
   "divij-bhoj-rattle-playground": {
    "tier": "not-applicable",
@@ -49179,7 +49161,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T22:37:04Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T10:26:30Z#44136fa3"
   },
   "droptops-rattle-arm64": {
    "tier": "not-applicable",
@@ -50611,10 +50593,10 @@
    "source": "a6:branch:main@2026-12-21T04:31:53Z#30d04cf6"
   },
   "electronjoe-stateright-rattle": {
-   "rt_files": 184,
+   "rt_files": 257,
    "rs_dialect_files": 0,
    "antt_files": 34,
-   "bazel_files": 54,
+   "bazel_files": 72,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -50634,8 +50616,14 @@
     "//engine-both:stateright_both",
     "//engine-upstream:stateright_upstream",
     "//engine:stateright_engine",
+    "//examples/backends:backends",
     "//examples/channel:channel",
     "//examples/cli:example_cli",
+    "//examples/commit:commit",
+    "//examples/ctl_certificate:ctl_certificate",
+    "//examples/finite:finite",
+    "//examples/heartbeat:heartbeat",
+    "//examples/heartbeat:heartbeat_model",
     "//examples/increment:increment",
     "//examples/increment:increment_model",
     "//examples/increment_lock:increment_lock",
@@ -50643,23 +50631,34 @@
     "//examples/interaction:interaction",
     "//examples/interaction:interaction_model",
     "//examples/lab:lab",
+    "//examples/leader:leader",
+    "//examples/leader:leader_model",
     "//examples/linearizable_register:linearizable_register",
     "//examples/linearizable_register:linearizable_register_model",
     "//examples/lww_register:lww_register",
     "//examples/lww_register:lww_register_model",
+    "//examples/matched:bench_ring",
+    "//examples/matched:matched",
+    "//examples/mutations:mutation_cases",
+    "//examples/mutations:mutations",
     "//examples/paxos:paxos",
     "//examples/paxos:paxos_model",
     "//examples/raft:raft",
     "//examples/raft:raft_model",
     "//examples/retry:retry",
+    "//examples/scale:scale",
     "//examples/single_copy_register:single_copy_register",
     "//examples/single_copy_register:single_copy_register_model",
+    "//examples/temporal_bench:tl_bench",
     "//examples/timers:timers",
     "//examples/timers:timers_model",
     "//examples/two_phase:two_phase",
     "//examples/two_phase:two_phase_model",
+    "//examples/udp:example_udp",
+    "//examples/wireless:wireless",
     "//frontend:sr_frontend",
     "//history:stateright_history",
+    "//integration/lasso-worker:lasso_suite",
     "//json:sr_json",
     "//kernel/fair:sr_kernel_fair",
     "//kernel/ltl:sr_kernel_ltl",
@@ -50672,15 +50671,20 @@
     "//tests/certify:test_certify",
     "//tests/checker_basics:checker_basics",
     "//tests/checker_bench:checker_bench",
+    "//tests/checker_explorer:checker_explorer",
     "//tests/checker_liveness:checker_liveness",
     "//tests/checker_models:checker_models",
     "//tests/checker_simulation:checker_simulation",
+    "//tests/doctests:test_doctests",
     "//tests/examples:test_examples",
+    "//tests/heartbeat:test_heartbeat",
     "//tests/history:test_history",
     "//tests/kernel:test_kernel",
     "//tests/kernel_fair:test_kernel_fair",
     "//tests/kernel_ltl:test_kernel_ltl",
     "//tests/kernel_word:test_kernel_word",
+    "//tests/lasso:test_lasso",
+    "//tests/leader:test_leader",
     "//tests/semantics:test_semantics",
     "//tests/semantics_brute:test_semantics_brute",
     "//tests/support:test_support",
@@ -50703,7 +50707,7 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 460,
+   "pub_fns": 733,
    "pub_fns_specified": 16,
    "contracts": [
     {
@@ -50936,7 +50940,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-22T09:05:09Z#a0b7dd7f"
+   "source": "a6:branch:main@2026-12-26T11:29:29Z#a0b7dd7f"
   },
   "elefthei-rattle": {
    "tier": "not-applicable",
@@ -50975,7 +50979,7 @@
   "empt-y-cairn-os": {
    "rt_files": 2,
    "rs_dialect_files": 0,
-   "antt_files": 14,
+   "antt_files": 16,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -51004,7 +51008,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "master",
-   "source": "a6:branch:master@2026-12-25T22:24:42Z#44136fa3"
+   "source": "a6:branch:master@2026-12-26T11:04:51Z#44136fa3"
   },
   "emrekardas-bob-native": {
    "rt_files": 0,
@@ -59114,7 +59118,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T00:08:46Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:16:00Z#44136fa3"
   },
   "grandimam-fang": {
    "rt_files": 18,
@@ -60931,7 +60935,7 @@
    "source": "a6:branch:main@2026-12-21T16:00:35Z#44136fa3"
   },
   "h1km4t1ll0-ratchet": {
-   "rt_files": 57,
+   "rt_files": 63,
    "rs_dialect_files": 0,
    "antt_files": 1,
    "bazel_files": 0,
@@ -60952,12 +60956,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 163,
+   "contract_clauses": 176,
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 312,
-   "pub_fns_specified": 48,
+   "pub_fns": 333,
+   "pub_fns_specified": 51,
    "contracts": [
     {
      "fn": "chat_tool",
@@ -61578,7 +61582,7 @@
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T09:01:10Z#38b58031"
+   "source": "a6:branch:main@2026-12-26T11:45:03Z#38b58031"
   },
   "haalp-r2r": {
    "tier": "not-applicable",
@@ -148192,7 +148196,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:39:36Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:47:21Z#44136fa3"
   },
   "kayyo321-amber": {
    "rt_files": 67,
@@ -150623,9 +150627,9 @@
    "source": "a6:branch:main@2026-12-19T12:12:33Z#c91d71ca"
   },
   "kohbanye-rill": {
-   "rt_files": 80,
+   "rt_files": 83,
    "rs_dialect_files": 0,
-   "antt_files": 296,
+   "antt_files": 300,
    "bazel_files": 15,
    "has_specs": true,
    "has_proofs": true,
@@ -150662,12 +150666,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 1212,
+   "contract_clauses": 1270,
    "partial_fns": 47,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 237,
-   "pub_fns_specified": 211,
+   "pub_fns": 259,
+   "pub_fns_specified": 232,
    "contracts": [
     {
      "fn": "echoed",
@@ -150907,6 +150911,21 @@
      ]
     },
     {
+     "fn": "write_items",
+     "file": "packages/codec/src/enums.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.variant_written (specs.field_name spelled.now) (Some (types.Array (types.json-Json-list-back items)))"
+      },
+      {
+       "kind": "ensures",
+       "label": "text",
+       "text": "specs.is_text (specs.field_name spelled.now)"
+      }
+     ]
+    },
+    {
      "fn": "write_nothing",
      "file": "packages/codec/src/enums.rt",
      "clauses": [
@@ -151043,32 +151062,12 @@
        "text": "result ≡ specs.fields_of (map (λ name. specs.field_name name.now) spelled.now) value"
       }
      ]
-    },
-    {
-     "fn": "after",
-     "file": "packages/codec/src/text.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "byte < 128"
-      },
-      {
-       "kind": "ensures",
-       "label": "found",
-       "text": "(rest : _) → result ≡ Some rest → input.now ≡ byte ∷ rest.now"
-      },
-      {
-       "kind": "ensures",
-       "label": "missing",
-       "text": "result ≡ None → (rest : List ℕ) → input.now ≢ byte ∷ rest"
-      }
-     ]
     }
    ],
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:42:19Z#b4c8c9ea"
+   "source": "a6:branch:main@2026-12-26T11:06:29Z#b4c8c9ea"
   },
   "konoyo-014-waverattle": {
    "rt_files": 32,
@@ -162448,7 +162447,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-22T07:13:06Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:15:56Z#44136fa3"
   },
   "marxist-leninist-rattle-qwen4-inference": {
    "rt_files": 39,
@@ -177683,7 +177682,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T08:38:39Z#38b58031"
+   "source": "a6:branch:main@2026-12-26T11:21:42Z#38b58031"
   },
   "nanda070-rattle-type": {
    "rt_files": 1,
@@ -177909,7 +177908,7 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 556,
+   "contract_clauses": 606,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "in-tree",
@@ -178268,7 +178267,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T21:38:22Z#b6cefaa1"
+   "source": "a6:branch:main@2026-12-26T07:36:50Z#b6cefaa1"
   },
   "ndokutovich-rattle-budget": {
    "rt_files": 2,
@@ -183571,7 +183570,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:39:34Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:20:57Z#44136fa3"
   },
   "opencolin-rattle-trigger": {
    "rt_files": 5,
@@ -183919,7 +183918,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T09:02:23Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:48:28Z#44136fa3"
   },
   "openworld-lab-open-rustide": {
    "tier": "not-applicable",
@@ -202954,7 +202953,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:36:55Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:47:32Z#44136fa3"
   },
   "rattle-foundation-rattle-template": {
    "tier": "not-applicable",
@@ -206029,7 +206028,7 @@
    "source": "a6:branch:main@2026-12-26T06:29:39Z#38b58031"
   },
   "rattlebell-sqlite": {
-   "rt_files": 1096,
+   "rt_files": 1127,
    "rs_dialect_files": 0,
    "antt_files": 1,
    "bazel_files": 0,
@@ -206054,13 +206053,13 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 3883,
+   "pub_fns": 4125,
    "pub_fns_specified": 0,
    "contracts": [],
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:20:41Z#38b58031"
+   "source": "a6:branch:main@2026-12-26T11:43:54Z#38b58031"
   },
   "rattlefive-dev-rattlefive": {
    "tier": "not-applicable",
@@ -206671,7 +206670,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T02:24:58Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:36:25Z#44136fa3"
   },
   "rattlerack-rack": {
    "tier": "not-applicable",
@@ -209198,7 +209197,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-21T22:23:34Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:05:36Z#44136fa3"
   },
   "razvangeangu-rattle": {
    "tier": "not-applicable",
@@ -214389,10 +214388,10 @@
    "source": "a6:tag:v0.3.0@e7daa9b7e158ece87089ca69c46a1b26faa4b124#2d40a69b"
   },
   "rois1995-cfd-rattle": {
-   "rt_files": 81,
+   "rt_files": 95,
    "rs_dialect_files": 0,
-   "antt_files": 128,
-   "bazel_files": 36,
+   "antt_files": 148,
+   "bazel_files": 39,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": false,
@@ -214403,6 +214402,15 @@
     ""
    ],
    "rattle_targets": [
+    "//blocks1d/bounds:blocks1d_bounds",
+    "//blocks1d/bounds:blocks1d_bounds.bad_error",
+    "//blocks1d/bounds:blocks1d_bounds.bad_face",
+    "//blocks1d/bounds:blocks1d_bounds.bad_test",
+    "//blocks1d/bounds:blocks1d_bounds.bad_totals",
+    "//blocks1d/bounds:blocks1d_bounds.bad_untested",
+    "//blocks1d/bounds_run:blocks1d_bounds_run",
+    "//blocks1d/bounds_run:blocks1d_bounds_run.bad_column",
+    "//blocks1d/bounds_run:blocks1d_bounds_run.bad_number",
     "//blocks1d/burgers:blocks1d_burgers",
     "//blocks1d/burgers:blocks1d_burgers.bad_order",
     "//blocks1d/burgers:blocks1d_burgers.bad_value",
@@ -214442,6 +214450,11 @@
     "//blocks1d/lax:blocks1d_lax",
     "//blocks1d/lax:blocks1d_lax.bad_check",
     "//blocks1d/lax_run:blocks1d_lax_run",
+    "//blocks1d/positive:blocks1d_positive",
+    "//blocks1d/positive:blocks1d_positive.bad_run",
+    "//blocks1d/positive:blocks1d_positive.bad_step",
+    "//blocks1d/positive:blocks1d_positive.bad_tight",
+    "//blocks1d/positive:blocks1d_positive.bad_uncapped",
     "//blocks1d/ring:blocks1d_ring",
     "//blocks1d/scheme:blocks1d_scheme",
     "//blocks1d/scheme:blocks1d_scheme.bad_closed",
@@ -214496,12 +214509,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 1251,
+   "contract_clauses": 1290,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 645,
-   "pub_fns_specified": 611,
+   "pub_fns": 688,
+   "pub_fns_specified": 636,
    "contracts": [
     {
      "fn": "physical_flux_f64",
@@ -214620,6 +214633,180 @@
      ]
     },
     {
+     "fn": "run_near",
+     "file": "blocks1d/bounds/bad_error/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "R-TimeRule.good_time rule.now t0"
+      },
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ specs.true → specs.NearPath C N (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (F-FluxBlock.face_real flux.now) (F-NearFlux.error flux.now) (λ k. specs.rounding (F-NearFlux.size f…"
+      }
+     ]
+    },
+    {
+     "fn": "run_near",
+     "file": "blocks1d/bounds/bad_face/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "R-TimeRule.good_time rule.now t0"
+      },
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ specs.true → specs.NearPath C N (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (F-FluxBlock.face_real flux.now) (F-NearFlux.error flux.now) (λ k. specs.rounding (F-NearFlux.size f…"
+      }
+     ]
+    },
+    {
+     "fn": "run_near",
+     "file": "blocks1d/bounds/bad_test/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "R-TimeRule.good_time rule.now t0"
+      },
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ specs.true → specs.NearPath C N (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (F-FluxBlock.face_real flux.now) (F-NearFlux.error flux.now) (λ k. specs.rounding (F-NearFlux.size f…"
+      }
+     ]
+    },
+    {
+     "fn": "run_near",
+     "file": "blocks1d/bounds/bad_totals/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "R-TimeRule.good_time rule.now t0"
+      },
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ specs.true → specs.NearPath C N (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (F-FluxBlock.face_real flux.now) (F-NearFlux.error flux.now) (λ k. specs.rounding (F-NearFlux.size f…"
+      }
+     ]
+    },
+    {
+     "fn": "run_near",
+     "file": "blocks1d/bounds/bad_untested/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "R-TimeRule.good_time rule.now t0"
+      },
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ specs.true → specs.NearPath C N (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (F-FluxBlock.face_real flux.now) (F-NearFlux.error flux.now) (λ k. specs.rounding (F-NearFlux.size f…"
+      }
+     ]
+    },
+    {
+     "fn": "run_near",
+     "file": "blocks1d/bounds/src/lib.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "R-TimeRule.good_time rule.now t0"
+      },
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ specs.true → specs.NearPath C N (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (F-FluxBlock.face_real flux.now) (F-NearFlux.error flux.now) (λ k. specs.rounding (F-NearFlux.size f…"
+      }
+     ]
+    },
+    {
+     "fn": "burgers_case",
+     "file": "blocks1d/bounds_run/bad_column/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ true → specs.BurgersPath result.steps u0.now result.t result.u × specs.Drift 0 4730 result.steps u0.now result.u"
+      }
+     ]
+    },
+    {
+     "fn": "burgers_start",
+     "file": "blocks1d/bounds_run/bad_column/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.Jump result"
+      }
+     ]
+    },
+    {
+     "fn": "gas_case",
+     "file": "blocks1d/bounds_run/bad_column/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ true → specs.GasPath result.steps u0.now result.t result.u × specs.Drift 0 97 result.steps u0.now result.u × specs.Drift 1 1614 result.steps u0.now result.u × specs.Drift 2 45486 result.steps u0.now result.u"
+      }
+     ]
+    },
+    {
+     "fn": "burgers_case",
+     "file": "blocks1d/bounds_run/bad_number/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ true → specs.BurgersPath result.steps u0.now result.t result.u × specs.Drift 0 4730 result.steps u0.now result.u"
+      }
+     ]
+    },
+    {
+     "fn": "burgers_start",
+     "file": "blocks1d/bounds_run/bad_number/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.Jump result"
+      }
+     ]
+    },
+    {
+     "fn": "gas_case",
+     "file": "blocks1d/bounds_run/bad_number/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ true → specs.GasPath result.steps u0.now result.t result.u × specs.Drift 0 97 result.steps u0.now result.u × specs.Drift 1 1613 result.steps u0.now result.u × specs.Drift 2 45486 result.steps u0.now result.u"
+      }
+     ]
+    },
+    {
+     "fn": "burgers_case",
+     "file": "blocks1d/bounds_run/src/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ true → specs.BurgersPath result.steps u0.now result.t result.u × specs.Drift 0 4730 result.steps u0.now result.u"
+      }
+     ]
+    },
+    {
+     "fn": "burgers_start",
+     "file": "blocks1d/bounds_run/src/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.Jump result"
+      }
+     ]
+    },
+    {
+     "fn": "gas_case",
+     "file": "blocks1d/bounds_run/src/main.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result.ok ≡ true → specs.GasPath result.steps u0.now result.t result.u × specs.Drift 0 97 result.steps u0.now result.u × specs.Drift 1 1614 result.steps u0.now result.u × specs.Drift 2 45486 result.steps u0.now result.u"
+      }
+     ]
+    },
+    {
      "fn": "rusanov_flux_f64",
      "file": "blocks1d/burgers/bad_order/main.rt",
      "clauses": [
@@ -214686,208 +214873,6 @@
       {
        "kind": "ensures",
        "text": "IsFinite result × (result ≡ specs.rusanov_flux_ieee u_l u_r)"
-      }
-     ]
-    },
-    {
-     "fn": "step_burgers_1d",
-     "file": "blocks1d/burgers/src/main.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.AllBounded8 u.now × specs.BoundedLambda lambda"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.StepResult8 lambda u.now result"
-      }
-     ]
-    },
-    {
-     "fn": "physical_flux_f64",
-     "file": "blocks1d/burgers_concrete/src/main.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.BoundedState u"
-      },
-      {
-       "kind": "ensures",
-       "text": "IsFinite result × (result ≡ specs.physical_flux_ieee u)"
-      }
-     ]
-    },
-    {
-     "fn": "rusanov_flux_f64",
-     "file": "blocks1d/burgers_concrete/src/main.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.BoundedState u_l × specs.BoundedState u_r"
-      },
-      {
-       "kind": "ensures",
-       "text": "IsFinite result × (result ≡ specs.rusanov_flux_ieee u_l u_r)"
-      }
-     ]
-    },
-    {
-     "fn": "step_burgers_1d",
-     "file": "blocks1d/burgers_concrete/src/main.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.AllBounded8 u.now × specs.BoundedLambda lambda"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.StepResult8 lambda u.now result"
-      }
-     ]
-    },
-    {
-     "fn": "wave_speed_f64",
-     "file": "blocks1d/burgers_concrete/src/main.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.BoundedState u_l × specs.BoundedState u_r"
-      },
-      {
-       "kind": "ensures",
-       "text": "IsFinite result × (result ≡ specs.wave_speed_ieee u_l u_r) × (real result ≡ specs.wave_speed (real u_l) (real u_r))"
-      }
-     ]
-    },
-    {
-     "fn": "rusanov_flux_f64",
-     "file": "blocks1d/burgers_turns/src/main.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.BoundedState u_l × specs.BoundedState u_r"
-      },
-      {
-       "kind": "ensures",
-       "text": "IsFinite result × (result ≡ specs.rusanov_flux_ieee u_l u_r)"
-      }
-     ]
-    },
-    {
-     "fn": "step_burgers_1d",
-     "file": "blocks1d/burgers_turns/src/main.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.AllBounded8 u.now × specs.BoundedLambda lambda"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.StepResult8 lambda u.now result"
-      }
-     ]
-    },
-    {
-     "fn": "all_ok",
-     "file": "blocks1d/cells/bad_copy/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ true → specs.AllGood (length u.now) (F-FluxBlock.good flux.now) u.now"
-      }
-     ]
-    },
-    {
-     "fn": "faces",
-     "file": "blocks1d/cells/bad_copy/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(length out.old ≡ length u.now) × ((i : specs.ℕ) → i < length u.now → F-FluxBlock.good flux.now (specs.row u.now i))"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.FacesOf C (length u.now) (F-FluxBlock.face_ieee flux.now) u.now out.new × (specs.Size (2 ^ 42) result × (result ≡ specs.top_speed (F-FluxBlock.speed_ieee flux.now) u.now (length u.now) (length u.now)))"
-      }
-     ]
-    },
-    {
-     "fn": "run",
-     "file": "blocks1d/cells/bad_copy/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(length f.old ≡ length u.old) × (length next.old ≡ length u.old) × R-TimeRule.good_time rule.now t0"
-      },
-      {
-       "kind": "ensures",
-       "text": "result.ok ≡ true → specs.Trajectory C (length u.old) (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (R-TimeRule.before_end rule.now) (R-TimeRule.lam_ieee rule.now) (R-TimeRule.time_ieee rule.…"
-      }
-     ]
-    },
-    {
-     "fn": "step",
-     "file": "blocks1d/cells/bad_copy/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(length f.old ≡ length u.now) × (length out.old ≡ length u.now) × specs.Size 1024 k × ((i : specs.ℕ) → i < length u.now → F-FluxBlock.good flux.now (specs.row u.now i))"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.StepOf C (length u.now) k (F-FluxBlock.face_ieee flux.now) u.now out.new × specs.ExactStepKeeps (length u.now) (F-FluxBlock.face_real flux.now) u.now"
-      }
-     ]
-    },
-    {
-     "fn": "update",
-     "file": "blocks1d/cells/bad_copy/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(length out.old ≡ length u.now) × (length f.now ≡ length u.now) × specs.Size 1024 k × ((i : specs.ℕ) → i < length u.now → specs.EachSize 1024 C (specs.row u.now i)) × ((i : specs.ℕ) → i < length u.now → specs.EachSize (2 ^ 60) C (specs.row…"
-      },
-      {
-       "kind": "ensures",
-       "text": "(i : specs.ℕ) → i < length u.now → specs.EachIs (2 ^ 80) C (specs.new_ieee k (specs.row u.now i) (specs.row f.now i) (specs.row f.now (specs.prev (length u.now) i))) (specs.row out.new i)"
-      }
-     ]
-    },
-    {
-     "fn": "all_ok",
-     "file": "blocks1d/cells/bad_place/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ true → specs.AllGood (length u.now) (F-FluxBlock.good flux.now) u.now"
-      }
-     ]
-    },
-    {
-     "fn": "faces",
-     "file": "blocks1d/cells/bad_place/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(length out.old ≡ length u.now) × ((i : specs.ℕ) → i < length u.now → F-FluxBlock.good flux.now (specs.row u.now i))"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.FacesOf C (length u.now) (F-FluxBlock.face_ieee flux.now) u.now out.new × (specs.Size (2 ^ 42) result × (result ≡ specs.top_speed (F-FluxBlock.speed_ieee flux.now) u.now (length u.now) (length u.now)))"
-      }
-     ]
-    },
-    {
-     "fn": "run",
-     "file": "blocks1d/cells/bad_place/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "(length f.old ≡ length u.old) × (length next.old ≡ length u.old) × R-TimeRule.good_time rule.now t0"
-      },
-      {
-       "kind": "ensures",
-       "text": "result.ok ≡ true → specs.Trajectory C (length u.old) (F-FluxBlock.good flux.now) (F-FluxBlock.face_ieee flux.now) (F-FluxBlock.speed_ieee flux.now) (R-TimeRule.before_end rule.now) (R-TimeRule.lam_ieee rule.now) (R-TimeRule.time_ieee rule.…"
       }
      ]
     }
@@ -214895,7 +214880,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T23:23:47Z#b4acfd13"
+   "source": "a6:branch:main@2026-12-26T11:45:50Z#b4acfd13"
   },
   "romansklenar-advent-of-code-2026": {
    "tier": "not-applicable",
@@ -221644,7 +221629,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:47:03Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T10:04:12Z#44136fa3"
   },
   "second-state-rattle-wasm": {
    "tier": "not-applicable",
@@ -224062,7 +224047,7 @@
    "partial_fns": 5,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 2455,
+   "pub_fns": 2461,
    "pub_fns_specified": 220,
    "contracts": [
     {
@@ -224381,7 +224366,7 @@
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T06:55:45Z#3962db71"
+   "source": "a6:branch:main@2026-12-26T10:26:48Z#3962db71"
   },
   "shubhs650-struct-solver-rattle": {
    "rt_files": 287,
@@ -229725,7 +229710,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:34:26Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T11:10:29Z#44136fa3"
   },
   "tann2019-coil": {
    "rt_files": 2,
@@ -232045,7 +232030,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T08:01:24Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T09:13:39Z#44136fa3"
   },
   "thomasparas-qoi": {
    "rt_files": 6,
@@ -233093,7 +233078,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T06:17:58Z#623cde66"
+   "source": "a6:branch:main@2026-12-26T10:40:28Z#623cde66"
   },
   "tracemachina-rules-rattle": {
    "rt_files": 1,
@@ -233170,7 +233155,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-24T13:55:43Z#44136fa3"
+   "source": "a6:branch:main@2026-12-26T10:43:56Z#44136fa3"
   },
   "trapperl-guarantee-lab": {
    "tier": "not-applicable",
@@ -233241,7 +233226,7 @@
    "source": "a6:tag:v0.1.0@188ccc8f7b6919c0aef98464478bea1d8c4d2ecd#44136fa3"
   },
   "tsigafoos-sccl-ais": {
-   "rt_files": 80,
+   "rt_files": 82,
    "rs_dialect_files": 0,
    "antt_files": 1,
    "bazel_files": 1,
@@ -233268,13 +233253,13 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 827,
+   "pub_fns": 854,
    "pub_fns_specified": 0,
    "contracts": [],
    "cli_build": null,
    "tier": "memory-safe",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-26T07:07:36Z#5b134a40"
+   "source": "a6:branch:main@2026-12-26T11:47:16Z#5b134a40"
   },
   "tsk-brc-rattle-ledger": {
    "rt_files": 0,
@@ -237024,7 +237009,7 @@
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-25T21:06:01Z#f08728d3"
+   "source": "a6:branch:main@2026-12-26T09:18:09Z#f08728d3"
   },
   "vegalabshq-rattle-bootstrap": {
    "tier": "not-applicable",
@@ -237785,7 +237770,7 @@
    "source": "a6:branch:main@2026-12-26T03:43:52Z#44136fa3"
   },
   "velofy-fastdive": {
-   "rt_files": 23,
+   "rt_files": 26,
    "rs_dialect_files": 0,
    "antt_files": 2,
    "bazel_files": 0,
@@ -237810,7 +237795,7 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 123,
+   "pub_fns": 168,
    "pub_fns_specified": 4,
    "contracts": [
     {
@@ -237856,8 +237841,8 @@
    ],
    "cli_build": "proved",
    "tier": "end-to-end",
-   "ref": "v1.9.0",
-   "source": "a6:tag:v1.9.0@43f34e8569001bdb799d6b58534198d563203042#44136fa3"
+   "ref": "v2.0.0",
+   "source": "a6:tag:v2.0.0@2a226fa29af6131c9b939a782470acf2c878e9a9#44136fa3"
   },
   "velofy-recoon": {
    "rt_files": 6,
@@ -240071,8 +240056,8 @@
    "contracts": [],
    "cli_build": null,
    "label_style": null,
-   "ref": "v0.6.10",
-   "source": "a6:tag:v0.6.10@597342a3785cff62b0aa690e5352021562161b10#44136fa3"
+   "ref": "v0.6.12",
+   "source": "a6:tag:v0.6.12@4dd7012c449816e58509320b1d50bb5653fc99b3#44136fa3"
   },
   "wurly200a-rattle-demos": {
    "tier": "not-applicable",
