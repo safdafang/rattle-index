@@ -1,0 +1,17 @@
+id = "peabrane-antt-probability"
+name = "antt-probability"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "proof-libraries"
+tags = ["probability", "markov-chains", "monte-carlo", "detailed-balance"]
+repo = "https://github.com/PeaBrane/antt-probability"
+description = "Connects finite random programs to transition matrices by counting input tapes. Includes proofs for conditioning, stationary schedules and replica swaps, with an optional adapter for rational probabilities."
+platforms = []
+
+[build]
+system = "antt"
+mount = "Probability"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false
