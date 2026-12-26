@@ -111,7 +111,7 @@ jobs:
           )
           if [ -z "$sha" ]; then echo "::warning::TOOLCHAIN.json names no upstream commit"; exit 1; fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@v5
+      - uses: actions/cache@v6
         id: cache
         with:
           path: antt-bin
