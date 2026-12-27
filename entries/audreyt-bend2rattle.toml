@@ -5,7 +5,7 @@ kind = "tool"
 category = "compilers-and-vms"
 tags = ["bend", "transpiler", "certificates", "self-hosting"]
 repo = "https://github.com/audreyt/bend2rattle"
-description = "Translates Bend 2 programs, and the laws about them, into Rattle crates with contracts and proofs. On request, Bend first proves that the translation agrees with the original, and nothing is written if it cannot."
+description = "Translates Bend 2 programs, and the laws about them, into Rattle crates. Bend checks that the translation agrees with the original, AnTT proves the laws, and one command also tries changed rules and compares native, Rust and WebAssembly answers."
 platforms = ["linux", "macos"]
 
 [native]
