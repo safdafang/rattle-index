@@ -3,9 +3,9 @@ name = "cascabel"
 ecosystem = "rattle"
 kind = "crate"
 category = "networking"
-tags = ["web-framework", "package-manager", "monorepo"]
+tags = ["web-framework", "websocket", "json", "xlsx", "pdf", "csv", "money", "datetime", "uuid", "http"]
 repo = "https://github.com/jsl/cascabel"
-description = "Monorepo with the Cascabel web framework, the Shed package manager and shared libraries for contract-checked software."
+description = "Experimental web framework with typed routes, plus libraries that work without it: JSON codec, CSV, PDF and XLSX writers, dates, exact money, UUIDs, media types and WebSocket framing. Stated contracts of those libraries are proved; the server is proved memory-safe only, its behaviour tested."
 platforms = ["linux"]
 
 [build]
