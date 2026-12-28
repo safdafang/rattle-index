@@ -1,0 +1,16 @@
+id = "reachjalil-lemmadb"
+name = "LemmaDB"
+ecosystem = "rattle"
+kind = "app"
+category = "databases"
+tags = ["postgresql-compatible", "sql", "transactions", "crash-recovery", "mvcc"]
+repo = "https://github.com/reachjalil/lemmadb"
+description = "Research-preview SQL server for PostgreSQL clients. AnTT theorems cover the design of recovery, snapshots and indexes; the Rattle compiler has not accepted the engine yet, so it runs as generated Rust that is tested, not proved."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+targets = ["//engine/lemma_core:lemma_core"]
+
+[native]
+foreign_shims = false
