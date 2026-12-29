@@ -1,0 +1,17 @@
+id = "peabrane-antt-numerics"
+name = "antt-numerics"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "proof-libraries"
+tags = ["rounding", "floating-point", "error-bounds", "quantization"]
+repo = "https://github.com/PeaBrane/antt-numerics"
+description = "Counts exactly how many integer draws pass a strict threshold. Bounds the resulting error and proves when uncertainty cannot change a comparison, with an optional bridge to RattleFloats."
+platforms = []
+
+[build]
+system = "antt"
+mount = "Numerics"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false
