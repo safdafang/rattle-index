@@ -1,0 +1,17 @@
+id = "peabrane-antt-algorithms"
+name = "antt-algorithms"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "proof-libraries"
+tags = ["search", "optimization", "dynamic-programming", "sliding-window"]
+repo = "https://github.com/PeaBrane/antt-algorithms"
+description = "Certifies both an attainable score and a bound on every competitor. Includes first-match and absence proofs, one-row dynamic programming and an optional signed window library."
+platforms = []
+
+[build]
+system = "antt"
+mount = "Algorithms"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false
