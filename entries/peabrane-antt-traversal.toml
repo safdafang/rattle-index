@@ -1,0 +1,17 @@
+id = "peabrane-antt-traversal"
+name = "antt-traversal"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "proof-libraries"
+tags = ["graph", "reachability", "breadth-first-search", "worklist"]
+repo = "https://github.com/PeaBrane/antt-traversal"
+description = "Connects queue slots to nonzero vertex ranks and proves that an unmarked vertex leaves room for another insertion. A separate closure argument works with any choice of vertices and moves."
+platforms = []
+
+[build]
+system = "antt"
+mount = "Traversal"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false
