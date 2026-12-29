@@ -1,0 +1,17 @@
+id = "backendcat-cocircle"
+name = "cocircle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["computational-geometry", "exact-predicates", "orientation", "in-circle"]
+repo = "https://github.com/BackendCat/cocircle"
+description = "Exact geometry for points with signed 64-bit coordinates: which way three points turn, whether a point is in a circle or triangle or on a segment, whether two segments meet. Proved to answer without overflow or rounding; allocates no heap memory. Unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "cocircle"
+targets = ["//:cocircle"]
+
+[native]
+foreign_shims = false

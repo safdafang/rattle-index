@@ -1,0 +1,17 @@
+id = "backendcat-rarch"
+name = "rarch"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["arch-linux", "pacman", "pacnew", "upgrade-preview"]
+repo = "https://github.com/BackendCat/rarch"
+description = "Run before pacman -Syu on Arch: names local changes to packaged files that the upgrade would overwrite, remove or leave unused. The table that decides each file is proved; the Python that reads packages and the disk is only tested, and install scripts are not foreseen. Unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rarch"
+targets = ["//cli:judge", "//review:rarch_review"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "backendcat-evtx"
+name = "evtx"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["windows-event-log", "evtx", "forensics", "incident-response"]
+repo = "https://github.com/BackendCat/evtx"
+description = "Turns Windows .evtx logs into JSON or XML on Linux or macOS, finds damaged and hidden events, and lists gaps and clock changes. Proved: its split of a log into parts counts each input byte exactly once. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "evtx"
+targets = ["//cli:evtx", "//:framing"]
+
+[native]
+foreign_shims = false

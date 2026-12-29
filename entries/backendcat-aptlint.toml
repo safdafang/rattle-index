@@ -1,0 +1,17 @@
+id = "backendcat-aptlint"
+name = "aptlint"
+ecosystem = "rattle"
+kind = "tool"
+category = "text-and-parsing"
+tags = ["apt", "debian", "packages-index", "linter"]
+repo = "https://github.com/BackendCat/aptlint"
+description = "Checks the index of your own Debian repository before you sign it: broken lines that make APT miss a dependency, missing fields, one version listed twice. Can also compare the packages with their checksums. The reader is proved; the checks on fields and packages are tested. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "aptlint"
+targets = ["//cli:cli", "//:aptlint"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "backendcat-keepmounts"
+name = "keepmounts"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["docker-compose", "volumes", "data-loss", "postgresql"]
+repo = "https://github.com/BackendCat/keepmounts"
+description = "Put before docker compose up, it refuses the start if a service would lose sight of its existing data, for instance after a renamed project folder or a move to PostgreSQL 18. The comparison of mounts is proved; the Python that asks Docker is tested. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "mounts"
+targets = ["//cli:locations", "//:mounts"]
+
+[native]
+foreign_shims = false

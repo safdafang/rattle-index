@@ -1,0 +1,17 @@
+id = "backendcat-git-verify-range"
+name = "git-verify-range"
+ecosystem = "rattle"
+kind = "tool"
+category = "crypto-and-security"
+tags = ["git", "commit-signing", "ssh-signatures", "deployment"]
+repo = "https://github.com/BackendCat/git-verify-range"
+description = "Gate for deploying from Git: approves a range only if each new commit, not just the latest, is signed with an SSH Ed25519 key from a list you keep. The decision over the commit table is proved; the script that reads Git is tested. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "git_verify_range"
+targets = ["//program:checker", "//:git_verify_range"]
+
+[native]
+foreign_shims = false

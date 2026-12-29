@@ -1,0 +1,17 @@
+id = "backendcat-layertrail"
+name = "layertrail"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["docker", "oci-image", "container-layers", "secrets"]
+repo = "https://github.com/BackendCat/layertrail"
+description = "Lists what a container image still holds although a later layer removed or overwrote it, such as a .env file, and can fail a CI job for it. Reads Docker, Podman and OCI archives. The decision for each path is proved; unpacking and the report are tested. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "layertrail"
+targets = ["//cli:layertrail", "//:layercheck"]
+
+[native]
+foreign_shims = false

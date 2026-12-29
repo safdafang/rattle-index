@@ -1,0 +1,17 @@
+id = "backendcat-attested"
+name = "attested"
+ecosystem = "rattle"
+kind = "app"
+category = "crypto-and-security"
+tags = ["sigstore", "slsa", "build-provenance", "supply-chain", "github-actions"]
+repo = "https://github.com/BackendCat/attested"
+description = "Tells offline whether the GitHub Actions workflow you name signed a build attestation for a downloaded file, and compares repository and tag. Proved: a yes applies to the bytes read and to each condition you asked. For public repositories; it does not say that the file is safe. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "attested"
+targets = ["//cli:attested_cli", "//review:review"]
+
+[native]
+foreign_shims = false

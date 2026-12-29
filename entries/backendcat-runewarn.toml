@@ -1,0 +1,17 @@
+id = "backendcat-runewarn"
+name = "runewarn"
+ecosystem = "rattle"
+kind = "tool"
+category = "text-and-parsing"
+tags = ["unicode", "trojan-source", "pre-commit", "github-actions", "linter"]
+repo = "https://github.com/BackendCat/runewarn"
+description = "Stops a Git change with invisible or direction-changing characters in its lines, as a command, a pre-commit hook or a GitHub Action. Proved: the scan of a UTF-8 file finds every character of its set or gives no result. Look-alike letters pass. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "runewarn"
+targets = ["//cli:cli", "//:runewarn"]
+
+[native]
+foreign_shims = false

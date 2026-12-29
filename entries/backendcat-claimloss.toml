@@ -1,0 +1,17 @@
+id = "backendcat-claimloss"
+name = "claimloss"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["kubernetes", "kubectl-plugin", "persistent-volumes", "snapshots"]
+repo = "https://github.com/BackendCat/claimloss"
+description = "kubectl plugin that previews which claims, disks and snapshots a deletion would take, and suggests a command that keeps the disk. Proved: the rule finds exactly the deletions in the graph it is given. Reading the cluster is tested. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "claims"
+targets = ["//cli:claimloss", "//:claims"]
+
+[native]
+foreign_shims = false

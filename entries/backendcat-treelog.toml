@@ -1,0 +1,17 @@
+id = "backendcat-treelog"
+name = "treelog"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["transparency-log", "merkle-tree", "checkpoint", "sumdb"]
+repo = "https://github.com/BackendCat/treelog"
+description = "Verifies answers of a transparency log such as sum.golang.org: that a head is signed, that an entry is in the log, and that a newer log begins with the older one. Proved, barring SHA-256 collisions. Ed25519 keys only, and it downloads nothing. Unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "treelog"
+targets = ["//:treelog", "//note:treelog_note"]
+
+[native]
+foreign_shims = false

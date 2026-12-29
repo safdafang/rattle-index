@@ -1,0 +1,17 @@
+id = "backendcat-unsatcert"
+name = "unsatcert"
+ecosystem = "rattle"
+kind = "crate"
+category = "verification-and-auditing"
+tags = ["sat", "unsat-proofs", "lrat", "proof-checker"]
+repo = "https://github.com/BackendCat/unsatcert"
+description = "Replays the LRAT certificate of a SAT solver, text or binary, as a library or from the command line. Proved for both: a formula file that is accepted has no satisfying assignment."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "unsatcert"
+targets = ["//checker:unsatcert", "//cli:unsatcert_cli"]
+
+[native]
+foreign_shims = false

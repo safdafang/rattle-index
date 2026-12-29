@@ -1,0 +1,17 @@
+id = "backendcat-dkim"
+name = "dkim"
+ecosystem = "rattle"
+kind = "app"
+category = "crypto-and-security"
+tags = ["dkim", "email", "signature-verification"]
+repo = "https://github.com/BackendCat/dkim"
+description = "Verifies the DKIM signatures of a saved mail offline and shows what they leave unsigned, such as an extra Subject or lines at the end. Proved: the text shown as signed is what the key verified. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "dkim"
+targets = ["//cli:dkim_check", "//:dkim"]
+
+[native]
+foreign_shims = false

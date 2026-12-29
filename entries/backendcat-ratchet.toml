@@ -1,0 +1,17 @@
+id = "backendcat-ratchet"
+name = "ratchet"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["matrix", "olm", "megolm", "end-to-end-encryption"]
+repo = "https://github.com/BackendCat/ratchet"
+description = "Encryption of messages for clients of the chat protocol Matrix: Olm between devices, Megolm for rooms, and the secret storage that holds the keys for cross-signing. That messages are written and read as the protocol describes is proved, secrecy is not. An unaudited experiment."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "ratchet"
+targets = ["//:ratchet"]
+
+[native]
+foreign_shims = false

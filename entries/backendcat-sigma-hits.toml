@@ -1,0 +1,17 @@
+id = "backendcat-sigma-hits"
+name = "sigma-hits"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["sigma", "detection-rules", "windows-event-log", "forensics"]
+repo = "https://github.com/BackendCat/sigma-hits"
+description = "Runs Sigma detection rules on the events that evtx reads from Windows logs, and names the rules that were refused, had no records of their log or lacked a field, so that no hits does not pass for clean. How conditions combine is proved; loading rules is tested. Unaudited."
+platforms = ["linux", "macos"]
+
+[build]
+system = "bazel"
+module = "sigma_hits"
+targets = ["//cli:sigma_hits", "//:sigma"]
+
+[native]
+foreign_shims = false

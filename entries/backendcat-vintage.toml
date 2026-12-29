@@ -1,0 +1,17 @@
+id = "backendcat-vintage"
+name = "vintage"
+ecosystem = "rattle"
+kind = "app"
+category = "crypto-and-security"
+tags = ["age", "file-encryption", "post-quantum", "ml-kem"]
+repo = "https://github.com/BackendCat/vintage"
+description = "File encryption that exchanges files with age and rage, with post-quantum keys by default, as a program and a library. Proved: within the size and work limits, the same passphrase brings back every byte. Secrecy rests on the ciphers and is not proved. Unaudited."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "vintage"
+targets = ["//programs/vintage_cli:vintage_cli", "//:vintage"]
+
+[native]
+foreign_shims = false
