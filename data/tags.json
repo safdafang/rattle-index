@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-29T10:03:29Z",
+ "fetched_at": "2026-12-29T13:53:48Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -684,6 +684,26 @@
    }
   },
   "apenugon-maraca": {
+   "v0.1.31": {
+    "commit": "adc074fbd6786065cd4608aa243d7d73f954dd80",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "v0.1.30": {
+    "commit": "bd23cfd5224f9b21453922b27c08d397d6272986",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "v0.1.29": {
+    "commit": "5fedde46bfb69c180ecfe74277d917df3516222a",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "v0.1.28": {
+    "commit": "2f8fa60225e49850c1ba64b9882312bbeebc1acd",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.1.27": {
     "commit": "b821a766bcce539ef25070b13b722d55f49bfe2f",
     "first_seen": "2026-12-29",
@@ -3312,6 +3332,16 @@
    }
   },
   "disturbing-rattle": {
+   "compiler-d4473546c9ccba88": {
+    "commit": "f0454d300b674d07565bfa7b2df0ae3b1d7405d1",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "compiler-aa149f18748e8fb3": {
+    "commit": "8655a4be4a92852dcf397ec1648e6b539c203f0f",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "toolchain-0f23e9cff": {
     "commit": "0f23e9cff4f0ba812a656591576ed6ca3ed231ad",
     "first_seen": "2026-12-28",
@@ -4259,6 +4289,11 @@
    }
   },
   "fazzatti-rattle-soroban": {
+   "v0.3.0": {
+    "commit": "f16f477f97b1a1822f8b1269d26c38c519794e63",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.2.0": {
     "commit": "2ab13d42415289b8c05bcf8e1cfac56d29dbe44d",
     "first_seen": "2026-12-21",
@@ -4587,6 +4622,11 @@
    }
   },
   "hardt-llc-hum": {
+   "v0.1.0-alpha.47": {
+    "commit": "d899f27ecf5cc6405372c3b6d6baeb77215dc3db",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.1.0-alpha.46": {
     "commit": "d5bc44b45a80f18adb692a17570b420908be0416",
     "first_seen": "2026-12-29",
@@ -5425,6 +5465,16 @@
    }
   },
   "jiayaoqijia-eth-cl-rattle": {
+   "v0.5.5": {
+    "commit": "51b22a18b4a8573a6e58fa962629eee65b0c5c8f",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "v0.5.4": {
+    "commit": "e9f8873a7821a391430810065ff296b2edb65532",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.5.3": {
     "commit": "32df904beb911d11afec18de716c78ba67abca05",
     "first_seen": "2026-12-29",
@@ -6392,6 +6442,16 @@
    }
   },
   "lewis-root-engineer-buddy": {
+   "buddy-rattle-v0.7.0-experimental": {
+    "commit": "808f1bcd6e4ba3acd9cc5966a34ee622aa1201ad",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "buddy-rattle-v0.7.0-arm64-experimental": {
+    "commit": "808f1bcd6e4ba3acd9cc5966a34ee622aa1201ad",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "buddy-rattle-v0.6.1-experimental": {
     "commit": "e343c93d84a03efc6aca52822f723e53cc5e1fef",
     "first_seen": "2026-12-29",
@@ -6812,6 +6872,11 @@
    }
   },
   "maokami-proofline": {
+   "v0.8.0-beta.5": {
+    "commit": "0d60037064b88c5d266fccdbc11924f82932bedd",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.8.0-beta.4": {
     "commit": "185c73c23ac1543d1f0874ca10d14ac6cb1e850a",
     "first_seen": "2026-12-29",
@@ -6907,6 +6972,11 @@
    }
   },
   "marxist-leninist-rattle": {
+   "rattle-f-2026.12.29-win-linux": {
+    "commit": "768cacab7721ae888855683b4cb9c346a212822f",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v2026.12.28-win-linux": {
     "commit": "1b95fa7bf2d8a91fb306443384eac80e53905396",
     "first_seen": "2026-12-28",
@@ -10743,6 +10813,11 @@
    }
   },
   "rattlery-action": {
+   "v0.9.0": {
+    "commit": "63f9f522e5c8bf28cca7c16847eccd27463b446d",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.8.0": {
     "commit": "8c77586e7875078dbabec441a6bf433c41f53825",
     "first_seen": "2026-12-29",
@@ -10840,6 +10915,11 @@
    }
   },
   "rattlery-rtly": {
+   "v0.20.1": {
+    "commit": "1034d5cc3eeec7430401f326963eca32dc664347",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.20.0": {
     "commit": "54fe10ec7f2beb4cfaa3de8865c550ae6fdd4b3a",
     "first_seen": "2026-12-29",
@@ -10997,6 +11077,11 @@
    }
   },
   "rattlery-seeds": {
+   "v0.5.2": {
+    "commit": "21a03f48e8bb56023103fffb9d08d3e6a187febf",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.4.1": {
     "commit": "32ce7be64be32372719fa73344652ba660a6dce3",
     "first_seen": "2026-12-29",
@@ -11120,6 +11205,11 @@
    }
   },
   "rattlesql-rattlesql": {
+   "v0.3.0": {
+    "commit": "b8811a8938d16c798660b76f416e9358d961a57f8eee7181935084856a2638cd",
+    "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
    "v0.2.2": {
     "commit": "c508059b28263d4b5e6c49223373f244237434c1a2ac3a14e28eae2bca185d67",
     "first_seen": "2026-12-29",

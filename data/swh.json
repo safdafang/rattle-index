@@ -1,24 +1,24 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T14:47:21Z",
+ "updated_at": "2026-12-29T13:54:12Z",
  "entries": {
   "0xhayd3n-threert": {
    "url": "https://github.com/0xHayd3n/threert",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:14Z",
-   "checked_at": "2026-12-28T14:47:14Z"
+   "checked_at": "2026-12-29T13:54:05Z"
   },
   "0xmassi-rattle-tls": {
    "url": "https://github.com/0xMassi/rattle-tls",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:15Z",
-   "checked_at": "2026-12-28T14:47:15Z"
+   "checked_at": "2026-12-29T13:54:06Z"
   },
   "0xr3da-rattle-graph": {
    "url": "https://github.com/0xR3da/rattle-graph",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:16Z",
-   "checked_at": "2026-12-28T14:47:16Z"
+   "checked_at": "2026-12-29T13:54:08Z"
   },
   "0xr3da-rattle-linalg": {
    "url": "https://github.com/0xR3da/rattle-linalg",
@@ -52,7 +52,7 @@
    "url": "https://github.com/alex-janjic/aero-verified",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:18Z",
-   "checked_at": "2026-12-28T14:47:18Z"
+   "checked_at": "2026-12-29T13:54:09Z"
   },
   "alexvresearch-rattle-dataframe": {
    "url": "https://github.com/alexvresearch/rattle-dataframe",
@@ -66,7 +66,7 @@
    "url": "https://github.com/alexvresearch/rattle-machine-learning",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:19Z",
-   "checked_at": "2026-12-28T14:47:19Z"
+   "checked_at": "2026-12-29T13:54:11Z"
   },
   "alexvresearch-rattle-tensor": {
    "url": "https://github.com/alexvresearch/rattle-tensor",
@@ -413,13 +413,13 @@
    "url": "https://github.com/RattleSQL/RattleSQL",
    "status": "pending",
    "requested_at": "2026-12-23T12:38:05Z",
-   "checked_at": "2026-12-28T14:47:07Z"
+   "checked_at": "2026-12-29T13:54:02Z"
   },
   "roflcopterpanda-rattle-network": {
    "url": "https://github.com/roflcopterpanda/rattle-network",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:12Z",
-   "checked_at": "2026-12-28T14:47:12Z"
+   "checked_at": "2026-12-29T13:54:03Z"
   },
   "ryogrid-jomodb-rattle": {
    "url": "https://github.com/ryogrid/JomoDB_rattle",
@@ -446,6 +446,11 @@
    "snapshot": "307902db42e151af3d781c32f37edf42ffce819d",
    "last_visit": "2026-12-23T12:38:13Z",
    "checked_at": "2026-12-25T12:33:37Z"
+  },
+  "schwentker-unproven-change": {
+   "url": "https://github.com/schwentker/unproven-change",
+   "status": "none",
+   "checked_at": "2026-12-29T13:54:01Z"
   },
   "shubhs650-linear-buckling-solver-rattle": {
    "url": "https://github.com/shubhs650/linear-buckling-solver-rattle",

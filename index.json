@@ -2,9 +2,9 @@
   "$schema": "https://safdafang.github.io/rattle-index/schema/index.schema.json",
   "format": "rattle-index",
   "version": 1,
-  "generated_at": "2026-12-29T10:04:01Z",
-  "meta_fetched_at": "2026-12-29T10:03:29Z",
-  "audited_at": "2026-12-29T10:03:59Z",
+  "generated_at": "2026-12-29T13:54:14Z",
+  "meta_fetched_at": "2026-12-29T13:53:48Z",
+  "audited_at": "2026-12-29T13:54:01Z",
   "compat": {
     "toolchain": "0.2.0",
     "upstream_commit": "3237c1496bb7",
@@ -173,7 +173,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-28T07:52:57Z",
       "created": "2026-12-18T20:56:48Z",
-      "stars": 4687,
+      "stars": 4748,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -593,7 +593,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-20T10:27:19Z",
       "created": "2026-12-19T18:23:00Z",
-      "stars": 1788,
+      "stars": 1796,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -1064,9 +1064,9 @@
       "latest_tag": "v0.1.0",
       "tag_count": 7,
       "default_branch": "main",
-      "last_commit": "2026-12-29T06:59:25Z",
+      "last_commit": "2026-12-29T12:59:10Z",
       "created": "2026-12-19T06:18:05Z",
-      "stars": 344,
+      "stars": 345,
       "license": "GPL-3.0",
       "license_source": "github",
       "platforms": [],
@@ -1154,7 +1154,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-22T15:28:21Z",
       "created": "2026-12-21T20:09:17Z",
-      "stars": 329,
+      "stars": 330,
       "license": "none",
       "license_source": "github",
       "platforms": [],
@@ -1585,9 +1585,9 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T06:58:44Z",
+      "last_commit": "2026-12-29T13:05:57Z",
       "created": "2026-12-19T09:20:21Z",
-      "stars": 142,
+      "stars": 144,
       "license": "Apache-2.0",
       "license_source": "github",
       "platforms": [
@@ -1660,7 +1660,7 @@
       "latest_tag": "v0.1.0-preview.4",
       "tag_count": 4,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:57:52Z",
+      "last_commit": "2026-12-29T13:07:33Z",
       "created": "2026-12-22T11:49:49Z",
       "stars": 119,
       "license": "Apache-2.0",
@@ -1733,9 +1733,9 @@
       "latest_tag": null,
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:24:23Z",
+      "last_commit": "2026-12-29T10:39:54Z",
       "created": "2026-12-19T14:07:01Z",
-      "stars": 110,
+      "stars": 111,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -3021,9 +3021,9 @@
       "latest_tag": "v0.18.0",
       "tag_count": 19,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:59:31Z",
+      "last_commit": "2026-12-29T13:39:04Z",
       "created": "2026-12-19T10:28:27Z",
-      "stars": 61,
+      "stars": 63,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -4082,7 +4082,7 @@
       "latest_tag": "v0.0.6",
       "tag_count": 7,
       "default_branch": "main",
-      "last_commit": "2026-12-27T21:27:29Z",
+      "last_commit": "2026-12-29T10:46:03Z",
       "created": "2026-12-19T14:30:38Z",
       "stars": 51,
       "license": "other",
@@ -5019,12 +5019,12 @@
       "page": "https://safdafang.github.io/rattle-index/e/rattlery-rtly/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.20.0",
-      "tag_count": 31,
+      "latest_tag": "v0.20.1",
+      "tag_count": 32,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:00:54Z",
+      "last_commit": "2026-12-29T13:28:54Z",
       "created": "2026-12-19T20:58:32Z",
-      "stars": 39,
+      "stars": 40,
       "license": "Apache-2.0",
       "license_source": "github",
       "platforms": [],
@@ -5055,7 +5055,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.20.0"
+        "audited_ref": "v0.20.1"
       },
       "compat": {
         "linux": {
@@ -6310,7 +6310,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "master",
-      "last_commit": "2026-12-29T01:17:08Z",
+      "last_commit": "2026-12-29T12:16:18Z",
       "created": "2026-12-19T00:43:32Z",
       "stars": 20,
       "license": "MIT",
@@ -7449,9 +7449,9 @@
       "latest_tag": "v0.3.1",
       "tag_count": 4,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:02:49Z",
+      "last_commit": "2026-12-29T13:20:26Z",
       "created": "2026-12-19T15:02:16Z",
-      "stars": 16,
+      "stars": 17,
       "license": "GPL-3.0",
       "license_source": "github",
       "platforms": [
@@ -8196,7 +8196,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-28T21:11:11Z",
+      "last_commit": "2026-12-29T13:11:54Z",
       "created": "2026-12-20T17:06:52Z",
       "stars": 14,
       "license": "CC0-1.0",
@@ -9604,7 +9604,7 @@
       "latest_tag": "v0.6.0",
       "tag_count": 6,
       "default_branch": "main",
-      "last_commit": "2026-12-28T05:36:51Z",
+      "last_commit": "2026-12-29T12:29:15Z",
       "created": "2026-12-20T05:08:08Z",
       "stars": 12,
       "license": "CC0-1.0",
@@ -10670,7 +10670,7 @@
       "latest_tag": null,
       "tag_count": 21,
       "default_branch": "main",
-      "last_commit": "2026-12-29T08:27:18Z",
+      "last_commit": "2026-12-29T13:41:21Z",
       "created": "2026-12-19T17:35:50Z",
       "stars": 11,
       "license": "Apache-2.0",
@@ -10740,7 +10740,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-29T05:16:35Z",
+      "last_commit": "2026-12-29T11:14:26Z",
       "created": "2026-12-21T06:25:47Z",
       "stars": 11,
       "license": "MIT",
@@ -10879,7 +10879,7 @@
       "latest_tag": "v0.1.30",
       "tag_count": 31,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:42:03Z",
+      "last_commit": "2026-12-29T13:34:11Z",
       "created": "2026-12-19T09:51:53Z",
       "stars": 10,
       "license": "Apache-2.0",
@@ -11348,7 +11348,7 @@
       "latest_tag": "v0.2.0",
       "tag_count": 2,
       "default_branch": "master",
-      "last_commit": "2026-12-29T09:55:01Z",
+      "last_commit": "2026-12-29T13:25:43Z",
       "created": "2026-12-19T19:13:12Z",
       "stars": 9,
       "license": "Apache-2.0",
@@ -12456,10 +12456,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/rattlesql-rattlesql/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.2.2",
-      "tag_count": 4,
+      "latest_tag": "v0.3.0",
+      "tag_count": 5,
       "default_branch": "main",
-      "last_commit": "2026-12-29T07:20:23Z",
+      "last_commit": "2026-12-29T12:51:13Z",
       "created": "2026-12-19T23:02:36Z",
       "stars": 8,
       "license": "MIT",
@@ -12484,17 +12484,17 @@
         "project_file": null,
         "native_extensions": [],
         "entry": null,
-        "ref": "v0.2.2",
+        "ref": "v0.3.0",
         "pinned": true,
-        "commit": "c508059b28263d4b5e6c49223373f244237434c1a2ac3a14e28eae2bca185d67",
+        "commit": "b8811a8938d16c798660b76f416e9358d961a57f8eee7181935084856a2638cd",
         "in_tree": null,
-        "snippet": "bazel_dep(name = \"rattlesql\")\ngit_override(\n    module_name = \"rattlesql\",\n    remote = \"https://github.com/RattleSQL/RattleSQL.git\",\n    commit = \"c508059b28263d4b5e6c49223373f244237434c1a2ac3a14e28eae2bca185d67\",\n)\n# In BUILD.bazel deps: \"@rattlesql//:rattlesql\""
+        "snippet": "bazel_dep(name = \"rattlesql\")\ngit_override(\n    module_name = \"rattlesql\",\n    remote = \"https://github.com/RattleSQL/RattleSQL.git\",\n    commit = \"b8811a8938d16c798660b76f416e9358d961a57f8eee7181935084856a2638cd\",\n)\n# In BUILD.bazel deps: \"@rattlesql//:rattlesql\""
       },
       "audit": {
         "tier": "partial",
         "rt_files": 42,
         "rs_dialect_files": 0,
-        "antt_files": 12,
+        "antt_files": 13,
         "bazel_files": 6,
         "has_specs": true,
         "has_proofs": true,
@@ -12508,7 +12508,7 @@
         "axioms": [],
         "contract_clauses": 89,
         "partial_fns": 0,
-        "pub_fns": 355,
+        "pub_fns": 364,
         "pub_fns_specified": 16,
         "contracts": [
           {
@@ -12920,7 +12920,7 @@
           }
         ],
         "holes": 0,
-        "audited_ref": "v0.2.2"
+        "audited_ref": "v0.3.0"
       },
       "compat": {
         "linux": {
@@ -13507,7 +13507,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-22T21:56:12Z",
+      "last_commit": "2026-12-29T12:45:33Z",
       "created": "2026-12-19T17:17:57Z",
       "stars": 7,
       "license": "Apache-2.0",
@@ -14511,6 +14511,75 @@
           "compiler": "3237c1496bb7",
           "toolchain": "0.2.0",
           "ran_at": "2026-12-28T13:12:17Z"
+        }
+      },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
+      "id": "oxura-rattle-lsp",
+      "name": "rattle-core (oxura)",
+      "ecosystem": "rattle",
+      "kind": "editor",
+      "category": "editor-support",
+      "tags": [
+        "language-server",
+        "structural-editing",
+        "ai-agents"
+      ],
+      "description": "Language server written in Rattle itself that relies on the compiler for code intelligence and structural edits.",
+      "repo": "https://github.com/oxura/rattle-core",
+      "url": "https://github.com/oxura/rattle-core",
+      "page": "https://safdafang.github.io/rattle-index/e/oxura-rattle-lsp/",
+      "available": true,
+      "archived": false,
+      "latest_tag": "v0.2.0",
+      "tag_count": 6,
+      "default_branch": "main",
+      "last_commit": "2026-12-24T10:47:48Z",
+      "created": "2026-12-19T14:04:21Z",
+      "stars": 6,
+      "license": "Apache-2.0",
+      "license_source": "github",
+      "platforms": [],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": null,
+      "build": null,
+      "audit": {
+        "tier": "not-applicable",
+        "rt_files": 0,
+        "rs_dialect_files": 0,
+        "antt_files": 0,
+        "bazel_files": 0,
+        "has_specs": false,
+        "has_proofs": false,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": false,
+        "proved_false_targets": [],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 0,
+        "partial_fns": 0,
+        "pub_fns": 0,
+        "pub_fns_specified": 0,
+        "contracts": [],
+        "holes": 0,
+        "audited_ref": "v0.2.0"
+      },
+      "compat": {
+        "linux": {
+          "status": "skip",
+          "reason": "editor plugin",
+          "compiler": "3237c1496bb7",
+          "toolchain": "0.2.0",
+          "ran_at": "2026-12-28T13:50:53Z"
         }
       },
       "deps": [],
@@ -16681,10 +16750,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/apenugon-maraca/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.1.27",
-      "tag_count": 28,
+      "latest_tag": "v0.1.31",
+      "tag_count": 32,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:48:56Z",
+      "last_commit": "2026-12-29T13:49:21Z",
       "created": "2026-12-19T05:11:33Z",
       "stars": 5,
       "license": "Apache-2.0",
@@ -16717,7 +16786,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.1.27"
+        "audited_ref": "v0.1.31"
       },
       "compat": {
         "linux": {
@@ -16870,75 +16939,6 @@
           "compiler": "3237c1496bb7",
           "toolchain": "0.2.0",
           "ran_at": "2026-12-28T13:01:36Z"
-        }
-      },
-      "deps": [],
-      "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
-      "id": "oxura-rattle-lsp",
-      "name": "rattle-core (oxura)",
-      "ecosystem": "rattle",
-      "kind": "editor",
-      "category": "editor-support",
-      "tags": [
-        "language-server",
-        "structural-editing",
-        "ai-agents"
-      ],
-      "description": "Language server written in Rattle itself that relies on the compiler for code intelligence and structural edits.",
-      "repo": "https://github.com/oxura/rattle-core",
-      "url": "https://github.com/oxura/rattle-core",
-      "page": "https://safdafang.github.io/rattle-index/e/oxura-rattle-lsp/",
-      "available": true,
-      "archived": false,
-      "latest_tag": "v0.2.0",
-      "tag_count": 6,
-      "default_branch": "main",
-      "last_commit": "2026-12-24T10:47:48Z",
-      "created": "2026-12-19T14:04:21Z",
-      "stars": 5,
-      "license": "Apache-2.0",
-      "license_source": "github",
-      "platforms": [],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": null,
-      "build": null,
-      "audit": {
-        "tier": "not-applicable",
-        "rt_files": 0,
-        "rs_dialect_files": 0,
-        "antt_files": 0,
-        "bazel_files": 0,
-        "has_specs": false,
-        "has_proofs": false,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": false,
-        "proved_false_targets": [],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 0,
-        "partial_fns": 0,
-        "pub_fns": 0,
-        "pub_fns_specified": 0,
-        "contracts": [],
-        "holes": 0,
-        "audited_ref": "v0.2.0"
-      },
-      "compat": {
-        "linux": {
-          "status": "skip",
-          "reason": "editor plugin",
-          "compiler": "3237c1496bb7",
-          "toolchain": "0.2.0",
-          "ran_at": "2026-12-28T13:50:53Z"
         }
       },
       "deps": [],
@@ -17850,7 +17850,7 @@
       "latest_tag": null,
       "tag_count": 9,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:47:55Z",
+      "last_commit": "2026-12-29T13:16:52Z",
       "created": "2026-12-21T12:09:49Z",
       "stars": 4,
       "license": "MIT",
@@ -21183,7 +21183,7 @@
       "latest_tag": "1.0.0-alpha.3",
       "tag_count": 4,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:04:10Z",
+      "last_commit": "2026-12-29T11:11:46Z",
       "created": "2026-12-19T23:53:35Z",
       "stars": 3,
       "license": "Apache-2.0",
@@ -21442,6 +21442,67 @@
           "ran_at": "2026-12-28T13:50:53Z"
         }
       },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
+      "id": "christopherowen-rattle-arm64",
+      "name": "rattle-arm64",
+      "ecosystem": "rattle",
+      "kind": "fork",
+      "category": "compilers-and-vms",
+      "tags": [
+        "arm64",
+        "linux",
+        "machine-model"
+      ],
+      "description": "Fork that targets ARM64 Linux and compares its machine model with a real processor.",
+      "repo": "https://github.com/christopherowen/rattle-arm64",
+      "url": "https://github.com/christopherowen/rattle-arm64",
+      "page": "https://safdafang.github.io/rattle-index/e/christopherowen-rattle-arm64/",
+      "available": true,
+      "archived": false,
+      "latest_tag": null,
+      "tag_count": 0,
+      "default_branch": "main",
+      "last_commit": "2026-12-29T08:19:15Z",
+      "created": "2026-12-22T20:14:26Z",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "license_source": "github",
+      "platforms": [],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": "Adds ARM64 Linux programs and a machine model",
+      "build": null,
+      "audit": {
+        "tier": "not-applicable",
+        "rt_files": 0,
+        "rs_dialect_files": 0,
+        "antt_files": 0,
+        "bazel_files": 0,
+        "has_specs": false,
+        "has_proofs": false,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": false,
+        "proved_false_targets": [],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 0,
+        "partial_fns": 0,
+        "pub_fns": 0,
+        "pub_fns_specified": 0,
+        "contracts": [],
+        "holes": 0,
+        "audited_ref": "main"
+      },
+      "compat": null,
       "deps": [],
       "used_by": [],
       "transitive_deps": [],
@@ -22783,7 +22844,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-29T08:53:41Z",
+      "last_commit": "2026-12-29T11:26:03Z",
       "created": "2026-12-22T14:26:52Z",
       "stars": 3,
       "license": "Apache-2.0",
@@ -26812,6 +26873,101 @@
       "trust_closure": null
     },
     {
+      "id": "ry8h-discord-rt",
+      "name": "discord.rt",
+      "ecosystem": "rattle",
+      "kind": "crate",
+      "category": "networking",
+      "tags": [
+        "discord",
+        "bot",
+        "websocket"
+      ],
+      "description": "Library for Discord bots with an interface like discord.js. The author does not call it ready for production.",
+      "repo": "https://github.com/discordRT/discord.rt",
+      "url": "https://github.com/discordRT/discord.rt",
+      "page": "https://safdafang.github.io/rattle-index/e/ry8h-discord-rt/",
+      "available": true,
+      "archived": false,
+      "latest_tag": "v0.2.0",
+      "tag_count": 3,
+      "default_branch": "main",
+      "last_commit": "2026-12-29T13:47:45Z",
+      "created": "2026-12-22T03:37:27Z",
+      "stars": 2,
+      "license": "MIT",
+      "license_source": "github",
+      "platforms": [],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": null,
+      "build": {
+        "system": "bazel",
+        "module": "discord_rt",
+        "targets": [
+          "//:discord"
+        ],
+        "subdir": null,
+        "mount": null,
+        "project_file": null,
+        "native_extensions": [],
+        "entry": null,
+        "ref": "v0.2.0",
+        "pinned": true,
+        "commit": "91bbf5744258b8ab780e6f242854c2d380390017",
+        "in_tree": null,
+        "snippet": "bazel_dep(name = \"discord_rt\")\ngit_override(\n    module_name = \"discord_rt\",\n    remote = \"https://github.com/discordRT/discord.rt.git\",\n    commit = \"91bbf5744258b8ab780e6f242854c2d380390017\",\n)\n# In BUILD.bazel deps: \"@discord_rt//:discord\""
+      },
+      "audit": {
+        "tier": "unproved",
+        "rt_files": 77,
+        "rs_dialect_files": 0,
+        "antt_files": 0,
+        "bazel_files": 3,
+        "has_specs": false,
+        "has_proofs": false,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": true,
+        "proved_false_targets": [
+          "//:discord",
+          "//codegen:codegen",
+          "//codegen:generate",
+          "//examples/quickstart:quickstart"
+        ],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 0,
+        "partial_fns": 0,
+        "pub_fns": 11168,
+        "pub_fns_specified": 0,
+        "contracts": [],
+        "holes": 0,
+        "audited_ref": "v0.2.0"
+      },
+      "compat": {
+        "linux": {
+          "status": "code",
+          "ref": "v0.1.0",
+          "stage": "prove",
+          "seconds": 8.6,
+          "commit": "ff0651530284deb8a753243cfad08730ef5364d9",
+          "detail": "every target built sets proved = False, so nothing was proved",
+          "compiler": "3237c1496bb7",
+          "toolchain": "0.2.0",
+          "ran_at": "2026-12-28T13:31:29Z",
+          "proof_checked_at": "2026-12-28T13:31:29Z"
+        }
+      },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
       "id": "olivetty-ecmascript-parser",
       "name": "ecmascript-parser",
       "ecosystem": "rattle",
@@ -28156,7 +28312,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:41:48Z",
+      "last_commit": "2026-12-29T13:43:04Z",
       "created": "2026-10-09T02:22:29Z",
       "stars": 2,
       "license": "MIT",
@@ -29096,67 +29252,6 @@
           "ran_at": "2026-12-28T13:27:19Z"
         }
       },
-      "deps": [],
-      "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
-      "id": "christopherowen-rattle-arm64",
-      "name": "rattle-arm64",
-      "ecosystem": "rattle",
-      "kind": "fork",
-      "category": "compilers-and-vms",
-      "tags": [
-        "arm64",
-        "linux",
-        "machine-model"
-      ],
-      "description": "Fork that targets ARM64 Linux and compares its machine model with a real processor.",
-      "repo": "https://github.com/christopherowen/rattle-arm64",
-      "url": "https://github.com/christopherowen/rattle-arm64",
-      "page": "https://safdafang.github.io/rattle-index/e/christopherowen-rattle-arm64/",
-      "available": true,
-      "archived": false,
-      "latest_tag": null,
-      "tag_count": 0,
-      "default_branch": "main",
-      "last_commit": "2026-12-29T08:19:15Z",
-      "created": "2026-12-22T20:14:26Z",
-      "stars": 2,
-      "license": "Apache-2.0",
-      "license_source": "github",
-      "platforms": [],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": "Adds ARM64 Linux programs and a machine model",
-      "build": null,
-      "audit": {
-        "tier": "not-applicable",
-        "rt_files": 0,
-        "rs_dialect_files": 0,
-        "antt_files": 0,
-        "bazel_files": 0,
-        "has_specs": false,
-        "has_proofs": false,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": false,
-        "proved_false_targets": [],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 0,
-        "partial_fns": 0,
-        "pub_fns": 0,
-        "pub_fns_specified": 0,
-        "contracts": [],
-        "holes": 0,
-        "audited_ref": "main"
-      },
-      "compat": null,
       "deps": [],
       "used_by": [],
       "transitive_deps": [],
@@ -30230,7 +30325,7 @@
       "latest_tag": "v0.4.0",
       "tag_count": 6,
       "default_branch": "main",
-      "last_commit": "2026-12-28T19:06:03Z",
+      "last_commit": "2026-12-29T11:24:41Z",
       "created": "2026-12-21T17:29:48Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -34456,7 +34551,7 @@
       "latest_tag": "v0.3.0",
       "tag_count": 4,
       "default_branch": "main",
-      "last_commit": "2026-12-28T20:54:43Z",
+      "last_commit": "2026-12-29T10:37:52Z",
       "created": "2026-12-18T21:09:06Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -34602,7 +34697,7 @@
       "latest_tag": "v0.0.20",
       "tag_count": 12,
       "default_branch": "main",
-      "last_commit": "2026-12-29T08:11:39Z",
+      "last_commit": "2026-12-29T13:49:16Z",
       "created": "2026-12-19T23:58:24Z",
       "stars": 2,
       "license": "MIT",
@@ -36686,7 +36781,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:09:47Z",
+      "last_commit": "2026-12-29T13:47:01Z",
       "created": "2026-12-21T08:23:12Z",
       "stars": 2,
       "license": "none",
@@ -36729,7 +36824,7 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 1786,
+        "contract_clauses": 1815,
         "partial_fns": 0,
         "pub_fns": 230,
         "pub_fns_specified": 225,
@@ -37063,6 +37158,11 @@
                 "kind": "ensures",
                 "label": "none",
                 "text": "result ≡ None → (l : Layout) → Image l (D-BlockDevice.disk d.old) (D-BlockDevice.capacity d.old) → ⊥"
+              },
+              {
+                "kind": "ensures",
+                "label": "groups",
+                "text": "(l : Layout) → result ≡ Some l → (fs : List (ℕ → ℕ → ℕ)) × Groups D-BlockDevice.group (D-BlockDevice.rest d.old) fs (D-BlockDevice.rest d.new) × OneByOne l (D-BlockDevice.disk d.old) fs"
               },
               {
                 "kind": "ensures",
@@ -41319,10 +41419,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/rattlery-action/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.8.0",
-      "tag_count": 19,
+      "latest_tag": "v0.9.0",
+      "tag_count": 20,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:22:21Z",
+      "last_commit": "2026-12-29T12:14:16Z",
       "created": "2026-12-19T20:58:58Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -41355,7 +41455,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.8.0"
+        "audited_ref": "v0.9.0"
       },
       "compat": {
         "linux": {
@@ -42658,7 +42758,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 1,
       "default_branch": "master",
-      "last_commit": "2026-12-29T09:24:21Z",
+      "last_commit": "2026-12-29T10:08:57Z",
       "created": "2026-12-21T02:44:03Z",
       "stars": 1,
       "license": "CC0-1.0",
@@ -44140,7 +44240,7 @@
       "latest_tag": "v0.2.2",
       "tag_count": 6,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:58:47Z",
+      "last_commit": "2026-12-29T13:26:59Z",
       "created": "2026-12-19T14:06:48Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -45088,7 +45188,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T08:23:11Z",
+      "last_commit": "2026-12-29T13:30:01Z",
       "created": "2026-12-19T20:58:50Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -45431,101 +45531,6 @@
           "toolchain": "0.2.0",
           "ran_at": "2026-12-28T14:40:00Z",
           "proof_checked_at": "2026-12-28T14:40:00Z"
-        }
-      },
-      "deps": [],
-      "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
-      "id": "ry8h-discord-rt",
-      "name": "discord.rt",
-      "ecosystem": "rattle",
-      "kind": "crate",
-      "category": "networking",
-      "tags": [
-        "discord",
-        "bot",
-        "websocket"
-      ],
-      "description": "Library for Discord bots with an interface like discord.js. The author does not call it ready for production.",
-      "repo": "https://github.com/discordRT/discord.rt",
-      "url": "https://github.com/discordRT/discord.rt",
-      "page": "https://safdafang.github.io/rattle-index/e/ry8h-discord-rt/",
-      "available": true,
-      "archived": false,
-      "latest_tag": "v0.2.0",
-      "tag_count": 3,
-      "default_branch": "main",
-      "last_commit": "2026-12-29T07:52:29Z",
-      "created": "2026-12-22T03:37:27Z",
-      "stars": 1,
-      "license": "MIT",
-      "license_source": "github",
-      "platforms": [],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": null,
-      "build": {
-        "system": "bazel",
-        "module": "discord_rt",
-        "targets": [
-          "//:discord"
-        ],
-        "subdir": null,
-        "mount": null,
-        "project_file": null,
-        "native_extensions": [],
-        "entry": null,
-        "ref": "v0.2.0",
-        "pinned": true,
-        "commit": "91bbf5744258b8ab780e6f242854c2d380390017",
-        "in_tree": null,
-        "snippet": "bazel_dep(name = \"discord_rt\")\ngit_override(\n    module_name = \"discord_rt\",\n    remote = \"https://github.com/discordRT/discord.rt.git\",\n    commit = \"91bbf5744258b8ab780e6f242854c2d380390017\",\n)\n# In BUILD.bazel deps: \"@discord_rt//:discord\""
-      },
-      "audit": {
-        "tier": "unproved",
-        "rt_files": 77,
-        "rs_dialect_files": 0,
-        "antt_files": 0,
-        "bazel_files": 3,
-        "has_specs": false,
-        "has_proofs": false,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": true,
-        "proved_false_targets": [
-          "//:discord",
-          "//codegen:codegen",
-          "//codegen:generate",
-          "//examples/quickstart:quickstart"
-        ],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 0,
-        "partial_fns": 0,
-        "pub_fns": 11168,
-        "pub_fns_specified": 0,
-        "contracts": [],
-        "holes": 0,
-        "audited_ref": "v0.2.0"
-      },
-      "compat": {
-        "linux": {
-          "status": "code",
-          "ref": "v0.1.0",
-          "stage": "prove",
-          "seconds": 8.6,
-          "commit": "ff0651530284deb8a753243cfad08730ef5364d9",
-          "detail": "every target built sets proved = False, so nothing was proved",
-          "compiler": "3237c1496bb7",
-          "toolchain": "0.2.0",
-          "ran_at": "2026-12-28T13:31:29Z",
-          "proof_checked_at": "2026-12-28T13:31:29Z"
         }
       },
       "deps": [],
@@ -46021,7 +46026,7 @@
       "available": true,
       "archived": false,
       "latest_tag": "v0.66.0",
-      "tag_count": 28,
+      "tag_count": 30,
       "default_branch": "main",
       "last_commit": "2026-12-26T07:00:33Z",
       "created": "2026-10-25T08:04:41Z",
@@ -46089,10 +46094,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/jiayaoqijia-eth-cl-rattle/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.5.3",
-      "tag_count": 9,
+      "latest_tag": "v0.5.5",
+      "tag_count": 11,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:42:41Z",
+      "last_commit": "2026-12-29T12:24:45Z",
       "created": "2026-12-20T10:23:46Z",
       "stars": 1,
       "license": "GPL-3.0",
@@ -46119,11 +46124,11 @@
         "project_file": null,
         "native_extensions": [],
         "entry": null,
-        "ref": "v0.5.3",
+        "ref": "v0.5.5",
         "pinned": true,
-        "commit": "32df904beb911d11afec18de716c78ba67abca05",
+        "commit": "51b22a18b4a8573a6e58fa962629eee65b0c5c8f",
         "in_tree": null,
-        "snippet": "bazel_dep(name = \"eth_cl_rattle\")\ngit_override(\n    module_name = \"eth_cl_rattle\",\n    remote = \"https://github.com/alt-research/eth-cl-rattle.git\",\n    commit = \"32df904beb911d11afec18de716c78ba67abca05\",\n)\n# In BUILD.bazel deps: \"@eth_cl_rattle//crates/bls:bls\""
+        "snippet": "bazel_dep(name = \"eth_cl_rattle\")\ngit_override(\n    module_name = \"eth_cl_rattle\",\n    remote = \"https://github.com/alt-research/eth-cl-rattle.git\",\n    commit = \"51b22a18b4a8573a6e58fa962629eee65b0c5c8f\",\n)\n# In BUILD.bazel deps: \"@eth_cl_rattle//crates/bls:bls\""
       },
       "audit": {
         "tier": "memory-safe",
@@ -46141,11 +46146,11 @@
         "axioms": [],
         "contract_clauses": 0,
         "partial_fns": 0,
-        "pub_fns": 3061,
+        "pub_fns": 3066,
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.5.3"
+        "audited_ref": "v0.5.5"
       },
       "compat": {
         "linux": {
@@ -48135,9 +48140,9 @@
       "available": true,
       "archived": false,
       "latest_tag": "v0.1.0-alpha.9",
-      "tag_count": 46,
+      "tag_count": 47,
       "default_branch": "main",
-      "last_commit": "2026-12-29T08:03:34Z",
+      "last_commit": "2026-12-29T10:06:58Z",
       "created": "2026-12-20T07:45:36Z",
       "stars": 1,
       "license": "MIT",
@@ -50104,7 +50109,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:37:44Z",
+      "last_commit": "2026-12-29T13:43:28Z",
       "created": "2026-12-21T16:41:04Z",
       "stars": 1,
       "license": "none",
@@ -51285,7 +51290,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:18:31Z",
+      "last_commit": "2026-12-29T11:29:14Z",
       "created": "2026-12-21T04:03:57Z",
       "stars": 1,
       "license": "none",
@@ -51319,10 +51324,10 @@
       },
       "audit": {
         "tier": "partial",
-        "rt_files": 58,
+        "rt_files": 61,
         "rs_dialect_files": 0,
-        "antt_files": 712,
-        "bazel_files": 51,
+        "antt_files": 721,
+        "bazel_files": 53,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": true,
@@ -51334,10 +51339,10 @@
         ],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 444,
+        "contract_clauses": 483,
         "partial_fns": 0,
-        "pub_fns": 158,
-        "pub_fns_specified": 116,
+        "pub_fns": 169,
+        "pub_fns_specified": 124,
         "contracts": [
           {
             "fn": "word_of",
@@ -51350,6 +51355,41 @@
               {
                 "kind": "ensures",
                 "text": "result ≡ specs.words_of (specs.code_at program) i"
+              }
+            ]
+          },
+          {
+            "fn": "is_up",
+            "file": "kernel/src/controller.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.is_up number byte"
+              }
+            ]
+          },
+          {
+            "fn": "port_of",
+            "file": "kernel/src/controller.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ specs.controller_of number"
+              }
+            ]
+          },
+          {
+            "fn": "start",
+            "file": "kernel/src/controller.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "is_next",
+                "text": "specs.IsNext specs.sets_controllers console.old"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.Does specs.sets_controllers console.old console.new"
               }
             ]
           },
@@ -51475,7 +51515,7 @@
               },
               {
                 "kind": "ensures",
-                "text": "(kept_of self.new, Some channel.new) ≡ specs.received (kept_of self.old) channel.old"
+                "text": "(kept_of self.new, Some channel.new) ≡ specs.received (kept_of self.old) handle channel.old"
               }
             ]
           },
@@ -51675,6 +51715,26 @@
             ]
           },
           {
+            "fn": "outb",
+            "file": "kernel/src/serial.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "label": "is_safe",
+                "text": "specs.may_write port ≡ true"
+              },
+              {
+                "kind": "requires",
+                "label": "is_next",
+                "text": "specs.IsNext (specs.sends port value) console.old"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.Does (specs.sends port value) console.old console.new"
+              }
+            ]
+          },
+          {
             "fn": "read",
             "file": "kernel/src/serial.rt",
             "clauses": [
@@ -51701,68 +51761,6 @@
               {
                 "kind": "ensures",
                 "text": "specs.Does (specs.print_byte byte) console.old console.new"
-              }
-            ]
-          },
-          {
-            "fn": "start",
-            "file": "kernel/src/serial.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "label": "is_next",
-                "text": "specs.IsNext specs.sets_line console.old"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.Does specs.sets_line console.old console.new"
-              }
-            ]
-          },
-          {
-            "fn": "write",
-            "file": "kernel/src/serial.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "label": "is_next",
-                "text": "specs.IsNext (specs.print bytes.now) console.old"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.Does (specs.print bytes.now) console.old console.new"
-              }
-            ]
-          },
-          {
-            "fn": "alone",
-            "file": "kernel/src/steps.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "text": "specs.Fits self.old nothing"
-              },
-              {
-                "kind": "requires",
-                "text": "specs.HasPorts self.old"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.IsTurn result self.old nothing self.new nothing"
-              }
-            ]
-          },
-          {
-            "fn": "asks",
-            "file": "kernel/src/steps.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.Asks self.now result"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.AreShort result"
               }
             ]
           }
@@ -52038,9 +52036,9 @@
       "available": true,
       "archived": false,
       "latest_tag": "v0.7.0",
-      "tag_count": 13,
+      "tag_count": 14,
       "default_branch": "main",
-      "last_commit": "2026-12-29T07:26:50Z",
+      "last_commit": "2026-12-29T11:26:31Z",
       "created": "2026-12-21T03:49:32Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -53085,7 +53083,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T08:32:45Z",
+      "last_commit": "2026-12-29T11:08:52Z",
       "created": "2026-12-21T07:57:32Z",
       "stars": 1,
       "license": "LGPL-3.0",
@@ -54050,7 +54048,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:05:39Z",
+      "last_commit": "2026-12-29T13:19:31Z",
       "created": "2026-12-22T11:06:52Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -54414,7 +54412,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:42:24Z",
+      "last_commit": "2026-12-29T13:39:12Z",
       "created": "2026-12-19T13:28:35Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -54443,7 +54441,7 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 79,
+        "rt_files": 80,
         "rs_dialect_files": 0,
         "antt_files": 1,
         "bazel_files": 0,
@@ -54457,7 +54455,7 @@
         "axioms": [],
         "contract_clauses": 262,
         "partial_fns": 0,
-        "pub_fns": 474,
+        "pub_fns": 477,
         "pub_fns_specified": 76,
         "contracts": [
           {
@@ -56210,9 +56208,9 @@
       "available": true,
       "archived": false,
       "latest_tag": null,
-      "tag_count": 58,
+      "tag_count": 60,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:08:24Z",
+      "last_commit": "2026-12-29T12:05:42Z",
       "created": "2026-12-22T09:28:04Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -62529,7 +62527,7 @@
       "latest_tag": "v0.3.0",
       "tag_count": 5,
       "default_branch": "main",
-      "last_commit": "2026-12-29T03:57:59Z",
+      "last_commit": "2026-12-29T13:18:21Z",
       "created": "2026-12-23T16:14:40Z",
       "stars": 1,
       "license": "MIT",
@@ -63656,7 +63654,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T06:27:09Z",
+      "last_commit": "2026-12-29T12:55:38Z",
       "created": "2026-12-19T09:49:11Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -64829,7 +64827,7 @@
       "latest_tag": null,
       "tag_count": 20,
       "default_branch": "main",
-      "last_commit": "2026-12-29T08:31:24Z",
+      "last_commit": "2026-12-29T13:22:59Z",
       "created": "2026-12-22T00:37:34Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -68296,7 +68294,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T06:27:05Z",
+      "last_commit": "2026-12-29T12:12:45Z",
       "created": "2026-12-19T11:42:47Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -68435,7 +68433,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-28T19:03:07Z",
+      "last_commit": "2026-12-29T12:50:13Z",
       "created": "2026-12-20T10:54:15Z",
       "stars": 1,
       "license": "MIT",
@@ -68469,7 +68467,7 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 150,
+        "rt_files": 167,
         "rs_dialect_files": 0,
         "antt_files": 7,
         "bazel_files": 1,
@@ -68483,7 +68481,7 @@
         "axioms": [],
         "contract_clauses": 221,
         "partial_fns": 0,
-        "pub_fns": 394,
+        "pub_fns": 399,
         "pub_fns_specified": 36,
         "contracts": [
           {
@@ -69039,10 +69037,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/rattlery-seeds/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.5.1",
-      "tag_count": 9,
+      "latest_tag": "v0.5.2",
+      "tag_count": 10,
       "default_branch": "main",
-      "last_commit": "2026-12-29T01:56:26Z",
+      "last_commit": "2026-12-29T11:50:38Z",
       "created": "2026-12-20T18:31:42Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -69067,15 +69065,15 @@
         "project_file": null,
         "native_extensions": [],
         "entry": null,
-        "ref": "v0.5.1",
+        "ref": "v0.5.2",
         "pinned": true,
-        "commit": "c91e9b1b050f99232bd6adbf7e868ad5e1ebbe47",
+        "commit": "21a03f48e8bb56023103fffb9d08d3e6a187febf",
         "in_tree": null,
-        "snippet": "bazel_dep(name = \"rattlery_seed\")\ngit_override(\n    module_name = \"rattlery_seed\",\n    remote = \"https://github.com/rattlery/seeds.git\",\n    commit = \"c91e9b1b050f99232bd6adbf7e868ad5e1ebbe47\",\n)\n# In BUILD.bazel deps: \"@rattlery_seed//csv:csv\""
+        "snippet": "bazel_dep(name = \"rattlery_seed\")\ngit_override(\n    module_name = \"rattlery_seed\",\n    remote = \"https://github.com/rattlery/seeds.git\",\n    commit = \"21a03f48e8bb56023103fffb9d08d3e6a187febf\",\n)\n# In BUILD.bazel deps: \"@rattlery_seed//csv:csv\""
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 37,
+        "rt_files": 111,
         "rs_dialect_files": 0,
         "antt_files": 190,
         "bazel_files": 37,
@@ -69094,7 +69092,7 @@
         "contracts": [
           {
             "fn": "checksum",
-            "file": "adler32/src/lib.rt",
+            "file": "adler32/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69105,7 +69103,7 @@
           },
           {
             "fn": "finish",
-            "file": "adler32/src/lib.rt",
+            "file": "adler32/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69121,7 +69119,7 @@
           },
           {
             "fn": "low_half",
-            "file": "adler32/src/lib.rt",
+            "file": "adler32/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69137,7 +69135,7 @@
           },
           {
             "fn": "new",
-            "file": "adler32/src/lib.rt",
+            "file": "adler32/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69153,7 +69151,7 @@
           },
           {
             "fn": "reduce_sum",
-            "file": "adler32/src/lib.rt",
+            "file": "adler32/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69169,7 +69167,7 @@
           },
           {
             "fn": "update",
-            "file": "adler32/src/lib.rt",
+            "file": "adler32/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69185,7 +69183,7 @@
           },
           {
             "fn": "digit_value",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "requires",
@@ -69214,7 +69212,7 @@
           },
           {
             "fn": "eq_ignore_case",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69225,7 +69223,7 @@
           },
           {
             "fn": "eq_ignore_case_str",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69236,7 +69234,7 @@
           },
           {
             "fn": "is_alnum",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69247,7 +69245,7 @@
           },
           {
             "fn": "is_alpha",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69258,7 +69256,7 @@
           },
           {
             "fn": "is_ascii",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69269,7 +69267,7 @@
           },
           {
             "fn": "is_control",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69280,7 +69278,7 @@
           },
           {
             "fn": "is_digit",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69301,7 +69299,7 @@
           },
           {
             "fn": "is_graphic",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69312,7 +69310,7 @@
           },
           {
             "fn": "is_hex_digit",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69323,7 +69321,7 @@
           },
           {
             "fn": "is_lower",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69344,7 +69342,7 @@
           },
           {
             "fn": "is_printable",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69365,7 +69363,7 @@
           },
           {
             "fn": "is_punct",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69376,7 +69374,7 @@
           },
           {
             "fn": "is_upper",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69397,7 +69395,7 @@
           },
           {
             "fn": "is_whitespace",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69408,7 +69406,7 @@
           },
           {
             "fn": "make_lower",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69424,7 +69422,7 @@
           },
           {
             "fn": "make_upper",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69440,7 +69438,7 @@
           },
           {
             "fn": "to_lower",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69461,7 +69459,7 @@
           },
           {
             "fn": "to_lower_byte",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69492,7 +69490,7 @@
           },
           {
             "fn": "to_lower_char",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69508,7 +69506,7 @@
           },
           {
             "fn": "to_lower_str",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69529,7 +69527,7 @@
           },
           {
             "fn": "to_upper",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69550,7 +69548,7 @@
           },
           {
             "fn": "to_upper_byte",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69581,7 +69579,7 @@
           },
           {
             "fn": "to_upper_char",
-            "file": "ascii/src/lib.rt",
+            "file": "ascii/src/all.rt",
             "clauses": [
               {
                 "kind": "ensures",
@@ -69597,7 +69595,7 @@
           }
         ],
         "holes": 0,
-        "audited_ref": "v0.5.1"
+        "audited_ref": "v0.5.2"
       },
       "compat": {
         "linux": {
@@ -70466,7 +70464,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-20T06:50:12Z",
+      "last_commit": "2026-12-29T10:41:37Z",
       "created": "2026-12-20T05:54:48Z",
       "stars": 1,
       "license": "MIT",
@@ -71445,7 +71443,7 @@
       "latest_tag": "v0.6.21",
       "tag_count": 28,
       "default_branch": "main",
-      "last_commit": "2026-12-29T06:15:45Z",
+      "last_commit": "2026-12-29T13:25:56Z",
       "created": "2026-12-21T15:53:01Z",
       "stars": 1,
       "license": "MIT",
@@ -84031,7 +84029,9 @@
         }
       },
       "deps": [],
-      "used_by": [],
+      "used_by": [
+        "jowharshamshiri-flint"
+      ],
       "transitive_deps": [],
       "trust_closure": null
     },
@@ -91153,7 +91153,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-28T17:19:25Z",
+      "last_commit": "2026-12-29T12:31:27Z",
       "created": "2026-12-23T07:20:59Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -92352,7 +92352,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T05:20:10Z",
+      "last_commit": "2026-12-29T13:11:22Z",
       "created": "2026-12-22T09:29:29Z",
       "stars": 0,
       "license": "none",
@@ -92386,10 +92386,10 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 329,
+        "rt_files": 354,
         "rs_dialect_files": 0,
-        "antt_files": 441,
-        "bazel_files": 111,
+        "antt_files": 466,
+        "bazel_files": 118,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": false,
@@ -92398,10 +92398,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 2740,
+        "contract_clauses": 2863,
         "partial_fns": 0,
-        "pub_fns": 1431,
-        "pub_fns_specified": 1256,
+        "pub_fns": 1516,
+        "pub_fns_specified": 1328,
         "contracts": [
           {
             "fn": "physical_flux_f64",
@@ -99126,7 +99126,7 @@
       "latest_tag": null,
       "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:28:32Z",
+      "last_commit": "2026-12-29T13:17:42Z",
       "created": "2026-12-20T08:06:15Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -107259,7 +107259,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:30:09Z",
+      "last_commit": "2026-12-29T11:44:21Z",
       "created": "2026-12-20T23:59:01Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -107683,7 +107683,7 @@
       "latest_tag": "v0.2.0",
       "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:47:58Z",
+      "last_commit": "2026-12-29T13:49:54Z",
       "created": "2026-12-17T03:10:59Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -112370,7 +112370,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-28T13:15:43Z",
+      "last_commit": "2026-12-29T13:37:43Z",
       "created": "2026-12-23T06:53:57Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -112399,10 +112399,10 @@
       },
       "audit": {
         "tier": "partial",
-        "rt_files": 370,
+        "rt_files": 369,
         "rs_dialect_files": 0,
-        "antt_files": 210,
-        "bazel_files": 40,
+        "antt_files": 201,
+        "bazel_files": 39,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": false,
@@ -112412,8 +112412,12 @@
           "//tests/font:font_client",
           "//tests/fuzz:fuzz_cases",
           "//tests/goldens:canvas_golden",
+          "//tests/html5lib:html5lib_cases",
           "//tests/linebreak:linebreak_cases",
+          "//tests/test262:test262",
+          "//tests/url:url_cases",
           "//tests/webapi:webapi_cases",
+          "//tests/wpt_css:wpt_css_cases",
           "//tests/wpt_render:wpt_render_cases"
         ],
         "unproved_modules": [],
@@ -112761,9 +112765,16 @@
         "audited_ref": "main"
       },
       "compat": null,
-      "deps": [],
+      "deps": [
+        {
+          "id": "jowharshamshiri-basilisk",
+          "via": "bazel_dep can.basilisk"
+        }
+      ],
       "used_by": [],
-      "transitive_deps": [],
+      "transitive_deps": [
+        "jowharshamshiri-basilisk"
+      ],
       "trust_closure": null
     },
     {
@@ -114775,7 +114786,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T02:16:35Z",
+      "last_commit": "2026-12-29T10:36:28Z",
       "created": "2026-12-20T14:17:54Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -124883,7 +124894,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:31:11Z",
+      "last_commit": "2026-12-29T12:39:27Z",
       "created": "2026-12-21T16:24:21Z",
       "stars": 0,
       "license": "none",
@@ -125020,7 +125031,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T00:13:18Z",
+      "last_commit": "2026-12-29T13:51:32Z",
       "created": "2026-12-21T14:51:36Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -139204,7 +139215,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:48:57Z",
+      "last_commit": "2026-12-29T11:45:29Z",
       "created": "2026-12-19T05:11:37Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -145727,7 +145738,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:00:26Z",
+      "last_commit": "2026-12-29T11:02:58Z",
       "created": "2026-12-22T06:54:00Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -157945,7 +157956,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-28T22:28:41Z",
+      "last_commit": "2026-12-29T12:45:51Z",
       "created": "2026-12-22T20:49:02Z",
       "stars": 0,
       "license": "none",
@@ -157960,10 +157971,10 @@
       "build": null,
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 833,
+        "rt_files": 937,
         "rs_dialect_files": 73,
-        "antt_files": 447,
-        "bazel_files": 321,
+        "antt_files": 460,
+        "bazel_files": 341,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": false,
@@ -157972,10 +157983,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 5697,
+        "contract_clauses": 5744,
         "partial_fns": 0,
-        "pub_fns": 4335,
-        "pub_fns_specified": 761,
+        "pub_fns": 4719,
+        "pub_fns_specified": 779,
         "contracts": [
           {
             "fn": "read_champion",
@@ -165115,7 +165126,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-28T16:06:02Z",
+      "last_commit": "2026-12-29T12:30:16Z",
       "created": "2026-12-23T20:28:30Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -171862,9 +171873,9 @@
       "available": true,
       "archived": false,
       "latest_tag": "v2026.12.28-win-linux",
-      "tag_count": 2,
+      "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2026-12-29T10:01:28Z",
+      "last_commit": "2026-12-29T12:49:05Z",
       "created": "2026-12-19T21:43:11Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -172630,7 +172641,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "arm64-verified",
-      "last_commit": "2026-12-29T10:02:46Z",
+      "last_commit": "2026-12-29T10:57:21Z",
       "created": "2026-12-19T21:35:50Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -172774,7 +172785,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:29:18Z",
+      "last_commit": "2026-12-29T13:29:26Z",
       "created": "2026-12-20T07:26:39Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -178256,7 +178267,7 @@
       "latest_tag": "v0.1.0-arm64-preview.2",
       "tag_count": 13,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:24:51Z",
+      "last_commit": "2026-12-29T13:04:38Z",
       "created": "2026-12-22T16:40:16Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -189309,7 +189320,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:57:38Z",
+      "last_commit": "2026-12-29T11:45:51Z",
       "created": "2026-12-23T14:29:15Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -190855,7 +190866,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:23:17Z",
+      "last_commit": "2026-12-29T11:53:29Z",
       "created": "2026-12-20T18:26:27Z",
       "stars": 0,
       "license": "MIT",
@@ -213295,7 +213306,7 @@
       "latest_tag": "v0.2.0",
       "tag_count": 4,
       "default_branch": "main",
-      "last_commit": "2026-12-29T03:22:54Z",
+      "last_commit": "2026-12-29T13:15:08Z",
       "created": "2026-12-21T21:52:49Z",
       "stars": 0,
       "license": "MIT",
@@ -244622,10 +244633,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/fazzatti-rattle-soroban/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.2.0",
-      "tag_count": 2,
+      "latest_tag": "v0.3.0",
+      "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2026-12-21T18:10:53Z",
+      "last_commit": "2026-12-29T12:41:48Z",
       "created": "2026-12-19T19:01:06Z",
       "stars": 0,
       "license": "MIT",
@@ -244658,7 +244669,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.2.0"
+        "audited_ref": "v0.3.0"
       },
       "compat": {
         "linux": {
@@ -249725,7 +249736,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:56:55Z",
+      "last_commit": "2026-12-29T13:46:23Z",
       "created": "2026-12-22T07:20:13Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -255576,7 +255587,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-26T09:16:28Z",
+      "last_commit": "2026-12-29T11:25:32Z",
       "created": "2026-12-21T07:46:30Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -260158,7 +260169,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-24T08:36:00Z",
+      "last_commit": "2026-12-27T06:13:54Z",
       "created": "2026-12-22T21:47:19Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -260227,7 +260238,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T10:01:32Z",
+      "last_commit": "2026-12-29T13:20:58Z",
       "created": "2026-12-19T08:03:39Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -277693,7 +277704,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-23T12:51:45Z",
+      "last_commit": "2026-12-29T11:20:19Z",
       "created": "2026-12-22T16:06:50Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -277956,7 +277967,7 @@
       "latest_tag": null,
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:25:03Z",
+      "last_commit": "2026-12-29T13:40:11Z",
       "created": "2026-12-19T14:06:58Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -277990,10 +278001,10 @@
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 136,
+        "rt_files": 146,
         "rs_dialect_files": 0,
-        "antt_files": 543,
-        "bazel_files": 36,
+        "antt_files": 569,
+        "bazel_files": 37,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": true,
@@ -278002,10 +278013,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 2367,
-        "partial_fns": 195,
-        "pub_fns": 465,
-        "pub_fns_specified": 423,
+        "contract_clauses": 2425,
+        "partial_fns": 232,
+        "pub_fns": 490,
+        "pub_fns_specified": 448,
         "contracts": [
           {
             "fn": "echoed",
@@ -292746,7 +292757,7 @@
       "latest_tag": "v0.4.0",
       "tag_count": 8,
       "default_branch": "main",
-      "last_commit": "2026-12-29T01:27:37Z",
+      "last_commit": "2026-12-29T10:41:49Z",
       "created": "2026-12-21T23:56:24Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -298092,7 +298103,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:49:36Z",
+      "last_commit": "2026-12-29T13:10:53Z",
       "created": "2026-12-21T20:14:43Z",
       "stars": 0,
       "license": "MIT",
@@ -299014,7 +299025,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T10:01:55Z",
+      "last_commit": "2026-12-29T13:51:16Z",
       "created": "2026-12-20T12:08:19Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -302488,7 +302499,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-29T09:36:47Z",
+      "last_commit": "2026-12-29T13:31:27Z",
       "created": "2026-12-19T12:38:03Z",
       "stars": 0,
       "license": "Apache-2.0",
