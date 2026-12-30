@@ -1,7 +1,7 @@
 {
  "version": 1,
  "algorithm": 6,
- "audited_at": "2026-12-30T09:56:22Z",
+ "audited_at": "2026-12-30T13:05:25Z",
  "entries": {
   "05yuki-llm-fold12": {
    "rt_files": 0,
@@ -7382,9 +7382,9 @@
    "source": "a6:branch:main@2026-12-19T22:30:34Z#44136fa3"
   },
   "allwinlucious-verified-trajectories": {
-   "rt_files": 317,
+   "rt_files": 318,
    "rs_dialect_files": 0,
-   "antt_files": 1004,
+   "antt_files": 1007,
    "bazel_files": 63,
    "has_specs": true,
    "has_proofs": true,
@@ -7487,12 +7487,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 5732,
+   "contract_clauses": 5743,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 898,
-   "pub_fns_specified": 860,
+   "pub_fns": 903,
+   "pub_fns_specified": 865,
    "contracts": [
     {
      "fn": "headroom",
@@ -8299,7 +8299,7 @@
    "cli_build": "proved",
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:18:15Z#cec53be5"
+   "source": "a6:branch:main@2026-12-30T11:17:43Z#cec53be5"
   },
   "alsopgroup-rattle-policy-gate-experiment": {
    "tier": "not-applicable",
@@ -27196,7 +27196,7 @@
    "cli_build": "proved",
    "tier": "not-applicable",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:34:03Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T10:26:55Z#44136fa3"
   },
   "by77er-jm-map": {
    "rt_files": 38,
@@ -38537,10 +38537,10 @@
    "source": "a6:branch:main@2026-12-28T02:30:54Z#44136fa3"
   },
   "crane-valley-taktvale": {
-   "rt_files": 19,
+   "rt_files": 17,
    "rs_dialect_files": 0,
-   "antt_files": 48,
-   "bazel_files": 20,
+   "antt_files": 37,
+   "bazel_files": 18,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": false,
@@ -38559,13 +38559,11 @@
     "//games/room/terrain:terrain",
     "//games/room:room",
     "//rules/combat:combat",
-    "//rules/consensus:consensus",
     "//space2/sweep:sweep",
     "//space2/tiles:tiles",
     "//tests/axis_bounds:motion",
     "//tests/combat:duel",
     "//tests/completion:completion",
-    "//tests/consensus:ballots",
     "//tests/movement:movement",
     "//tests/pipe_echo:echo",
     "//tests/witness:witness"
@@ -38579,12 +38577,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 186,
+   "contract_clauses": 164,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 28,
-   "pub_fns_specified": 28,
+   "pub_fns": 23,
+   "pub_fns_specified": 23,
    "contracts": [
     {
      "fn": "next",
@@ -38614,141 +38612,6 @@
        "kind": "ensures",
        "label": "exact",
        "text": "result ≡ specs.step s w k l"
-      }
-     ]
-    },
-    {
-     "fn": "highest",
-     "file": "rules/consensus/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "x.1 ≤ 2 × y.1 ≤ 2"
-      },
-      {
-       "kind": "ensures",
-       "label": "member",
-       "text": "result.1 ≤ 2"
-      },
-      {
-       "kind": "ensures",
-       "label": "source",
-       "text": "result ≡ x ⊎ result ≡ y"
-      },
-      {
-       "kind": "ensures",
-       "label": "selected",
-       "text": "specs.rank result ≡ specs.top x y"
-      },
-      {
-       "kind": "ensures",
-       "label": "preservation",
-       "text": "specs.Preservation (List ℕ)"
-      },
-      {
-       "kind": "ensures",
-       "label": "agreement",
-       "text": "specs.Agreement (List ℕ)"
-      },
-      {
-       "kind": "ensures",
-       "label": "validity",
-       "text": "specs.Validity (List ℕ)"
-      },
-      {
-       "kind": "ensures",
-       "label": "prefixes",
-       "text": "specs.Prefixes (List ℕ)"
-      },
-      {
-       "kind": "ensures",
-       "label": "recovery",
-       "text": "(old new : List ℕ) → specs.Recovery (List ℕ) old new"
-      }
-     ]
-    },
-    {
-     "fn": "matches",
-     "file": "rules/consensus/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "promise.1 ≤ 2 × vote.1 ≤ 2"
-      },
-      {
-       "kind": "ensures",
-       "label": "equal",
-       "text": "(result ≡ true → specs.rank vote ≡ specs.rank promise) × (result ≡ false → specs.rank vote ≡ specs.rank promise → ⊥)"
-      }
-     ]
-    },
-    {
-     "fn": "newer",
-     "file": "rules/consensus/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "x.1 ≤ 2 × y.1 ≤ 2"
-      },
-      {
-       "kind": "ensures",
-       "label": "order",
-       "text": "(result ≡ true → specs.rank y < specs.rank x) × (result ≡ false → specs.rank x ≤ specs.rank y)"
-      }
-     ]
-    },
-    {
-     "fn": "outranks",
-     "file": "rules/consensus/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "x.1 ≤ 31 × y.1 ≤ 31"
-      },
-      {
-       "kind": "ensures",
-       "label": "order",
-       "text": "(result ≡ true → specs.pool-rank y < specs.pool-rank x) × (result ≡ false → specs.pool-rank x ≤ specs.pool-rank y)"
-      }
-     ]
-    },
-    {
-     "fn": "quorum",
-     "file": "rules/consensus/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "replies ≤ eligible"
-      },
-      {
-       "kind": "ensures",
-       "label": "majority",
-       "text": "(result ≡ true → eligible < replies + replies) × (result ≡ false → replies + replies ≤ eligible)"
-      },
-      {
-       "kind": "ensures",
-       "label": "intersection",
-       "text": "specs.Intersection"
-      },
-      {
-       "kind": "ensures",
-       "label": "unique",
-       "text": "specs.Unique (List ℕ)"
-      },
-      {
-       "kind": "ensures",
-       "label": "provenance",
-       "text": "specs.Provenance (List ℕ)"
-      },
-      {
-       "kind": "ensures",
-       "label": "reconfiguration",
-       "text": "specs.Reconfiguration (List ℕ)"
-      },
-      {
-       "kind": "ensures",
-       "label": "realizable",
-       "text": "specs.Realizable (List ℕ)"
       }
      ]
     },
@@ -39204,7 +39067,7 @@
    "cli_build": "proved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T05:40:02Z#5c2f1cd5"
+   "source": "a6:branch:main@2026-12-30T11:28:26Z#5c2f1cd5"
   },
   "cre47e-rattle-prog-lang": {
    "tier": "not-applicable",
@@ -39378,9 +39241,9 @@
    "source": "a6:branch:main@2026-12-19T23:46:22Z#78a44c2b"
   },
   "crutcher-jattle": {
-   "rt_files": 352,
+   "rt_files": 354,
    "rs_dialect_files": 0,
-   "antt_files": 862,
+   "antt_files": 871,
    "bazel_files": 85,
    "has_specs": true,
    "has_proofs": true,
@@ -39495,12 +39358,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 8889,
-   "partial_fns": 870,
+   "contract_clauses": 8905,
+   "partial_fns": 877,
    "holes": 1,
    "label_style": "external",
-   "pub_fns": 2399,
-   "pub_fns_specified": 2241,
+   "pub_fns": 2404,
+   "pub_fns_specified": 2246,
    "contracts": [
     {
      "fn": "add",
@@ -39930,7 +39793,7 @@
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:27:57Z#6acdb8bf"
+   "source": "a6:branch:main@2026-12-30T12:10:45Z#6acdb8bf"
   },
   "cs21b043-rattle-bench": {
    "tier": "not-applicable",
@@ -40505,7 +40368,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:33:26Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T12:29:00Z#44136fa3"
   },
   "cykaan-rust2rattle": {
    "tier": "not-applicable",
@@ -40539,7 +40402,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:45:57Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T12:30:08Z#44136fa3"
   },
   "d-alvhor-rattle-notes": {
    "tier": "not-applicable",
@@ -41643,12 +41506,12 @@
    "mount_paths": {
     "Rattle.rattle_async.specs": "."
    },
-   "contract_clauses": 401,
+   "contract_clauses": 406,
    "partial_fns": 647,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 592,
-   "pub_fns_specified": 130,
+   "pub_fns": 595,
+   "pub_fns_specified": 135,
    "contracts": [
     {
      "fn": "broadcast_channel",
@@ -42045,8 +41908,8 @@
    ],
    "cli_build": null,
    "tier": "end-to-end",
-   "ref": "v0.8.6",
-   "source": "a6:tag:v0.8.6@1c3cd7cec2e360df40f76032547f0b50459f64ad#49241c17"
+   "ref": "v0.8.8",
+   "source": "a6:tag:v0.8.8@8a0e08e55da42b8bef3d565d0333338474ddabd1#49241c17"
   },
   "danieljohnmorris-rattle-tls": {
    "rt_files": 71,
@@ -47123,7 +46986,7 @@
    "cli_build": null,
    "tier": "unproved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:34:06Z#38b58031"
+   "source": "a6:branch:main@2026-12-30T12:23:43Z#38b58031"
   },
   "djeada-rattle-video-benchmark": {
    "tier": "not-applicable",
@@ -47191,7 +47054,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:27:41Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T10:32:11Z#44136fa3"
   },
   "dkturingfz-rtqc": {
    "rt_files": 5,
@@ -49170,7 +49033,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T00:22:49Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T09:55:11Z#44136fa3"
   },
   "droptops-rattle-arm64": {
    "tier": "not-applicable",
@@ -59381,7 +59244,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:13:57Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T11:21:03Z#44136fa3"
   },
   "grandimam-fang": {
    "rt_files": 18,
@@ -66796,7 +66659,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:40:29Z#ffe0abab"
+   "source": "a6:branch:main@2026-12-30T10:20:54Z#ffe0abab"
   },
   "hvckfy-rattle-fang": {
    "rt_files": 148,
@@ -144509,10 +144372,10 @@
    "source": "a6:branch:main@2026-12-27T23:03:08Z#926373f6"
   },
   "jowharshamshiri-flint": {
-   "rt_files": 369,
+   "rt_files": 372,
    "rs_dialect_files": 0,
    "antt_files": 201,
-   "bazel_files": 39,
+   "bazel_files": 40,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": false,
@@ -144574,6 +144437,7 @@
     "//crates/wire:wire",
     "//crates/worker:worker",
     "//tests/font:font_client",
+    "//tests/frames:frames_cases",
     "//tests/fuzz:fuzz_cases",
     "//tests/goldens:canvas_golden",
     "//tests/html5lib:html5lib_cases",
@@ -144594,6 +144458,7 @@
    ],
    "proved_false_targets": [
     "//tests/font:font_client",
+    "//tests/frames:frames_cases",
     "//tests/fuzz:fuzz_cases",
     "//tests/goldens:canvas_golden",
     "//tests/html5lib:html5lib_cases",
@@ -144838,10 +144703,10 @@
    ],
    "mount_paths": {},
    "contract_clauses": 208,
-   "partial_fns": 1635,
+   "partial_fns": 1652,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 3029,
+   "pub_fns": 3045,
    "pub_fns_specified": 68,
    "contracts": [
     {
@@ -145180,8 +145045,8 @@
    ],
    "cli_build": null,
    "tier": "partial",
-   "ref": "main",
-   "source": "a6:branch:main@2026-12-30T02:44:11Z#371a8709"
+   "ref": "v0.1106.90194",
+   "source": "a6:tag:v0.1106.90194@8f3b1919975294a794506a30e70b8d6bc3b4f022#371a8709"
   },
   "jowharshamshiri-hexbite": {
    "rt_files": 1,
@@ -150975,7 +150840,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:26:21Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T12:50:50Z#44136fa3"
   },
   "kmmuntasir-learning-rust-and-rattle": {
    "tier": "not-applicable",
@@ -151392,7 +151257,7 @@
   "kohbanye-rill": {
    "rt_files": 149,
    "rs_dialect_files": 0,
-   "antt_files": 581,
+   "antt_files": 591,
    "bazel_files": 38,
    "has_specs": true,
    "has_proofs": true,
@@ -151857,7 +151722,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-29T19:49:19Z#b4c8c9ea"
+   "source": "a6:branch:main@2026-12-30T12:47:19Z#b4c8c9ea"
   },
   "konoyo-014-waverattle": {
    "rt_files": 32,
@@ -160283,11 +160148,11 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 12,
+   "contract_clauses": 13,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 31,
+   "pub_fns": 32,
    "pub_fns_specified": 6,
    "contracts": [
     {
@@ -160386,8 +160251,8 @@
    ],
    "cli_build": null,
    "tier": "end-to-end",
-   "ref": "v0.1.0",
-   "source": "a6:tag:v0.1.0@b62fe52c86b61580bd03066ff66b93babd68a4fe#f09555a0"
+   "ref": "v0.1.1",
+   "source": "a6:tag:v0.1.1@206389508a70d536799994bc5ba2dc382f9e77f7#f09555a0"
   },
   "machatter1-rattle-time-machine": {
    "tier": "not-applicable",
@@ -174080,9 +173945,9 @@
    "source": "a6:branch:main@2026-12-19T23:56:33Z#26989625"
   },
   "mikolalysenko-ratnes": {
-   "rt_files": 297,
+   "rt_files": 298,
    "rs_dialect_files": 0,
-   "antt_files": 1034,
+   "antt_files": 1043,
    "bazel_files": 17,
    "has_specs": true,
    "has_proofs": true,
@@ -174121,12 +173986,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 7806,
+   "contract_clauses": 7866,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 2155,
-   "pub_fns_specified": 1899,
+   "pub_fns": 2162,
+   "pub_fns_specified": 1904,
    "contracts": [
     {
      "fn": "clock_output_unit",
@@ -174331,6 +174196,11 @@
        "kind": "ensures",
        "label": "sem",
        "text": "(self.new, result) ≡ specs.frame_clock self.old odd_cycle"
+      },
+      {
+       "kind": "ensures",
+       "label": "region",
+       "text": "self.new.pal ≡ self.old.pal"
       }
      ]
     },
@@ -174483,7 +174353,7 @@
    "cli_build": "unproved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:06:52Z#08b32b1a"
+   "source": "a6:branch:main@2026-12-30T12:30:59Z#08b32b1a"
   },
   "mikro-design-rattle": {
    "tier": "not-applicable",
@@ -177914,7 +177784,7 @@
    "source": "a6:branch:main@2026-12-20T20:41:24Z#44136fa3"
   },
   "n42blockchain-n42-ra": {
-   "rt_files": 289,
+   "rt_files": 290,
    "rs_dialect_files": 0,
    "antt_files": 26,
    "bazel_files": 33,
@@ -177975,7 +177845,7 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 1638,
+   "pub_fns": 1644,
    "pub_fns_specified": 5,
    "contracts": [
     {
@@ -178060,7 +177930,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:42:24Z#25add73b"
+   "source": "a6:branch:main@2026-12-30T12:11:23Z#25add73b"
   },
   "najemwehbe-keel": {
    "rt_files": 2,
@@ -182464,7 +182334,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T05:14:48Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T11:16:20Z#44136fa3"
   },
   "oh-meh-rattle-unofficial-build": {
    "tier": "not-applicable",
@@ -184455,7 +184325,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T07:16:58Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T13:03:39Z#44136fa3"
   },
   "opencolin-rattle-trigger": {
    "rt_files": 5,
@@ -184803,7 +184673,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:51:41Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T13:03:03Z#44136fa3"
   },
   "openworld-lab-open-rustide": {
    "tier": "not-applicable",
@@ -186622,7 +186492,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:21:18Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T11:38:04Z#44136fa3"
   },
   "papaonlegs-rattle-sqlite": {
    "rt_files": 3,
@@ -188551,7 +188421,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-29T06:40:33Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T12:19:06Z#44136fa3"
   },
   "po1onius-cchanl": {
    "tier": "not-applicable",
@@ -202659,7 +202529,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-23T23:27:14Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T11:56:38Z#44136fa3"
   },
   "punnerud-mpedb-rattle": {
    "rt_files": 5,
@@ -202727,7 +202597,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "arm64-macos",
-   "source": "a6:branch:arm64-macos@2026-12-30T09:50:43Z#44136fa3"
+   "source": "a6:branch:arm64-macos@2026-12-30T11:50:49Z#44136fa3"
   },
   "qcaine13-rattle-post": {
    "tier": "not-applicable",
@@ -204383,7 +204253,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-29T01:04:57Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T10:11:57Z#44136fa3"
   },
   "rattle-libs-rattle-libs-github-io": {
    "tier": "not-applicable",
@@ -206807,7 +206677,7 @@
   "rattlebell-fundamentals": {
    "rt_files": 542,
    "rs_dialect_files": 0,
-   "antt_files": 1200,
+   "antt_files": 1203,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -206826,7 +206696,7 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 2945,
+   "contract_clauses": 2948,
    "partial_fns": 20,
    "holes": 0,
    "label_style": null,
@@ -207149,7 +207019,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:10:40Z#38b58031"
+   "source": "a6:branch:main@2026-12-30T11:48:35Z#38b58031"
   },
   "rattlebell-homebrew-rattlebell": {
    "tier": "not-applicable",
@@ -207188,7 +207058,7 @@
   "rattlebell-io": {
    "rt_files": 331,
    "rs_dialect_files": 0,
-   "antt_files": 16,
+   "antt_files": 21,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -207207,13 +207077,53 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 3,
+   "contract_clauses": 8,
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
    "pub_fns": 493,
-   "pub_fns_specified": 3,
+   "pub_fns_specified": 7,
    "contracts": [
+    {
+     "fn": "is_closed",
+     "file": "packages/pool_async/src/ledger.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ self.now.is_closed"
+      }
+     ]
+    },
+    {
+     "fn": "is_over",
+     "file": "packages/pool_async/src/ledger.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ self.now.is_closed && eqb self.now.taken 0"
+      }
+     ]
+    },
+    {
+     "fn": "new",
+     "file": "packages/pool_async/src/ledger.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.ledger.opened limits"
+      }
+     ]
+    },
+    {
+     "fn": "next_end",
+     "file": "packages/pool_async/src/ledger.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.duration.nanos result ≡ specs.ledger.earliest self.now.limits self.now.idle"
+      }
+     ]
+    },
     {
      "fn": "bytes_written",
      "file": "packages/secure_random/src/answer.rt",
@@ -207248,7 +207158,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:06:33Z#38b58031"
+   "source": "a6:branch:main@2026-12-30T12:17:11Z#38b58031"
   },
   "rattlebell-rattlebell": {
    "tier": "not-applicable",
@@ -207282,10 +207192,10 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:28:18Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T12:54:30Z#44136fa3"
   },
   "rattlebell-rattlevel": {
-   "rt_files": 1102,
+   "rt_files": 1103,
    "rs_dialect_files": 0,
    "antt_files": 18,
    "bazel_files": 0,
@@ -207310,22 +207220,22 @@
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 2854,
+   "pub_fns": 2861,
    "pub_fns_specified": 0,
    "contracts": [],
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:23:35Z#38b58031"
+   "source": "a6:branch:main@2026-12-30T11:23:21Z#38b58031"
   },
   "rattlebell-sqlite": {
-   "rt_files": 1309,
+   "rt_files": 1310,
    "rs_dialect_files": 0,
-   "antt_files": 3,
+   "antt_files": 41,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
-   "has_lemmas": false,
+   "has_lemmas": true,
    "has_antt_project": false,
    "has_module_bazel": false,
    "module_name": null,
@@ -207340,50 +207250,316 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 4,
+   "contract_clauses": 60,
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 5023,
-   "pub_fns_specified": 4,
+   "pub_fns": 5021,
+   "pub_fns_specified": 50,
    "contracts": [
     {
-     "fn": "end",
-     "file": "packages/sqlite_vfs/src/core/byte_range.rt",
+     "fn": "get_u16",
+     "file": "packages/sqlite_format/src/bytes.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "text": "result ≡ self.start + self.length"
+       "text": "result ≡ specs.bytes.number_at 2 bytes.now offset"
       }
      ]
     },
     {
-     "fn": "length",
-     "file": "packages/sqlite_vfs/src/core/byte_range.rt",
+     "fn": "get_u32",
+     "file": "packages/sqlite_format/src/bytes.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "text": "result ≡ self.length"
+       "text": "result ≡ specs.bytes.number_at 4 bytes.now offset"
+      }
+     ]
+    },
+    {
+     "fn": "put_u16",
+     "file": "packages/sqlite_format/src/bytes.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "bytes.new ≡ specs.bytes.with_bytes_at bytes.old offset (specs.bits.big_endian 2 value)"
+      }
+     ]
+    },
+    {
+     "fn": "put_u32",
+     "file": "packages/sqlite_format/src/bytes.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "bytes.new ≡ specs.bytes.with_bytes_at bytes.old offset (specs.bits.big_endian 4 value)"
+      }
+     ]
+    },
+    {
+     "fn": "get",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ self"
+      }
+     ]
+    },
+    {
+     "fn": "get",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ self"
+      }
+     ]
+    },
+    {
+     "fn": "local_payload",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.local_payload kind (specs.geometry.usable self.now) payload_length"
+      }
+     ]
+    },
+    {
+     "fn": "lock_byte_page",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.lock_byte_page self.now.page_size"
       }
      ]
     },
     {
      "fn": "new",
-     "file": "packages/sqlite_vfs/src/core/byte_range.rt",
+     "file": "packages/sqlite_format/src/geometry.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "text": "elim result [ Ok range ↦ (range.start ≡ start) × (range.length ≡ length) | Err _ ↦ ¬ (specs.byte_range.IsRange start length) ]"
+       "text": "result ≡ specs.geometry.page_of number"
       }
      ]
     },
     {
-     "fn": "start",
-     "file": "packages/sqlite_vfs/src/core/byte_range.rt",
+     "fn": "new",
+     "file": "packages/sqlite_format/src/geometry.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "text": "result ≡ self.start"
+       "text": "result ≡ specs.geometry.page_size_of bytes"
+      }
+     ]
+    },
+    {
+     "fn": "new",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.geometry_of page_size reserved"
+      }
+     ]
+    },
+    {
+     "fn": "number_or_zero",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.number_of_page page"
+      }
+     ]
+    },
+    {
+     "fn": "offset_of",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.page_offset self.now.page_size page"
+      }
+     ]
+    },
+    {
+     "fn": "overflow_capacity",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.overflow_capacity (specs.geometry.usable self.now)"
+      }
+     ]
+    },
+    {
+     "fn": "overflow_page_count",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.overflow_page_count kind (specs.geometry.usable self.now) payload_length"
+      }
+     ]
+    },
+    {
+     "fn": "page_size",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ self.now.page_size"
+      }
+     ]
+    },
+    {
+     "fn": "read",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.required_page_at bytes.now offset"
+      }
+     ]
+    },
+    {
+     "fn": "read_optional",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.page_at bytes.now offset"
+      }
+     ]
+    },
+    {
+     "fn": "required_page",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.required_page (specs.geometry.page_of number)"
+      }
+     ]
+    },
+    {
+     "fn": "reserved",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ self.now.reserved"
+      }
+     ]
+    },
+    {
+     "fn": "usable_bytes",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.bytes.lent result ≡ specs.geometry.usable_bytes self.now page.now"
+      }
+     ]
+    },
+    {
+     "fn": "usable_size",
+     "file": "packages/sqlite_format/src/geometry.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.geometry.usable self.now"
+      }
+     ]
+    },
+    {
+     "fn": "get",
+     "file": "packages/sqlite_format/src/header.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ self"
+      }
+     ]
+    },
+    {
+     "fn": "new",
+     "file": "packages/sqlite_format/src/header.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.header.schema_format_of number"
+      }
+     ]
+    },
+    {
+     "fn": "append",
+     "file": "packages/sqlite_format/src/varint.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "bytes.new ≡ bytes.old ++ specs.varint.varint value"
+      }
+     ]
+    },
+    {
+     "fn": "length_of",
+     "file": "packages/sqlite_format/src/varint.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ length (specs.varint.varint value)"
+      }
+     ]
+    },
+    {
+     "fn": "read",
+     "file": "packages/sqlite_format/src/varint.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.varint.read_varint bytes.now"
+      }
+     ]
+    },
+    {
+     "fn": "byte_at",
+     "file": "packages/sqlite_syntax/src/bytes.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.bytes.byte_at text.now place"
+      }
+     ]
+    },
+    {
+     "fn": "find_end",
+     "file": "packages/sqlite_syntax/src/bytes.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "(taken : ℕ → Bool) → ((byte : ℕ) (result : Bool) → F-Fn.post accepts byte result → result ≡ taken byte) → result ≡ start + specs.bytes.run taken (drop start text.now)"
+      }
+     ]
+    },
+    {
+     "fn": "get",
+     "file": "packages/sqlite_syntax/src/settings.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "is",
+       "text": "result ≡ specs.settings.value_of self.now limit"
+      },
+      {
+       "kind": "ensures",
+       "label": "within",
+       "text": "result ≤ specs.settings.default_of limit"
       }
      ]
     }
@@ -207391,7 +207567,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:08:22Z#38b58031"
+   "source": "a6:branch:main@2026-12-30T12:57:14Z#38b58031"
   },
   "rattlefive-dev-rattlefive": {
    "tier": "not-applicable",
@@ -207425,7 +207601,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T08:50:10Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T11:24:08Z#44136fa3"
   },
   "rattlelang-awesome-rattle": {
    "tier": "not-applicable",
@@ -208002,7 +208178,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-29T22:17:18Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T11:58:54Z#44136fa3"
   },
   "rattlerack-rack": {
    "tier": "not-applicable",
@@ -208036,7 +208212,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T00:32:28Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T05:52:49Z#44136fa3"
   },
   "rattlerack-rattle": {
    "tier": "not-applicable",
@@ -208137,8 +208313,8 @@
    "contracts": [],
    "cli_build": null,
    "label_style": null,
-   "ref": "v0.9.1",
-   "source": "a6:tag:v0.9.1@9c8f37fbd20afb65ebc871b880e286ccfab48fd6#44136fa3"
+   "ref": "v0.10.0",
+   "source": "a6:tag:v0.10.0@39d8b29c5ab4f343a8a4f46b0abbf3098095cd71#44136fa3"
   },
   "rattlery-core": {
    "rt_files": 2,
@@ -208198,7 +208374,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:55:00Z#51d0485a"
+   "source": "a6:branch:main@2026-12-30T11:28:05Z#51d0485a"
   },
   "rattlery-homebrew-tap": {
    "tier": "not-applicable",
@@ -228987,7 +229163,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T00:25:33Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T13:03:00Z#44136fa3"
   },
   "starkross-rust-vs-rattle-bfs-experiments": {
    "tier": "not-applicable",
@@ -229433,10 +229609,10 @@
    "source": "a6:branch:main@2026-12-27T20:52:17Z#44136fa3"
   },
   "sujayakar-popcorn": {
-   "rt_files": 69,
+   "rt_files": 85,
    "rs_dialect_files": 0,
-   "antt_files": 782,
-   "bazel_files": 52,
+   "antt_files": 836,
+   "bazel_files": 55,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -229461,6 +229637,9 @@
     "//klink/world:world",
     "//klink:klink",
     "//ledger:ledger",
+    "//linux/linker:linker",
+    "//linux/server:server",
+    "//linux/user/os:os",
     "//mir_file:mir_file",
     "//os:os",
     "//picture:picture",
@@ -229485,6 +229664,9 @@
    ],
    "proved_false_targets": [
     "//klink/quick:quick",
+    "//linux/linker:linker",
+    "//linux/server:server",
+    "//linux/user/os:os",
     "//user/quick:quick"
    ],
    "unproved_modules": [],
@@ -229561,12 +229743,12 @@
     "Cores": "../../cores",
     "PopcornGames": "../../user/games"
    },
-   "contract_clauses": 560,
-   "partial_fns": 0,
+   "contract_clauses": 585,
+   "partial_fns": 5,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 189,
-   "pub_fns_specified": 131,
+   "pub_fns": 309,
+   "pub_fns_specified": 143,
    "contracts": [
     {
      "fn": "word_of_init",
@@ -229618,6 +229800,16 @@
      ]
     },
     {
+     "fn": "locate",
+     "file": "kernel/src/image.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ (specs.place_of address count, specs.start_of address)"
+      }
+     ]
+    },
+    {
      "fn": "put_word",
      "file": "kernel/src/image.rt",
      "clauses": [
@@ -229657,7 +229849,27 @@
      "clauses": [
       {
        "kind": "ensures",
-       "text": "kept_of self.new ≡ specs.allocated_at (kept_of self.old) place"
+       "text": "specs.HasBecome (not (specs.is_some result)) (specs.with_page place (kept_of self.old)) self.old self.new"
+      }
+     ]
+    },
+    {
+     "fn": "answer",
+     "file": "kernel/src/kept.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "kept_of self.new ≡ specs.answered is_done (kept_of self.old)"
+      }
+     ]
+    },
+    {
+     "fn": "bytes_at",
+     "file": "kernel/src/kept.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.behind result ≡ specs.bytes_at (kept_of self.now) address count"
       }
      ]
     },
@@ -229730,12 +229942,8 @@
      "file": "kernel/src/kept.rt",
      "clauses": [
       {
-       "kind": "requires",
-       "text": "specs.HasPage self.old place"
-      },
-      {
        "kind": "ensures",
-       "text": "kept_of self.new ≡ specs.filled_with (kept_of self.old) place bytes.now"
+       "text": "kept_of self.new ≡ specs.filled_with (kept_of self.old) at bytes.now"
       }
      ]
     },
@@ -229749,7 +229957,17 @@
       },
       {
        "kind": "ensures",
-       "text": "kept_of self.new ≡ specs.freed_at (kept_of self.old) place"
+       "text": "specs.HasBecome (specs.is_some result) (specs.without_page place (kept_of self.old)) self.old self.new"
+      }
+     ]
+    },
+    {
+     "fn": "get",
+     "file": "kernel/src/kept.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "kept_of self.new ≡ specs.got (kept_of self.old) (kept_of other.now) its mine count"
       }
      ]
     },
@@ -229759,31 +229977,17 @@
      "clauses": [
       {
        "kind": "ensures",
-       "text": "result ≡ first_held (specs.bytes_in code)"
+       "text": "result ≡ record specs.first { memory = specs.bytes_in memory }"
       }
      ]
     },
     {
-     "fn": "load_again",
+     "fn": "put",
      "file": "kernel/src/kept.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "text": "specs.HasLoaded result self.old place from self.new"
-      }
-     ]
-    },
-    {
-     "fn": "load_new",
-     "file": "kernel/src/kept.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "look place (Held.loaded self.old) ≡ None"
-      },
-      {
-       "kind": "ensures",
-       "text": "kept_of self.new ≡ specs.loaded_at (kept_of self.old) place from"
+       "text": "(kept_of self.new, Some (kept_of other.new)) ≡ specs.put (kept_of self.old) (kept_of other.old) its mine count"
       }
      ]
     },
@@ -229839,7 +230043,7 @@
       },
       {
        "kind": "ensures",
-       "text": "(kept_of self.new, specs.on_some kept_of result) ≡ specs.spawned (kept_of self.old) estate at"
+       "text": "(kept_of self.new, specs.on_some kept_of result) ≡ specs.spawned (kept_of self.old) budget at"
       }
      ]
     },
@@ -229858,6 +230062,34 @@
      ]
     },
     {
+     "fn": "stands_still",
+     "file": "kernel/src/kept.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "result ≡ specs.stands_still (kept_of self.now)"
+      }
+     ]
+    },
+    {
+     "fn": "start",
+     "file": "kernel/src/kept.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "specs.is_ready (Held.process self.old)"
+      },
+      {
+       "kind": "requires",
+       "text": "other.old.process.is_running ≡ true"
+      },
+      {
+       "kind": "ensures",
+       "text": "(kept_of self.new, Some (kept_of other.new)) ≡ specs.started (kept_of self.old) child (kept_of other.old) watched gift"
+      }
+     ]
+    },
+    {
      "fn": "take_back",
      "file": "kernel/src/kept.rt",
      "clauses": [
@@ -229868,16 +230100,6 @@
       {
        "kind": "ensures",
        "text": "(kept_of self.new, specs.if_so (not result) (kept_of other.now)) ≡ specs.taken_back answer (kept_of self.old) child (kept_of other.now)"
-      }
-     ]
-    },
-    {
-     "fn": "code_of_init",
-     "file": "kernel/src/memory.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "specs.IsInit (specs.bytes_in result)"
       }
      ]
     },
@@ -229898,6 +230120,16 @@
      ]
     },
     {
+     "fn": "open_pages",
+     "file": "kernel/src/memory.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "text": "specs.bytes_in result ≡ Held.memory specs.first"
+      }
+     ]
+    },
+    {
      "fn": "round",
      "file": "kernel/src/ports.rt",
      "clauses": [
@@ -229910,79 +230142,12 @@
        "text": "specs.IsSameConsole console.old console.new"
       }
      ]
-    },
-    {
-     "fn": "turn",
-     "file": "kernel/src/ports.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "console.old.session.run ≡ this-call.ends"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.IsSameConsole console.old console.new"
-      },
-      {
-       "kind": "ensures",
-       "text": "slot.new.at ≡ slot.old.at"
-      },
-      {
-       "kind": "ensures",
-       "label": "stays",
-       "text": "specs.StaysThere slot.old.body slot.new.body"
-      }
-     ]
-    },
-    {
-     "fn": "answer",
-     "file": "kernel/src/registers.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "specs.seen self.new ≡ specs.resumed (specs.seen self.old) (specs.to_answer answer)"
-      }
-     ]
-    },
-    {
-     "fn": "ask",
-     "file": "kernel/src/registers.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "specs.to_ask result ≡ specs.asks (specs.seen self.now)"
-      },
-      {
-       "kind": "ensures",
-       "text": "specs.IsShort result"
-      }
-     ]
-    },
-    {
-     "fn": "has_stopped",
-     "file": "kernel/src/registers.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "result ≡ not (specs.is_running (specs.words_of self.now.words))"
-      }
-     ]
-    },
-    {
-     "fn": "starting",
-     "file": "kernel/src/registers.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "specs.seen result ≡ specs.starting"
-      }
-     ]
     }
    ],
-   "cli_build": null,
+   "cli_build": "unproved",
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-29T17:12:14Z#20ee044f"
+   "source": "a6:branch:main@2026-12-30T12:39:40Z#20ee044f"
   },
   "superflipbench-superflipbench": {
    "rt_files": 12,
@@ -231072,7 +231237,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T09:37:59Z#44136fa3"
+   "source": "a6:branch:main@2026-12-30T10:10:04Z#44136fa3"
   },
   "tann2019-coil": {
    "rt_files": 2,

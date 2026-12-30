@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-30T09:55:46Z",
+ "fetched_at": "2026-12-30T13:05:15Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -1056,6 +1056,11 @@
    "v0.4.0": {
     "commit": "eab0905df53a92a7d01a064b9810065145189691",
     "first_seen": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "toolchain-f7dca19ee": {
+    "commit": "898dc72e132d65351cbe8ab96c60f615d2a1798f",
+    "first_seen": "2026-12-30",
     "date": "2026-12-29"
    },
    "v0.3.1": {
@@ -3220,6 +3225,11 @@
    }
   },
   "danieljohnmorris-rattle-async": {
+   "v0.8.8": {
+    "commit": "8a0e08e55da42b8bef3d565d0333338474ddabd1",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
+   },
    "v0.8.6": {
     "commit": "1c3cd7cec2e360df40f76032547f0b50459f64ad",
     "first_seen": "2026-12-30",
@@ -4758,6 +4768,11 @@
    }
   },
   "hardt-llc-hum": {
+   "v0.1.0-alpha.54": {
+    "commit": "5a349ba1c2c42daada232bea84888769a6d36f4d",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
+   },
    "v0.1.0-alpha.53": {
     "commit": "7fd6530f62bb53e52edf27ab43de7cc31d645cda",
     "first_seen": "2026-12-30",
@@ -5868,6 +5883,13 @@
     "commit": "03edc309e3fb6c6d6baa01e31e64ef2b051e98e8",
     "first_seen": "2026-12-21",
     "date": "2026-12-19"
+   }
+  },
+  "jowharshamshiri-flint": {
+   "v0.1106.90194": {
+    "commit": "8f3b1919975294a794506a30e70b8d6bc3b4f022",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
    }
   },
   "jrusso1020-rattle-pack": {
@@ -7070,6 +7092,11 @@
    }
   },
   "machatter1-rattle-queue": {
+   "v0.1.1": {
+    "commit": "206389508a70d536799994bc5ba2dc382f9e77f7",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
+   },
    "v0.1.0": {
     "commit": "b62fe52c86b61580bd03066ff66b93babd68a4fe",
     "first_seen": "2026-12-30",
@@ -9797,6 +9824,11 @@
    }
   },
   "punnerud-rattle": {
+   "rattle-native-aarch64-macos-2026-12-30": {
+    "commit": "c676bd1a9c7bed3dc210485ce60e24fa589e6dcb",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
+   },
    "linux-2026-12-30": {
     "commit": "d327e0e33b0d4861a4a865675b2fc41b8e2e5ba9",
     "first_seen": "2026-12-30",
@@ -11199,6 +11231,11 @@
    }
   },
   "rattlery-action": {
+   "v0.10.0": {
+    "commit": "39d8b29c5ab4f343a8a4f46b0abbf3098095cd71",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
+   },
    "v0.9.1": {
     "commit": "9c8f37fbd20afb65ebc871b880e286ccfab48fd6",
     "first_seen": "2026-12-30",
