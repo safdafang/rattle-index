@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-31T09:54:23Z",
+ "fetched_at": "2026-12-31T13:25:57Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -3067,6 +3067,16 @@
    }
   },
   "crane-valley-rattle": {
+   "cv-rattle-75d8fe92eedc-1": {
+    "commit": "45ba37e9ea12f5218c204d9d02127dbcc1d41a9b",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
+   "cv-bootstrap-75d8fe92eedc-1": {
+    "commit": "45ba37e9ea12f5218c204d9d02127dbcc1d41a9b",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
    "cv-rattle-3237c1496bb7-1": {
     "commit": "c74768acc5c07a166f378e1044837b609c11f8fa",
     "first_seen": "2026-12-24",
@@ -5240,6 +5250,18 @@
     "date": "2026-12-19"
    }
   },
+  "hvckfy-fang-atuin": {
+   "0.0.2": {
+    "commit": "ff71dfbabeee77678aabcd19f46c9eccc617bb0a",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
+   "0.0.1": {
+    "commit": "82c82e825d4c5e6a03d14533414e82b9d0c8f8cd",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-30"
+   }
+  },
   "hvckfy-rattle-fang": {
    "v0.2.0": {
     "commit": "e3208adf799efaafacedc46cbd19f555db5da46f",
@@ -5556,6 +5578,11 @@
    }
   },
   "jackdanger-danger": {
+   "v0.2.1": {
+    "commit": "a02703c13f6a92fe4dca8cfd1cf4da2a906d4e8b",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
    "v0.2.0": {
     "commit": "1faa07da50c9ff1ef88519ba4645b4e4e59122ff",
     "first_seen": "2026-12-31",
@@ -6021,6 +6048,11 @@
    }
   },
   "jowharshamshiri-flint": {
+   "v0.1157.77171": {
+    "commit": "e7ec338273176b72b4ac760509c10a17fef54025",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
    "v0.1106.90194": {
     "commit": "8f3b1919975294a794506a30e70b8d6bc3b4f022",
     "first_seen": "2026-12-30",
@@ -8314,6 +8346,11 @@
    }
   },
   "nazeeh111-wirewitness": {
+   "v0.13.0": {
+    "commit": "9eec954cfc65861cefd3eaafddc73076c014727c",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
    "v0.12.0": {
     "commit": "fce8b1342f031fee0baed81c10bac093fd411e1b",
     "first_seen": "2026-12-30",
@@ -9699,6 +9736,13 @@
     "date": "2026-12-22"
    }
   },
+  "praxisgrove-rattle-actor": {
+   "v0.2.0": {
+    "commit": "d59532437c11e388a966e3a87d29ae47058ba201",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   }
+  },
   "praxisgrove-rattle-bech32": {
    "v0.2.0": {
     "commit": "7898a1a210cbb2bf36929c7835aa857f69d5cbc2",
@@ -9718,6 +9762,13 @@
     "commit": "6280f02f8b3b22c0fe0f4563ec9f4e44d418fecb",
     "first_seen": "2026-12-29",
     "date": "2026-12-29"
+   }
+  },
+  "praxisgrove-rattle-bvh": {
+   "v0.2.0": {
+    "commit": "d2dc388061bcc077e7ff6e7eca121c98aac5cd82",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
    }
   },
   "praxisgrove-rattle-ci": {
@@ -9762,6 +9813,13 @@
     "date": "2026-12-29"
    }
   },
+  "praxisgrove-rattle-fenwick": {
+   "v0.2.0": {
+    "commit": "4f6078953378a248e2a82ebf987a51a454ce2ccc",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   }
+  },
   "praxisgrove-rattle-flow": {
    "v0.2.0": {
     "commit": "dcaae8c249f51d9801b3dedbbeeeee92cdfd2fbd",
@@ -9797,6 +9855,20 @@
     "date": "2026-12-29"
    }
   },
+  "praxisgrove-rattle-hmac": {
+   "v0.2.0": {
+    "commit": "4bfdaf9228c67da13358f522a1c2a3287657dd9f",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   }
+  },
+  "praxisgrove-rattle-i18n": {
+   "v0.2.0": {
+    "commit": "b53a4bf8439b8ce4547703c7334364ae5f169743",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   }
+  },
   "praxisgrove-rattle-lca": {
    "v0.2.0": {
     "commit": "82b746208f54f34636be84a72f80eb8f2f719255",
@@ -9809,6 +9881,13 @@
     "commit": "83897f1b7f9bdcad44be558f312ff476d4cba162",
     "first_seen": "2026-12-29",
     "date": "2026-12-29"
+   }
+  },
+  "praxisgrove-rattle-macho": {
+   "v0.2.0": {
+    "commit": "bc2a8d3f0078751f483e5deb41256dc0434aab70",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
    }
   },
   "praxisgrove-rattle-midi": {
@@ -9830,6 +9909,13 @@
     "commit": "4740457309b82cd08a8a3392ded3fd9694b11f27",
     "first_seen": "2026-12-29",
     "date": "2026-12-29"
+   }
+  },
+  "praxisgrove-rattle-paxos": {
+   "v0.2.0": {
+    "commit": "d54cc8d50bfb67e8eef4908236cee039014bb76b",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
    }
   },
   "praxisgrove-rattle-pe": {
@@ -9888,6 +9974,13 @@
     "date": "2026-12-31"
    }
   },
+  "praxisgrove-rattle-sdp": {
+   "v0.2.0": {
+    "commit": "f955ba0937d2de172c5a690a924b441bcf101e8b",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   }
+  },
   "praxisgrove-rattle-siphash": {
    "v0.2.0": {
     "commit": "4f72236c3401129ab0512435060ad798fce6adf8",
@@ -9910,6 +10003,11 @@
    }
   },
   "praxisgrove-rattle-stdx": {
+   "v3.2.0": {
+    "commit": "292109ec6e18df563c2eba6a40023f10c26cabb4",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
    "v3.1.0": {
     "commit": "4f97b79dd7db4bec01ae475faa61e13760c0fa92",
     "first_seen": "2026-12-31",
@@ -10030,6 +10128,13 @@
     "commit": "851c8399b933cf48ce381fefe11303b504bd0751",
     "first_seen": "2026-12-29",
     "date": "2026-12-29"
+   }
+  },
+  "praxisgrove-rattle-url": {
+   "v0.2.0": {
+    "commit": "094e81ea601c66955cefab5534ecaa8ad1b7b6a4",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
    }
   },
   "praxisgrove-rattle-wav": {
@@ -14299,6 +14404,11 @@
    }
   },
   "wunianze666-netizen-unrattle": {
+   "v0.6.29": {
+    "commit": "3e10275b8be6343eb60e535ded151263038901b8",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
    "v0.6.28": {
     "commit": "f5ce8fbec423c8e54135348d1c1d2fb9afcd15ce",
     "first_seen": "2026-12-31",
@@ -14539,6 +14649,11 @@
    }
   },
   "xiaolai-faber": {
+   "v0.5.18-build.32": {
+    "commit": "5a387cb24d2087ca7e58c450c8cd6a195bdfb831",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-31"
+   },
    "v0.5.17-build.31": {
     "commit": "5867d6bdf69b165e6c9a85d844c340348ead24c1",
     "first_seen": "2026-12-30",
