@@ -1,24 +1,24 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T13:26:22Z",
+ "updated_at": "2027-01-01T13:56:06Z",
  "entries": {
   "0xhayd3n-threert": {
    "url": "https://github.com/0xHayd3n/threert",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:14Z",
-   "checked_at": "2026-12-31T13:26:12Z"
+   "checked_at": "2027-01-01T13:55:57Z"
   },
   "0xmassi-rattle-tls": {
    "url": "https://github.com/0xMassi/rattle-tls",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:15Z",
-   "checked_at": "2026-12-31T13:26:15Z"
+   "checked_at": "2027-01-01T13:55:59Z"
   },
   "0xr3da-rattle-graph": {
    "url": "https://github.com/0xR3da/rattle-graph",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:16Z",
-   "checked_at": "2026-12-31T13:26:17Z"
+   "checked_at": "2027-01-01T13:56:01Z"
   },
   "0xr3da-rattle-linalg": {
    "url": "https://github.com/0xR3da/rattle-linalg",
@@ -52,7 +52,7 @@
    "url": "https://github.com/alex-janjic/aero-verified",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:18Z",
-   "checked_at": "2026-12-31T13:26:19Z"
+   "checked_at": "2027-01-01T13:56:02Z"
   },
   "alexvresearch-rattle-dataframe": {
    "url": "https://github.com/alexvresearch/rattle-dataframe",
@@ -66,7 +66,7 @@
    "url": "https://github.com/alexvresearch/rattle-machine-learning",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:19Z",
-   "checked_at": "2026-12-31T13:26:20Z"
+   "checked_at": "2027-01-01T13:56:04Z"
   },
   "alexvresearch-rattle-tensor": {
    "url": "https://github.com/alexvresearch/rattle-tensor",
@@ -289,6 +289,16 @@
    "status": "none",
    "checked_at": "2026-12-27T12:01:01Z"
   },
+  "kimurasaika-ciel": {
+   "url": "https://github.com/kimurasaika/ciel",
+   "status": "none",
+   "checked_at": "2027-01-01T13:55:54Z"
+  },
+  "lewis-root-engineer-buddy": {
+   "url": "https://github.com/lewis-root/engineer-buddy",
+   "status": "none",
+   "checked_at": "2027-01-01T13:55:54Z"
+  },
   "lijiabao1998-rattle-lts-lijiabao": {
    "url": "https://github.com/lijiabao1998/Rattle-LTS-LiJiaBao",
    "status": "none",
@@ -413,13 +423,13 @@
    "url": "https://github.com/RattleSQL/RattleSQL",
    "status": "pending",
    "requested_at": "2026-12-23T12:38:05Z",
-   "checked_at": "2026-12-31T13:26:10Z"
+   "checked_at": "2027-01-01T13:55:55Z"
   },
   "roflcopterpanda-rattle-network": {
    "url": "https://github.com/roflcopterpanda/rattle-network",
    "status": "pending",
    "requested_at": "2026-12-28T14:47:12Z",
-   "checked_at": "2026-12-31T13:26:14Z"
+   "checked_at": "2027-01-01T13:55:58Z"
   },
   "ryogrid-jomodb-rattle": {
    "url": "https://github.com/ryogrid/JomoDB_rattle",

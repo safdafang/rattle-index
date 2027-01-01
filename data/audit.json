@@ -1,7 +1,7 @@
 {
  "version": 1,
  "algorithm": 6,
- "audited_at": "2027-01-01T10:15:57Z",
+ "audited_at": "2027-01-01T13:55:53Z",
  "entries": {
   "05yuki-llm-fold12": {
    "rt_files": 0,
@@ -7384,7 +7384,7 @@
   "allwinlucious-verified-trajectories": {
    "rt_files": 226,
    "rs_dialect_files": 0,
-   "antt_files": 992,
+   "antt_files": 994,
    "bazel_files": 38,
    "has_specs": true,
    "has_proofs": true,
@@ -7449,12 +7449,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 4172,
+   "contract_clauses": 4249,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 825,
-   "pub_fns_specified": 773,
+   "pub_fns": 834,
+   "pub_fns_specified": 780,
    "contracts": [
     {
      "fn": "clear",
@@ -7473,6 +7473,21 @@
        "kind": "ensures",
        "label": "clear",
        "text": "result ≡ true → (o : _) (q : _) → specs.Sound q → specs.Holds o q s.now → specs.Sees q v.now → specs.Located q v.now at.now → specs.Vacant-before q speed pace once time"
+      }
+     ]
+    },
+    {
+     "fn": "barred",
+     "file": "rattle/fast/src/gaps.rt",
+     "clauses": [
+      {
+       "kind": "requires",
+       "text": "specs.Standing s.now q.now × specs.Seconds to"
+      },
+      {
+       "kind": "ensures",
+       "label": "barred",
+       "text": "result ≡ Some true → specs.Barred s.now q.now specs.zero to"
       }
      ]
     },
@@ -7875,27 +7890,12 @@
        "text": "result ≡ true → specs.Fitting q.now b f cap"
       }
      ]
-    },
-    {
-     "fn": "glides",
-     "file": "rattle/fast/src/group_check.rt",
-     "clauses": [
-      {
-       "kind": "requires",
-       "text": "specs.Paced-at s.now time span"
-      },
-      {
-       "kind": "ensures",
-       "label": "glides",
-       "text": "(o : _) (q : _) → specs.Sound q → specs.Holds o q s.now → specs.Steady-ends q → result ≡ true → specs.Glides q (specs.val time)"
-      }
-     ]
     }
    ],
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T09:05:29Z#cec53be5"
+   "source": "a6:branch:main@2027-01-01T13:32:24Z#cec53be5"
   },
   "alsopgroup-rattle-policy-gate-experiment": {
    "tier": "not-applicable",
@@ -25296,10 +25296,10 @@
    "source": "a6:branch:main@2026-12-22T10:33:40Z#71f3a5b8"
   },
   "brianbland-sidewinder": {
-   "rt_files": 516,
-   "rs_dialect_files": 654,
-   "antt_files": 656,
-   "bazel_files": 122,
+   "rt_files": 441,
+   "rs_dialect_files": 581,
+   "antt_files": 568,
+   "bazel_files": 100,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -25315,13 +25315,10 @@
     "//crates/annals:annals",
     "//crates/bal:bal",
     "//crates/beacon:beacon",
-    "//crates/beaconapi:beaconapi",
     "//crates/beaconchain:beaconchain",
-    "//crates/beaconjson:beaconjson",
     "//crates/beaconmaker:beaconmaker",
     "//crates/beaconnet:beaconnet",
     "//crates/beaconrun:beaconrun",
-    "//crates/beaconservice:beaconservice",
     "//crates/beaconstate:beaconstate",
     "//crates/beaconstore:beaconstore",
     "//crates/beaconwire:beaconwire",
@@ -25340,15 +25337,10 @@
     "//crates/discv5:discv5",
     "//crates/eest:eest",
     "//crates/elnet:elnet",
-    "//crates/engine:engine",
     "//crates/enr:enr",
-    "//crates/ethbuilder:ethbuilder",
     "//crates/ethereum:ethereum",
-    "//crates/ethmaker:ethmaker",
-    "//crates/ethsim:ethsim",
     "//crates/ethwire:ethwire",
     "//crates/evm:evm",
-    "//crates/evmbench:evmbench",
     "//crates/executor:executor",
     "//crates/fastlz:fastlz",
     "//crates/follow:follow",
@@ -25364,39 +25356,31 @@
     "//crates/hex:hex",
     "//crates/hmac:hmac",
     "//crates/http:http",
-    "//crates/identify:identify",
     "//crates/import:import",
     "//crates/inflate:inflate",
     "//crates/jit:jit",
     "//crates/json:json",
-    "//crates/jsonrpc:jsonrpc",
-    "//crates/jwt:jwt",
     "//crates/keccak:keccak",
     "//crates/keyed:keyed",
     "//crates/keyops:keyops",
     "//crates/kzg:kzg",
     "//crates/l1fee:l1fee",
-    "//crates/l1rpc:l1rpc",
     "//crates/lanes:lanes",
     "//crates/ledger:ledger",
     "//crates/lightclient:lightclient",
+    "//crates/lsbits:lsbits",
     "//crates/mdbx:mdbx",
     "//crates/meter:meter",
     "//crates/modexp:modexp",
-    "//crates/multiaddr:multiaddr",
-    "//crates/multistream:multistream",
+    "//crates/modinv:modinv",
     "//crates/native:native",
     "//crates/node:node",
-    "//crates/noise:noise",
     "//crates/p256:p256",
     "//crates/page:page",
     "//crates/pagemap:pagemap",
     "//crates/payload:payload",
-    "//crates/poolmodel:poolmodel",
     "//crates/poolservice:poolservice",
-    "//crates/poolsim:poolsim",
     "//crates/precompiles:precompiles",
-    "//crates/protobuf:protobuf",
     "//crates/record:record",
     "//crates/ripemd160:ripemd160",
     "//crates/rlp:rlp",
@@ -25404,23 +25388,18 @@
     "//crates/rootd:rootd",
     "//crates/roots:roots",
     "//crates/rpc:rpc",
-    "//crates/rpcconnection:rpcconnection",
-    "//crates/rpcserver:rpcserver",
-    "//crates/safehead:safehead",
     "//crates/sched:sched",
     "//crates/secp256k1:secp256k1",
+    "//crates/seglog:seglog",
     "//crates/sha256:sha256",
     "//crates/snap:snap",
     "//crates/snappy:snappy",
     "//crates/spread:spread",
     "//crates/ssz:ssz",
-    "//crates/stateroot:stateroot",
     "//crates/statetransition:statetransition",
-    "//crates/staticfile:staticfile",
     "//crates/step:step",
     "//crates/sys:sys",
     "//crates/sysraw:sysraw",
-    "//crates/tls:tls",
     "//crates/tracer:tracer",
     "//crates/trie:trie",
     "//crates/txpool:txpool",
@@ -25428,7 +25407,6 @@
     "//crates/u256:u256",
     "//crates/uring:uring",
     "//crates/x25519:x25519",
-    "//crates/yamux:yamux",
     "//crates/zstd:zstd",
     "//tools/node:node_driver",
     "//tools/replay:replay_driver"
@@ -25454,12 +25432,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 3684,
+   "contract_clauses": 3031,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 8157,
-   "pub_fns_specified": 1309,
+   "pub_fns": 6134,
+   "pub_fns_specified": 1097,
    "contracts": [
     {
      "fn": "comes_before",
@@ -25713,16 +25691,6 @@
      ]
     },
     {
-     "fn": "starts_of",
-     "file": "crates/bal/src/list.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "text": "specs.Starts accounts.now result"
-      }
-     ]
-    },
-    {
      "fn": "values_of",
      "file": "crates/bal/src/list.rt",
      "clauses": [
@@ -25835,12 +25803,28 @@
        "text": "result ≡ true ↔ specs.Strong signers committee"
       }
      ]
+    },
+    {
+     "fn": "signer_of",
+     "file": "crates/beacon/src/rules.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "sound",
+       "text": "(who : _) → result ≡ Some who → specs.Seated facts.now who"
+      },
+      {
+       "kind": "ensures",
+       "label": "complete",
+       "text": "(who : _) → specs.Seated facts.now who → result ≡ Some who"
+      }
+     ]
     }
    ],
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2026-12-31T10:45:16Z#76eba706"
+   "source": "a6:branch:main@2027-01-01T11:58:40Z#76eba706"
   },
   "brianegge-rattle-json": {
    "rt_files": 20,
@@ -33138,7 +33122,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T06:16:21Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T12:13:45Z#44136fa3"
   },
   "clasp-rt-clasp": {
    "rt_files": 39,
@@ -33296,7 +33280,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-20T23:04:17Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T12:45:45Z#44136fa3"
   },
   "co-dh-ratrel": {
    "rt_files": 372,
@@ -38871,9 +38855,9 @@
    "source": "a6:branch:main@2026-12-19T23:46:22Z#78a44c2b"
   },
   "crutcher-jattle": {
-   "rt_files": 389,
+   "rt_files": 392,
    "rs_dialect_files": 0,
-   "antt_files": 1115,
+   "antt_files": 1126,
    "bazel_files": 93,
    "has_specs": true,
    "has_proofs": true,
@@ -38998,12 +38982,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 9506,
-   "partial_fns": 956,
+   "contract_clauses": 9619,
+   "partial_fns": 964,
    "holes": 1,
    "label_style": "external",
-   "pub_fns": 2546,
-   "pub_fns_specified": 2392,
+   "pub_fns": 2566,
+   "pub_fns_specified": 2413,
    "contracts": [
     {
      "fn": "add",
@@ -39433,7 +39417,7 @@
    "cli_build": null,
    "tier": "partial",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T07:19:54Z#6acdb8bf"
+   "source": "a6:branch:main@2027-01-01T11:42:27Z#6acdb8bf"
   },
   "cs21b043-rattle-bench": {
    "tier": "not-applicable",
@@ -40216,7 +40200,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-31T13:37:52Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T12:27:40Z#44136fa3"
   },
   "dalangdalang934-rattle-amm": {
    "rt_files": 5,
@@ -58900,7 +58884,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T09:41:41Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T11:10:08Z#44136fa3"
   },
   "grandimam-fang": {
    "rt_files": 18,
@@ -165492,7 +165476,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-30T22:37:09Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T13:48:02Z#44136fa3"
   },
   "mikamika06-elf-in-browser": {
    "tier": "not-applicable",
@@ -174097,7 +174081,7 @@
   "mikolalysenko-ratnes": {
    "rt_files": 331,
    "rs_dialect_files": 0,
-   "antt_files": 1218,
+   "antt_files": 1223,
    "bazel_files": 18,
    "has_specs": true,
    "has_proofs": true,
@@ -174137,12 +174121,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 9384,
+   "contract_clauses": 9506,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 2443,
-   "pub_fns_specified": 2141,
+   "pub_fns": 2452,
+   "pub_fns_specified": 2148,
    "contracts": [
     {
      "fn": "clock_output_unit",
@@ -174504,7 +174488,7 @@
    "cli_build": "unproved",
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T10:10:09Z#08b32b1a"
+   "source": "a6:branch:main@2027-01-01T13:43:39Z#08b32b1a"
   },
   "mikro-design-rattle": {
    "tier": "not-applicable",
@@ -178234,7 +178218,7 @@
    "cli_build": null,
    "tier": "end-to-end",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T09:36:49Z#25add73b"
+   "source": "a6:branch:main@2027-01-01T12:21:03Z#25add73b"
   },
   "najemwehbe-keel": {
    "rt_files": 2,
@@ -182638,7 +182622,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T07:45:25Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T11:44:45Z#44136fa3"
   },
   "oh-meh-rattle-unofficial-build": {
    "tier": "not-applicable",
@@ -184977,7 +184961,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T08:29:11Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T13:34:33Z#44136fa3"
   },
   "openworld-lab-open-rustide": {
    "tier": "not-applicable",
@@ -186796,7 +186780,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T09:39:37Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T13:25:39Z#44136fa3"
   },
   "papaonlegs-rattle-sqlite": {
    "rt_files": 3,
@@ -205229,10 +205213,10 @@
    "source": "a6:tag:v1.0.1@c5850fca09b2cef2aa445c16dcafe929bdb7ae56#44136fa3"
   },
   "rattle-stack-core": {
-   "rt_files": 212,
+   "rt_files": 280,
    "rs_dialect_files": 0,
-   "antt_files": 442,
-   "bazel_files": 165,
+   "antt_files": 643,
+   "bazel_files": 214,
    "has_specs": true,
    "has_proofs": true,
    "has_lemmas": true,
@@ -205250,9 +205234,18 @@
     "//age/tests/wrong:wrong",
     "//age/tests:age_vectors",
     "//age:stack_age",
+    "//agepass/tests/wrong:wrong",
+    "//agepass/tests:agepass_vectors",
+    "//agepass:stack_agepass",
+    "//argon2/tests/wrong:wrong",
+    "//argon2/tests:argon2_vectors",
+    "//argon2:stack_argon2",
     "//ascii/tests/wrong:wrong",
     "//ascii/tests:ascii_vectors",
     "//ascii:stack_ascii",
+    "//base32/tests/wrong:wrong",
+    "//base32/tests:base32_vectors",
+    "//base32:stack_base32",
     "//base64/tests/wrong:wrong",
     "//base64/tests:base64_vectors",
     "//base64:stack_base64",
@@ -205279,6 +205272,9 @@
     "//chacha20/tests/wrong:wrong",
     "//chacha20/tests:chacha20_vectors",
     "//chacha20:stack_chacha20",
+    "//checkpoint/tests/wrong:wrong",
+    "//checkpoint/tests:checkpoint_vectors",
+    "//checkpoint:stack_checkpoint",
     "//checksum/tests/wrong:wrong",
     "//checksum/tests:checksum_vectors",
     "//checksum:stack_checksum",
@@ -205290,17 +205286,25 @@
     "//ed25519:stack_ed25519",
     "//examples/age:age_decrypt",
     "//examples/age_encrypt:age_encrypt",
+    "//examples/age_passphrase_decrypt/tests/wrong:wrong",
+    "//examples/age_passphrase_decrypt:age_passphrase_decrypt",
+    "//examples/age_passphrase_encrypt/tests/wrong:wrong",
+    "//examples/age_passphrase_encrypt:age_passphrase_encrypt",
     "//examples/compressed_receiver/tests:receiver_cases",
     "//examples/compressed_receiver/wrong:early_output",
     "//examples/compressed_receiver:compressed_receiver",
     "//examples/cursor/wrong:wrong",
     "//examples/cursor:cursor",
     "//examples/frame:frame",
+    "//examples/log_check/tests/wrong:wrong",
+    "//examples/log_check:log_check",
     "//examples/minisign:minisign_verify",
     "//examples/minisign_sign:minisign_sign",
     "//examples/roundtrip:roundtrip",
     "//examples/sealed/tests:sealed_cases",
     "//examples/sealed:sealed",
+    "//examples/ssh_verify/tests/wrong:wrong",
+    "//examples/ssh_verify:ssh_verify",
     "//examples/standalone/reversed:reversed",
     "//examples/standalone:consumer",
     "//examples/stream/tests:stream_cases",
@@ -205318,9 +205322,24 @@
     "//hmac/tests/wrong:wrong",
     "//hmac/tests:hmac_vectors",
     "//hmac:stack_hmac",
+    "//hpke/tests/wrong:wrong",
+    "//hpke/tests:hpke_vectors",
+    "//hpke:stack_hpke",
     "//inverse/tests/wrong:wrong",
     "//inverse/tests:inverse_vectors",
     "//inverse:stack_inverse",
+    "//json/tests/wrong:wrong",
+    "//json/tests:json_vectors",
+    "//json:stack_json",
+    "//jwk/tests/wrong:wrong",
+    "//jwk/tests:jwk_vectors",
+    "//jwk:stack_jwk",
+    "//jws/tests/wrong:wrong",
+    "//jws/tests:jws_vectors",
+    "//jws:stack_jws",
+    "//jwt/tests/wrong:wrong",
+    "//jwt/tests:jwt_vectors",
+    "//jwt:stack_jwt",
     "//linear/tests/wrong:wrong_handedness",
     "//linear/tests:linear_vectors",
     "//linear:stack_linear",
@@ -205340,6 +205359,12 @@
     "//numbers/tests/wrong_lemma:wrong_lemma",
     "//numbers/tests:numbers_vectors",
     "//numbers:stack_numbers",
+    "//otp/tests/wrong:wrong",
+    "//otp/tests:otp_vectors",
+    "//otp:stack_otp",
+    "//phc/tests/wrong:wrong",
+    "//phc/tests:phc_vectors",
+    "//phc:stack_phc",
     "//poly1305/tests/wrong:wrong",
     "//poly1305/tests:poly1305_vectors",
     "//poly1305:stack_poly1305",
@@ -205373,6 +205398,9 @@
     "//spans/tests/wrong:wrong",
     "//spans/tests:spans_vectors",
     "//spans:stack_spans",
+    "//sshsig/tests/wrong:wrong",
+    "//sshsig/tests:sshsig_vectors",
+    "//sshsig:stack_sshsig",
     "//tagcmp/tests/wrong:wrong",
     "//tagcmp/tests:tagcmp_vectors",
     "//tagcmp:stack_tagcmp",
@@ -205383,6 +205411,8 @@
     "//text:stack_text",
     "//timing/aead:timing_aead",
     "//timing/age:timing_age",
+    "//timing/argon2:timing_argon2",
+    "//timing/base32:timing_base32",
     "//timing/base64:timing_base64",
     "//timing/blake2b:timing_blake2b",
     "//timing/blake2s:timing_blake2s",
@@ -205391,9 +205421,12 @@
     "//timing/hex:timing_hex",
     "//timing/hkdf:timing_hkdf",
     "//timing/hmac:timing_hmac",
+    "//timing/hpke:timing_hpke",
+    "//timing/jws:timing_jws",
     "//timing/leaky_divide:timing_leaky_divide",
     "//timing/leaky_index:timing_leaky_index",
     "//timing/leaky_jump:timing_leaky_jump",
+    "//timing/otp:timing_otp",
     "//timing/poly1305:timing_poly1305",
     "//timing/scrypt:timing_scrypt",
     "//timing/sha256:timing_sha256",
@@ -205419,12 +205452,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 1421,
+   "contract_clauses": 2466,
    "partial_fns": 0,
    "holes": 0,
    "label_style": "external",
-   "pub_fns": 214,
-   "pub_fns_specified": 214,
+   "pub_fns": 320,
+   "pub_fns_specified": 320,
    "contracts": [
     {
      "fn": "open",
@@ -205691,611 +205724,320 @@
      ]
     },
     {
-     "fn": "decimal_digit",
-     "file": "ascii/src/lib.rt",
+     "fn": "append",
+     "file": "agepass/src/parts.rt",
      "clauses": [
       {
-       "kind": "ensures",
-       "label": "bound",
-       "text": "result.0 ≤ 9"
+       "kind": "requires",
+       "text": "at + length list.now ≤ length buffer.old"
       },
       {
        "kind": "ensures",
-       "label": "digit",
-       "text": "48 ≤ byte → byte ≤ 57 → result.1 ≡ true"
+       "label": "size",
+       "text": "length buffer.new ≡ length buffer.old"
       },
       {
        "kind": "ensures",
        "label": "value",
-       "text": "result.1 ≡ true → result.0 + 48 ≡ byte"
+       "text": "take (at + length list.now) buffer.new ≡ take at buffer.old ++ list.now"
       },
       {
        "kind": "ensures",
-       "label": "below",
-       "text": "byte < 48 → result.0 ≡ 0 × result.1 ≡ false"
-      },
-      {
-       "kind": "ensures",
-       "label": "above",
-       "text": "57 < byte → result.0 ≡ 0 × result.1 ≡ false"
+       "label": "rest",
+       "text": "drop (at + length list.now) buffer.new ≡ drop (at + length list.now) buffer.old"
       }
      ]
     },
     {
-     "fn": "hex_digit",
-     "file": "ascii/src/lib.rt",
+     "fn": "cut",
+     "file": "agepass/src/parts.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "label": "bound",
-       "text": "result.0 ≤ 15"
+       "label": "front",
+       "text": "result.0.now ≡ take n text.now"
       },
       {
        "kind": "ensures",
-       "label": "digit",
-       "text": "48 ≤ byte → byte ≤ 57 → result.0 + 48 ≡ byte × result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "upper",
-       "text": "65 ≤ byte → byte ≤ 70 → result.0 + 55 ≡ byte × result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "lower",
-       "text": "97 ≤ byte → byte ≤ 102 → result.0 + 87 ≡ byte × result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "below",
-       "text": "byte < 48 → result.0 ≡ 0 × result.1 ≡ false"
-      },
-      {
-       "kind": "ensures",
-       "label": "punctuation",
-       "text": "57 < byte → byte < 65 → result.0 ≡ 0 × result.1 ≡ false"
-      },
-      {
-       "kind": "ensures",
-       "label": "between",
-       "text": "70 < byte → byte < 97 → result.0 ≡ 0 × result.1 ≡ false"
-      },
-      {
-       "kind": "ensures",
-       "label": "above",
-       "text": "102 < byte → result.0 ≡ 0 × result.1 ≡ false"
+       "label": "rest",
+       "text": "result.1.now ≡ drop n text.now"
       }
      ]
     },
     {
-     "fn": "push_decimal_u32",
-     "file": "ascii/src/lib.rt",
+     "fn": "decimal",
+     "file": "agepass/src/parts.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "label": "below",
-       "text": "byte < 48 → result.1 ≡ false"
+       "label": "read",
+       "text": "(value : ℕ) → result ≡ Some value → (n : ℕ) × specs.Decimal text.now n × value ≡ min n 1000"
       },
       {
        "kind": "ensures",
-       "label": "above",
-       "text": "57 < byte → result.1 ≡ false"
-      },
-      {
-       "kind": "ensures",
-       "label": "fits",
-       "text": "48 ≤ byte → byte ≤ 57 → prefix * 10 + byte ≤ 4294967295 + 48 → result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "overflow",
-       "text": "4294967295 + 48 < prefix * 10 + byte → result.1 ≡ false"
-      },
-      {
-       "kind": "ensures",
-       "label": "exact",
-       "text": "result.1 ≡ true → result.0 + 48 ≡ prefix * 10 + byte"
-      },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "result.1 ≡ false → result.0 ≡ prefix"
+       "label": "complete",
+       "text": "(n : ℕ) → specs.Decimal text.now n → result ≡ Some (min n 1000)"
       }
      ]
     },
     {
-     "fn": "decode",
-     "file": "base64/src/lib.rt",
+     "fn": "decode16",
+     "file": "agepass/src/parts.rt",
      "clauses": [
+      {
+       "kind": "ensures",
+       "label": "read",
+       "text": "(value : List ℕ) → result ≡ Some value → specs.Encodes 16 (bytes \"==\") text.now value"
+      },
+      {
+       "kind": "ensures",
+       "label": "complete",
+       "text": "(value : List ℕ) → specs.Encodes 16 (bytes \"==\") text.now value → result ≡ Some value"
+      }
+     ]
+    },
+    {
+     "fn": "decode32",
+     "file": "agepass/src/parts.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "read",
+       "text": "(value : List ℕ) → result ≡ Some value → specs.Encodes 32 (bytes \"=\") text.now value"
+      },
+      {
+       "kind": "ensures",
+       "label": "complete",
+       "text": "(value : List ℕ) → specs.Encodes 32 (bytes \"=\") text.now value → result ≡ Some value"
+      }
+     ]
+    },
+    {
+     "fn": "line",
+     "file": "agepass/src/parts.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "value",
+       "text": "result ≡ line_length text.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "within",
+       "text": "result ≤ length text.now"
+      }
+     ]
+    },
+    {
+     "fn": "starts",
+     "file": "agepass/src/parts.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "yes",
+       "text": "result ≡ true → text.now ≡ word.now ++ drop (length word.now) text.now"
+      },
+      {
+       "kind": "ensures",
+       "label": "no",
+       "text": "(rest : List ℕ) → text.now ≡ word.now ++ rest → result ≡ true"
+      }
+     ]
+    },
+    {
+     "fn": "open_header",
+     "file": "agepass/src/reading.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "opened",
+       "text": "(header : types.reading-Header) → result ≡ types.reading-Opened.Key header → (n : ℕ) × (n ≤ max_log_n) × specs.Fits n (length memory.old) × (header.size ≤ length file.now) × specs.IsHeader passphrase.now header.key n (take header.size file…"
+      },
+      {
+       "kind": "ensures",
+       "label": "complete",
+       "text": "(key text rest : List ℕ) (n : ℕ) → file.now ≡ text ++ rest → specs.IsHeader passphrase.now key n text → n ≤ max_log_n → specs.Fits n (length memory.old) → (header : types.reading-Header) × (result ≡ types.reading-Opened.Key header) × (head…"
+      },
+      {
+       "kind": "ensures",
+       "label": "not_passphrase",
+       "text": "result ≡ types.reading-Opened.NotPassphrase → (text rest salt body covered mac : List ℕ) (n : ℕ) → file.now ≡ text ++ rest → specs.Shape text salt n body covered mac → ⊥"
+      },
+      {
+       "kind": "ensures",
+       "label": "too_costly",
+       "text": "(asked : ℕ) → result ≡ types.reading-Opened.TooCostly asked → (size : ℕ) × (n : ℕ) × (salt : List ℕ) × (body : List ℕ) × (covered : List ℕ) × (mac : List ℕ) × specs.Shape (take size file.now) salt n body covered mac × (asked ≡ min n 1000) …"
+      },
+      {
+       "kind": "ensures",
+       "label": "refused",
+       "text": "result ≡ types.reading-Opened.Refused → (key text rest : List ℕ) (n : ℕ) → file.now ≡ text ++ rest → specs.IsHeader passphrase.now key n text → ⊥"
+      }
+     ]
+    },
+    {
+     "fn": "memory_words",
+     "file": "agepass/src/writing.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "needed",
+       "text": "(count : ℕ) → result ≡ Some count → (0 < log_n) × (count ≡ 256 * (2 ^ log_n + 2))"
+      },
+      {
+       "kind": "ensures",
+       "label": "refused",
+       "text": "result ≡ None → 0 < log_n → 2 ^ usize_bits ≤ 256 * (2 ^ log_n + 2)"
+      }
+     ]
+    },
+    {
+     "fn": "wrap_key",
+     "file": "agepass/src/writing.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "value",
+       "text": "(key : List ℕ) → result ≡ Some key → (key ≡ specs.wrap_key passphrase.now salt.now log_n) × (0 < log_n) × specs.Fits log_n (length memory.old)"
+      },
+      {
+       "kind": "ensures",
+       "label": "refused",
+       "text": "result ≡ None → 0 < log_n → specs.Fits log_n (length memory.old) → ⊥"
+      }
+     ]
+    },
+    {
+     "fn": "write_header",
+     "file": "agepass/src/writing.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "value",
+       "text": "0 < result → (result ≡ 148 + length (specs.decimal log_n)) × (result ≤ length out.old) × (take result out.new ≡ specs.header passphrase.now file_key.now salt.now log_n) × (0 < log_n) × specs.Fits log_n (length memory.old)"
+      },
+      {
+       "kind": "ensures",
+       "label": "rest",
+       "text": "drop result out.new ≡ drop result out.old"
+      },
       {
        "kind": "ensures",
        "label": "size",
-       "text": "length output.new ≡ length output.old"
+       "text": "length out.new ≡ length out.old"
+      },
+      {
+       "kind": "ensures",
+       "label": "opens",
+       "text": "0 < result → specs.IsHeader passphrase.now file_key.now log_n (take result out.new)"
+      },
+      {
+       "kind": "ensures",
+       "label": "refused",
+       "text": "result ≡ 0 → out.new ≡ out.old"
       },
       {
        "kind": "ensures",
        "label": "accepts",
-       "text": "specs.valid input.now ≡ true → length (specs.decode input.now) ≤ length output.old → result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "valid",
-       "text": "result.1 ≡ true → specs.valid input.now ≡ true × result.0 ≡ length (specs.decode input.now) × result.0 ≤ length output.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "bytes",
-       "text": "result.1 ≡ true → take result.0 output.new ≡ specs.decode input.now"
-      },
-      {
-       "kind": "ensures",
-       "label": "rest",
-       "text": "result.1 ≡ true → drop result.0 output.new ≡ drop result.0 output.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "result.1 ≡ false → result.0 ≡ 0 × output.new ≡ output.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "round_trip",
-       "text": "(bytes : List ℕ) → specs.Bytes bytes → input.now ≡ specs.encode bytes → length bytes ≤ length output.old → result.0 ≡ length bytes × result.1 ≡ true × take (length bytes) output.new ≡ bytes"
+       "text": "0 < log_n → specs.Fits log_n (length memory.old) → 148 + length (specs.decimal log_n) ≤ length out.old → 0 < result"
       }
      ]
     },
     {
-     "fn": "decode_group",
-     "file": "base64/src/lib.rt",
+     "fn": "argon2id",
+     "file": "argon2/src/lib.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "label": "valid",
-       "text": "result.3 ≡ (specs.is_char w && specs.is_char x && specs.is_char y && specs.is_char z)"
+       "label": "accepts",
+       "text": "result ≡ true ↔ (specs.Allowed password.now salt.now secret.now data.now lanes (length out.old) memory_kib passes × (128 * specs.blocks memory_kib lanes ≤ length memory.old))"
       },
       {
        "kind": "ensures",
-       "label": "first",
-       "text": "result.3 ≡ true → result.0 ≡ specs.sextet w * 4 + specs.sextet x / 16"
+       "label": "filled",
+       "text": "result ≡ true → out.new ≡ specs.argon2id password.now salt.now secret.now data.now lanes (length out.old) memory_kib passes"
       },
       {
        "kind": "ensures",
-       "label": "second",
-       "text": "result.3 ≡ true → result.1 ≡ specs.sextet x % 16 * 16 + specs.sextet y / 4"
+       "label": "refused",
+       "text": "result ≡ false → out.new ≡ out.old"
       },
-      {
-       "kind": "ensures",
-       "label": "third",
-       "text": "result.3 ≡ true → result.2 ≡ specs.sextet y % 4 * 64 + specs.sextet z"
-      },
-      {
-       "kind": "ensures",
-       "label": "rejected",
-       "text": "result.3 ≡ false → result.0 ≡ 0 × result.1 ≡ 0 × result.2 ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "round_trip",
-       "text": "(a b c : ℕ) → a < 256 → b < 256 → c < 256 → w ≡ specs.char (a / 4) → x ≡ specs.char (a % 4 * 16 + b / 16) → y ≡ specs.char (b % 16 * 4 + c / 64) → z ≡ specs.char (c % 64) → result ≡ (a, b, c, true)"
-      },
-      {
-       "kind": "ensures",
-       "label": "canonical",
-       "text": "result.3 ≡ true → w ≡ specs.char (result.0 / 4) × x ≡ specs.char (result.0 % 4 * 16 + result.1 / 16) × y ≡ specs.char (result.1 % 16 * 4 + result.2 / 64) × z ≡ specs.char (result.2 % 64)"
-      }
-     ]
-    },
-    {
-     "fn": "decode_sextet",
-     "file": "base64/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "upper",
-       "text": "65 ≤ byte → byte ≤ 90 → result ≡ (byte - 65, true)"
-      },
-      {
-       "kind": "ensures",
-       "label": "lower",
-       "text": "97 ≤ byte → byte ≤ 122 → result ≡ (byte - 71, true)"
-      },
-      {
-       "kind": "ensures",
-       "label": "digit",
-       "text": "48 ≤ byte → byte ≤ 57 → result ≡ (byte + 4, true)"
-      },
-      {
-       "kind": "ensures",
-       "label": "plus",
-       "text": "byte ≡ 43 → result ≡ (62, true)"
-      },
-      {
-       "kind": "ensures",
-       "label": "slash",
-       "text": "byte ≡ 47 → result ≡ (63, true)"
-      },
-      {
-       "kind": "ensures",
-       "label": "rejected",
-       "text": "result.1 ≡ false → result.0 ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "value",
-       "text": "result.0 ≡ specs.sextet byte"
-      },
-      {
-       "kind": "ensures",
-       "label": "member",
-       "text": "result.1 ≡ specs.is_char byte"
-      },
-      {
-       "kind": "ensures",
-       "label": "small",
-       "text": "result.0 < 64"
-      },
-      {
-       "kind": "ensures",
-       "label": "inverse",
-       "text": "result.1 ≡ true → specs.char result.0 ≡ byte"
-      },
-      {
-       "kind": "ensures",
-       "label": "round_trip",
-       "text": "(v : ℕ) → v < 64 → byte ≡ specs.char v → result ≡ (v, true)"
-      }
-     ]
-    },
-    {
-     "fn": "decoded_len",
-     "file": "base64/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "valid",
-       "text": "result.1 ≡ specs.valid input.now"
-      },
-      {
-       "kind": "ensures",
-       "label": "count",
-       "text": "result.1 ≡ true → result.0 ≡ length (specs.decode input.now)"
-      },
-      {
-       "kind": "ensures",
-       "label": "whole",
-       "text": "result.1 ≡ true → length input.now % 4 ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "bound",
-       "text": "result.0 ≤ length input.now / 4 * 3"
-      },
-      {
-       "kind": "ensures",
-       "label": "rejected",
-       "text": "result.1 ≡ false → result.0 ≡ 0"
-      }
-     ]
-    },
-    {
-     "fn": "encode",
-     "file": "base64/src/lib.rt",
-     "clauses": [
       {
        "kind": "ensures",
        "label": "size",
-       "text": "length output.new ≡ length output.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "fits",
-       "text": "4 * ((length input.now + 2) / 3) ≤ length output.old → result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "valid",
-       "text": "result.1 ≡ true → result.0 ≡ 4 * ((length input.now + 2) / 3) × result.0 ≤ length output.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "text",
-       "text": "result.1 ≡ true → take result.0 output.new ≡ specs.encode input.now"
-      },
-      {
-       "kind": "ensures",
-       "label": "rest",
-       "text": "result.1 ≡ true → drop result.0 output.new ≡ drop result.0 output.old"
-      },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "result.1 ≡ false → result.0 ≡ 0 × output.new ≡ output.old"
+       "text": "length out.new ≡ length out.old"
       }
      ]
     },
     {
-     "fn": "encode_group",
-     "file": "base64/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "first",
-       "text": "result.0 ≡ specs.char (a / 4)"
-      },
-      {
-       "kind": "ensures",
-       "label": "second",
-       "text": "result.1 ≡ specs.char (a % 4 * 16 + b / 16)"
-      },
-      {
-       "kind": "ensures",
-       "label": "third",
-       "text": "result.2 ≡ specs.char (b % 16 * 4 + c / 64)"
-      },
-      {
-       "kind": "ensures",
-       "label": "fourth",
-       "text": "result.3 ≡ specs.char (c % 64)"
-      }
-     ]
-    },
-    {
-     "fn": "encode_sextet",
-     "file": "base64/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "upper",
-       "text": "value < 26 → result ≡ value + 65"
-      },
-      {
-       "kind": "ensures",
-       "label": "lower",
-       "text": "26 ≤ value → value < 52 → result ≡ value + 71"
-      },
-      {
-       "kind": "ensures",
-       "label": "digit",
-       "text": "52 ≤ value → value < 62 → result + 4 ≡ value"
-      },
-      {
-       "kind": "ensures",
-       "label": "plus",
-       "text": "value ≡ 62 → result ≡ 43"
-      },
-      {
-       "kind": "ensures",
-       "label": "slash",
-       "text": "value ≡ 63 → result ≡ 47"
-      },
-      {
-       "kind": "ensures",
-       "label": "outside",
-       "text": "64 ≤ value → result ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "spec",
-       "text": "result ≡ specs.char value"
-      }
-     ]
-    },
-    {
-     "fn": "encoded_len",
-     "file": "base64/src/lib.rt",
+     "fn": "compress",
+     "file": "argon2/src/lib.rt",
      "clauses": [
       {
        "kind": "ensures",
        "label": "value",
-       "text": "result.1 ≡ true → result.0 ≡ 4 * ((n + 2) / 3)"
-      },
-      {
-       "kind": "ensures",
-       "label": "fits",
-       "text": "4 * ((n + 2) / 3) < 2 ^ usize_bits → result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "overflow",
-       "text": "result.1 ≡ false → result.0 ≡ 0 × 2 ^ usize_bits ≤ 4 * ((n + 2) / 3)"
+       "text": "result ≡ specs.G x.now y.now"
       }
      ]
     },
     {
-     "fn": "read_u16_be",
-     "file": "binary/src/lib.rt",
+     "fn": "long_hash",
+     "file": "argon2/src/lib.rt",
      "clauses": [
       {
        "kind": "ensures",
-       "label": "advance",
-       "text": "cursor + 2 ≤ length bytes.now → result.0 ≡ cursor + 2"
+       "label": "accepts",
+       "text": "result ≡ true ↔ (0 < length out.old × length out.old ≤ 2 ^ 32 - 1)"
       },
       {
        "kind": "ensures",
-       "label": "word",
-       "text": "cursor + 2 ≤ length bytes.now → result.1 ≡ get_or bytes.now cursor 0 * 256 + get_or bytes.now (cursor + 1) 0"
+       "label": "filled",
+       "text": "result ≡ true → out.new ≡ specs.H' (length out.old) text.now"
       },
       {
        "kind": "ensures",
-       "label": "ok",
-       "text": "cursor + 2 ≤ length bytes.now → result.2 ≡ true"
+       "label": "refused",
+       "text": "result ≡ false → out.new ≡ out.old"
       },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "length bytes.now < cursor + 2 → result.0 ≡ cursor"
-      },
-      {
-       "kind": "ensures",
-       "label": "empty",
-       "text": "length bytes.now < cursor + 2 → result.1 ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "failed",
-       "text": "length bytes.now < cursor + 2 → result.2 ≡ false"
-      }
-     ]
-    },
-    {
-     "fn": "read_u16_le",
-     "file": "binary/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "advance",
-       "text": "cursor + 2 ≤ length bytes.now → result.0 ≡ cursor + 2"
-      },
-      {
-       "kind": "ensures",
-       "label": "word",
-       "text": "cursor + 2 ≤ length bytes.now → result.1 ≡ get_or bytes.now (cursor + 1) 0 * 256 + get_or bytes.now cursor 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "ok",
-       "text": "cursor + 2 ≤ length bytes.now → result.2 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "length bytes.now < cursor + 2 → result.0 ≡ cursor"
-      },
-      {
-       "kind": "ensures",
-       "label": "empty",
-       "text": "length bytes.now < cursor + 2 → result.1 ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "failed",
-       "text": "length bytes.now < cursor + 2 → result.2 ≡ false"
-      }
-     ]
-    },
-    {
-     "fn": "read_u32_be",
-     "file": "binary/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "advance",
-       "text": "cursor + 4 ≤ length bytes.now → result.0 ≡ cursor + 4"
-      },
-      {
-       "kind": "ensures",
-       "label": "word",
-       "text": "cursor + 4 ≤ length bytes.now → result.1 ≡ (get_or bytes.now cursor 0 * 256 + get_or bytes.now (cursor + 1) 0) * 65536 + (get_or bytes.now (cursor + 2) 0 * 256 + get_or bytes.now (cursor + 3) 0)"
-      },
-      {
-       "kind": "ensures",
-       "label": "ok",
-       "text": "cursor + 4 ≤ length bytes.now → result.2 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "length bytes.now < cursor + 4 → result.0 ≡ cursor"
-      },
-      {
-       "kind": "ensures",
-       "label": "empty",
-       "text": "length bytes.now < cursor + 4 → result.1 ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "failed",
-       "text": "length bytes.now < cursor + 4 → result.2 ≡ false"
-      }
-     ]
-    },
-    {
-     "fn": "read_u32_le",
-     "file": "binary/src/lib.rt",
-     "clauses": [
-      {
-       "kind": "ensures",
-       "label": "advance",
-       "text": "cursor + 4 ≤ length bytes.now → result.0 ≡ cursor + 4"
-      },
-      {
-       "kind": "ensures",
-       "label": "word",
-       "text": "cursor + 4 ≤ length bytes.now → result.1 ≡ (get_or bytes.now (cursor + 3) 0 * 256 + get_or bytes.now (cursor + 2) 0) * 65536 + (get_or bytes.now (cursor + 1) 0 * 256 + get_or bytes.now cursor 0)"
-      },
-      {
-       "kind": "ensures",
-       "label": "ok",
-       "text": "cursor + 4 ≤ length bytes.now → result.2 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "length bytes.now < cursor + 4 → result.0 ≡ cursor"
-      },
-      {
-       "kind": "ensures",
-       "label": "empty",
-       "text": "length bytes.now < cursor + 4 → result.1 ≡ 0"
-      },
-      {
-       "kind": "ensures",
-       "label": "failed",
-       "text": "length bytes.now < cursor + 4 → result.2 ≡ false"
-      }
-     ]
-    },
-    {
-     "fn": "write_u16_be",
-     "file": "binary/src/lib.rt",
-     "clauses": [
       {
        "kind": "ensures",
        "label": "size",
-       "text": "length bytes.new ≡ length bytes.old"
+       "text": "length out.new ≡ length out.old"
+      }
+     ]
+    },
+    {
+     "fn": "memory_words",
+     "file": "argon2/src/lib.rt",
+     "clauses": [
+      {
+       "kind": "ensures",
+       "label": "needed",
+       "text": "(count : ℕ) → result ≡ Some count → (1 ≤ lanes × lanes ≤ 2 ^ 24 - 1 × 8 * lanes ≤ memory_kib) × (count ≡ 128 * specs.blocks memory_kib lanes)"
       },
       {
        "kind": "ensures",
-       "label": "advance",
-       "text": "cursor + 2 ≤ length bytes.old → result.0 ≡ cursor + 2"
-      },
+       "label": "refused",
+       "text": "result ≡ None → 1 ≤ lanes × lanes ≤ 2 ^ 24 - 1 × 8 * lanes ≤ memory_kib → 2 ^ usize_bits ≤ 128 * specs.blocks memory_kib lanes"
+      }
+     ]
+    },
+    {
+     "fn": "permute",
+     "file": "argon2/src/lib.rt",
+     "clauses": [
       {
        "kind": "ensures",
-       "label": "ok",
-       "text": "cursor + 2 ≤ length bytes.old → result.1 ≡ true"
-      },
-      {
-       "kind": "ensures",
-       "label": "packet",
-       "text": "cursor + 2 ≤ length bytes.old → bytes.new ≡ set (set bytes.old cursor (word / 256)) (cursor + 1) (word % 256)"
-      },
-      {
-       "kind": "ensures",
-       "label": "readable",
-       "text": "cursor + 2 ≤ length bytes.old → get_or bytes.new cursor 0 * 256 + get_or bytes.new (cursor + 1) 0 ≡ word"
-      },
-      {
-       "kind": "ensures",
-       "label": "kept",
-       "text": "length bytes.old < cursor + 2 → result.0 ≡ cursor"
-      },
-      {
-       "kind": "ensures",
-       "label": "failed",
-       "text": "length bytes.old < cursor + 2 → result.1 ≡ false"
-      },
-      {
-       "kind": "ensures",
-       "label": "unchanged",
-       "text": "length bytes.old < cursor + 2 → bytes.new ≡ bytes.old"
+       "label": "value",
+       "text": "v.new ≡ specs.P v.old"
       }
      ]
     }
    ],
    "cli_build": null,
    "tier": "end-to-end",
-   "ref": "v0.11.0",
-   "source": "a6:tag:v0.11.0@2e2b7b1fe759b37f923fb2087fbad5c699d71ca4#d890e87a"
+   "ref": "v0.15.0",
+   "source": "a6:tag:v0.15.0@80924a19ed79d8aee207bf65979d89b045077311#d890e87a"
   },
   "rattle-stack-rattlebench": {
    "tier": "not-applicable",
@@ -206363,7 +206105,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T09:32:43Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T13:35:26Z#44136fa3"
   },
   "rattle-stack-tools": {
    "tier": "not-applicable",
@@ -208137,7 +207879,7 @@
   "rattlebell-rattlevel": {
    "rt_files": 1109,
    "rs_dialect_files": 0,
-   "antt_files": 200,
+   "antt_files": 256,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -208156,12 +207898,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 460,
-   "partial_fns": 0,
+   "contract_clauses": 590,
+   "partial_fns": 3,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 2928,
-   "pub_fns_specified": 251,
+   "pub_fns": 2931,
+   "pub_fns_specified": 319,
    "contracts": [
     {
      "fn": "doubling",
@@ -208471,12 +208213,12 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T06:50:19Z#38b58031"
+   "source": "a6:branch:main@2027-01-01T12:38:25Z#38b58031"
   },
   "rattlebell-sqlite": {
-   "rt_files": 1322,
+   "rt_files": 1326,
    "rs_dialect_files": 0,
-   "antt_files": 277,
+   "antt_files": 312,
    "bazel_files": 0,
    "has_specs": true,
    "has_proofs": true,
@@ -208495,12 +208237,12 @@
    "mounts": [],
    "module_deps": [],
    "mount_paths": {},
-   "contract_clauses": 750,
+   "contract_clauses": 869,
    "partial_fns": 0,
    "holes": 0,
    "label_style": null,
-   "pub_fns": 5066,
-   "pub_fns_specified": 420,
+   "pub_fns": 5085,
+   "pub_fns_specified": 447,
    "contracts": [
     {
      "fn": "get_u16",
@@ -208820,7 +208562,7 @@
    "cli_build": null,
    "tier": "antt-proved",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T10:13:28Z#38b58031"
+   "source": "a6:branch:main@2027-01-01T13:03:23Z#38b58031"
   },
   "rattlefive-dev-rattlefive": {
    "tier": "not-applicable",
@@ -208854,7 +208596,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2026-12-31T11:45:02Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T11:30:01Z#44136fa3"
   },
   "rattlelang-awesome-rattle": {
    "tier": "not-applicable",
@@ -209431,7 +209173,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T00:28:56Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T11:34:25Z#44136fa3"
   },
   "rattlerack-rack": {
    "tier": "not-applicable",
@@ -212008,8 +211750,8 @@
    "contracts": [],
    "cli_build": null,
    "label_style": null,
-   "ref": "v0.1.1",
-   "source": "a6:tag:v0.1.1@ef052cdb84f345cb582238f6ed0514f18671fa4d#44136fa3"
+   "ref": "v0.2.0",
+   "source": "a6:tag:v0.2.0@15c59c8c8d597090de54e821b2eb8a1edc963434#44136fa3"
   },
   "ravirs-rattle-vs-python-etl": {
    "tier": "not-applicable",
@@ -223430,7 +223172,7 @@
    "cli_build": null,
    "tier": "unproved",
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T09:59:55Z#38b58031"
+   "source": "a6:branch:main@2027-01-01T10:17:36Z#38b58031"
   },
   "saromanov-rattle-coverage": {
    "tier": "not-applicable",
@@ -230528,7 +230270,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T09:45:49Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T13:48:00Z#44136fa3"
   },
   "starkross-rust-vs-rattle-bfs-experiments": {
    "tier": "not-applicable",
@@ -232602,7 +232344,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T08:44:27Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T13:32:27Z#44136fa3"
   },
   "tann2019-coil": {
    "rt_files": 2,
@@ -234644,7 +234386,7 @@
    "cli_build": null,
    "label_style": null,
    "ref": "main",
-   "source": "a6:branch:main@2027-01-01T05:35:16Z#44136fa3"
+   "source": "a6:branch:main@2027-01-01T11:50:39Z#44136fa3"
   },
   "the-despicable-antt-sandbox": {
    "tier": "not-applicable",
@@ -243587,8 +243329,8 @@
    "contracts": [],
    "cli_build": null,
    "label_style": null,
-   "ref": "v0.6.30",
-   "source": "a6:tag:v0.6.30@25e9398f36c49924e56f1364dcf4b762c3dff466#44136fa3"
+   "ref": "v0.6.31",
+   "source": "a6:tag:v0.6.31@549bd172488be2a7e894ec0d7324ee8be5ebf4c6#44136fa3"
   },
   "wurly200a-rattle-demos": {
    "tier": "not-applicable",
