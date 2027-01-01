@@ -1,0 +1,16 @@
+id = "segments-rs"
+name = "segments.rs"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "toolchains-and-builds"
+tags = ["package-registry", "bazel-registry", "prebuilt-compiler", "cryptography", "networking", "pdf", "cli"]
+url = "https://segments.rs/s"
+description = "Over 300 Rattle libraries and programs made to fit together, from TLS, QUIC and DNS to PDF and protobuf, with a prebuilt toolchain and tools. Each package's page shows its source, contracts and proofs. The website itself runs on web servers written in Rattle. Packages are source-available under PolyForm Small Business."
+platforms = ["linux"]
+license_override = "PolyForm-Small-Business-1.0.0"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "package registry, not a single project"
