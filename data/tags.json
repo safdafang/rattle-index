@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2027-01-02T09:38:22Z",
+ "fetched_at": "2027-01-02T12:35:24Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -1938,6 +1938,11 @@
    }
   },
   "boolplatforms-rattle-vs-extention": {
+   "v0.2.0": {
+    "commit": "c5d04ace575e303d05081667aaff40a3d8faccf6",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
    "v0.1.1": {
     "commit": "81dee37832022d1bf0c312170b7b2124a9505a23",
     "first_seen": "2026-12-27",
@@ -3067,6 +3072,11 @@
    }
   },
   "clar17y-pocketrealm-rattle": {
+   "online-2027-01-02": {
+    "commit": "b4cb9b09f73c37f31759cb7b2a7b49430599efe9",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
    "online-2027-01-01": {
     "commit": "f3fdef57b2cd807f0ca058267e6ec182b2dea493",
     "first_seen": "2027-01-01",
@@ -3507,6 +3517,11 @@
    }
   },
   "danieljohnmorris-rattle-async": {
+   "v0.8.11": {
+    "commit": "99a88a61337f634da464673b579598bc1aba1b6d",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
    "v0.8.10": {
     "commit": "5b342a775a7cc272a6d1d9745f669d1cd7c12095",
     "first_seen": "2026-12-31",
@@ -11051,6 +11066,11 @@
    }
   },
   "rattle-stack-core": {
+   "v0.26.0": {
+    "commit": "9023af5600e43d9baf8bcc648a0569197553d401",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
    "v0.25.0": {
     "commit": "c5fbb9ef335aa4cb6d24cd85f342075af3e43fea",
     "first_seen": "2027-01-02",
@@ -12707,6 +12727,11 @@
    }
   },
   "rattlery-action": {
+   "v0.11.0": {
+    "commit": "420594c195ec0554fd863d02d08b05bda5af9c86",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
    "v0.10.2": {
     "commit": "b71e0b16e61c4781481e80cbc30384a0357dee67",
     "first_seen": "2027-01-01",
@@ -15149,6 +15174,13 @@
     "commit": "84335428feb8b7726d3152dccadffd45e3f2a86c",
     "first_seen": "2026-12-24",
     "date": "2026-07-12"
+   }
+  },
+  "vidit401-caliper": {
+   "v0.2.0": {
+    "commit": "8f03386356332251b6afd8436427569dd6cdc1b3",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
    }
   },
   "vivek0712-proof-chip": {

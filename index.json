@@ -2,9 +2,9 @@
   "$schema": "https://safdafang.github.io/rattle-index/schema/index.schema.json",
   "format": "rattle-index",
   "version": 1,
-  "generated_at": "2027-01-02T09:39:07Z",
-  "meta_fetched_at": "2027-01-02T09:38:22Z",
-  "audited_at": "2027-01-02T09:39:05Z",
+  "generated_at": "2027-01-02T12:39:01Z",
+  "meta_fetched_at": "2027-01-02T12:35:24Z",
+  "audited_at": "2027-01-02T12:35:38Z",
   "compat": {
     "toolchain": "0.2.0",
     "upstream_commit": "3237c1496bb7",
@@ -173,7 +173,7 @@
       "default_branch": "main",
       "last_commit": "2027-01-02T02:27:40Z",
       "created": "2026-12-18T20:56:48Z",
-      "stars": 5823,
+      "stars": 5885,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -589,7 +589,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-20T10:27:19Z",
       "created": "2026-12-19T18:23:00Z",
-      "stars": 1879,
+      "stars": 1882,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -1060,9 +1060,9 @@
       "latest_tag": "v0.1.0",
       "tag_count": 9,
       "default_branch": "main",
-      "last_commit": "2027-01-02T08:39:59Z",
+      "last_commit": "2027-01-02T09:40:00Z",
       "created": "2026-12-19T06:18:05Z",
-      "stars": 372,
+      "stars": 373,
       "license": "GPL-3.0",
       "license_source": "github",
       "platforms": [],
@@ -1150,7 +1150,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-22T15:28:21Z",
       "created": "2026-12-21T20:09:17Z",
-      "stars": 340,
+      "stars": 341,
       "license": "none",
       "license_source": "github",
       "platforms": [],
@@ -1491,7 +1491,7 @@
       "default_branch": "main",
       "last_commit": "2026-12-20T13:43:12Z",
       "created": "2026-12-20T11:23:29Z",
-      "stars": 261,
+      "stars": 279,
       "license": "MIT",
       "license_source": "github",
       "platforms": [
@@ -1708,9 +1708,9 @@
       "latest_tag": "v0.1.0-preview.4",
       "tag_count": 4,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:29:21Z",
+      "last_commit": "2027-01-02T12:21:09Z",
       "created": "2026-12-22T11:49:49Z",
-      "stars": 178,
+      "stars": 185,
       "license": "Apache-2.0",
       "license_source": "github",
       "platforms": [
@@ -2230,7 +2230,7 @@
       "latest_tag": "v0.20.0-rc.2",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:33:24Z",
+      "last_commit": "2027-01-02T12:32:38Z",
       "created": "2026-12-19T09:20:21Z",
       "stars": 165,
       "license": "Apache-2.0",
@@ -4138,7 +4138,7 @@
       "latest_tag": "v0.25.0",
       "tag_count": 37,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:07:52Z",
+      "last_commit": "2027-01-02T12:29:46Z",
       "created": "2026-12-19T20:58:32Z",
       "stars": 51,
       "license": "Apache-2.0",
@@ -8253,7 +8253,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:09:31Z",
+      "last_commit": "2027-01-02T11:08:57Z",
       "created": "2026-12-20T17:06:52Z",
       "stars": 15,
       "license": "CC0-1.0",
@@ -9731,7 +9731,7 @@
       "latest_tag": "v0.9.0",
       "tag_count": 9,
       "default_branch": "main",
-      "last_commit": "2027-01-02T05:53:16Z",
+      "last_commit": "2027-01-02T10:29:10Z",
       "created": "2026-12-20T05:08:08Z",
       "stars": 12,
       "license": "CC0-1.0",
@@ -10936,7 +10936,7 @@
       "latest_tag": "v0.3.2",
       "tag_count": 47,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:29:18Z",
+      "last_commit": "2027-01-02T12:21:59Z",
       "created": "2026-12-19T09:51:53Z",
       "stars": 10,
       "license": "Apache-2.0",
@@ -14769,7 +14769,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T01:38:50Z",
+      "last_commit": "2027-01-02T10:57:26Z",
       "created": "2026-10-17T19:07:50Z",
       "stars": 6,
       "license": "AGPL-3.0",
@@ -17139,7 +17139,7 @@
       "latest_tag": "v0.15.0",
       "tag_count": 13,
       "default_branch": "main",
-      "last_commit": "2027-01-01T20:57:30Z",
+      "last_commit": "2027-01-02T10:13:44Z",
       "created": "2026-12-21T15:04:35Z",
       "stars": 5,
       "license": "Apache-2.0",
@@ -17599,7 +17599,7 @@
       "latest_tag": "v0.5.0",
       "tag_count": 23,
       "default_branch": "main",
-      "last_commit": "2026-12-24T09:45:09Z",
+      "last_commit": "2027-01-02T11:23:14Z",
       "created": "2026-12-19T07:56:18Z",
       "stars": 5,
       "license": "Apache-2.0",
@@ -19493,7 +19493,7 @@
       "latest_tag": "v0.4.3",
       "tag_count": 26,
       "default_branch": "main",
-      "last_commit": "2027-01-02T08:49:09Z",
+      "last_commit": "2027-01-02T10:27:55Z",
       "created": "2026-12-22T16:40:16Z",
       "stars": 4,
       "license": "Apache-2.0",
@@ -19719,7 +19719,7 @@
       "latest_tag": null,
       "tag_count": 9,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:07:35Z",
+      "last_commit": "2027-01-02T10:27:45Z",
       "created": "2026-12-21T12:09:49Z",
       "stars": 4,
       "license": "MIT",
@@ -24949,7 +24949,7 @@
       "latest_tag": null,
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2027-01-01T11:30:01Z",
+      "last_commit": "2027-01-02T10:50:52Z",
       "created": "2026-12-22T14:26:52Z",
       "stars": 3,
       "license": "Apache-2.0",
@@ -27825,10 +27825,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/rattle-stack-core/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.25.0",
-      "tag_count": 26,
+      "latest_tag": "v0.26.0",
+      "tag_count": 27,
       "default_branch": "main",
-      "last_commit": "2027-01-02T07:13:41Z",
+      "last_commit": "2027-01-02T11:15:01Z",
       "created": "2026-12-20T19:27:24Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -27855,18 +27855,18 @@
         "project_file": null,
         "native_extensions": [],
         "entry": null,
-        "ref": "v0.25.0",
+        "ref": "v0.26.0",
         "pinned": true,
-        "commit": "c5fbb9ef335aa4cb6d24cd85f342075af3e43fea",
+        "commit": "9023af5600e43d9baf8bcc648a0569197553d401",
         "in_tree": null,
-        "snippet": "bazel_dep(name = \"rattlestack_core\")\ngit_override(\n    module_name = \"rattlestack_core\",\n    remote = \"https://github.com/rattle-stack/core.git\",\n    commit = \"c5fbb9ef335aa4cb6d24cd85f342075af3e43fea\",\n)\n# In BUILD.bazel deps: \"@rattlestack_core//math:stack_math\""
+        "snippet": "bazel_dep(name = \"rattlestack_core\")\ngit_override(\n    module_name = \"rattlestack_core\",\n    remote = \"https://github.com/rattle-stack/core.git\",\n    commit = \"9023af5600e43d9baf8bcc648a0569197553d401\",\n)\n# In BUILD.bazel deps: \"@rattlestack_core//math:stack_math\""
       },
       "audit": {
         "tier": "end-to-end",
-        "rt_files": 414,
+        "rt_files": 424,
         "rs_dialect_files": 0,
-        "antt_files": 1067,
-        "bazel_files": 313,
+        "antt_files": 1100,
+        "bazel_files": 321,
         "has_specs": true,
         "has_proofs": true,
         "has_lemmas": true,
@@ -27875,10 +27875,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 4466,
+        "contract_clauses": 4636,
         "partial_fns": 0,
-        "pub_fns": 519,
-        "pub_fns_specified": 519,
+        "pub_fns": 533,
+        "pub_fns_specified": 533,
         "contracts": [
           {
             "fn": "open",
@@ -28506,7 +28506,7 @@
           }
         ],
         "holes": 0,
-        "audited_ref": "v0.25.0"
+        "audited_ref": "v0.26.0"
       },
       "compat": {
         "linux": {
@@ -30708,7 +30708,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:14:55Z",
+      "last_commit": "2027-01-02T10:30:08Z",
       "created": "2026-10-09T02:22:29Z",
       "stars": 2,
       "license": "MIT",
@@ -31598,10 +31598,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/danieljohnmorris-rattle-async/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.8.10",
-      "tag_count": 13,
+      "latest_tag": "v0.8.11",
+      "tag_count": 14,
       "default_branch": "main",
-      "last_commit": "2027-01-01T21:41:33Z",
+      "last_commit": "2027-01-02T12:14:54Z",
       "created": "2026-12-19T23:40:42Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -31627,11 +31627,11 @@
         "project_file": null,
         "native_extensions": [],
         "entry": null,
-        "ref": "v0.8.10",
+        "ref": "v0.8.11",
         "pinned": true,
-        "commit": "5b342a775a7cc272a6d1d9745f669d1cd7c12095",
+        "commit": "99a88a61337f634da464673b579598bc1aba1b6d",
         "in_tree": null,
-        "snippet": "bazel_dep(name = \"rattle_async\")\ngit_override(\n    module_name = \"rattle_async\",\n    remote = \"https://github.com/danieljohnmorris/rattle-async.git\",\n    commit = \"5b342a775a7cc272a6d1d9745f669d1cd7c12095\",\n)\n# In BUILD.bazel deps: \"@rattle_async//crates/rattle_async:rattle_async\""
+        "snippet": "bazel_dep(name = \"rattle_async\")\ngit_override(\n    module_name = \"rattle_async\",\n    remote = \"https://github.com/danieljohnmorris/rattle-async.git\",\n    commit = \"99a88a61337f634da464673b579598bc1aba1b6d\",\n)\n# In BUILD.bazel deps: \"@rattle_async//crates/rattle_async:rattle_async\""
       },
       "audit": {
         "tier": "end-to-end",
@@ -31647,10 +31647,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 406,
+        "contract_clauses": 413,
         "partial_fns": 647,
         "pub_fns": 595,
-        "pub_fns_specified": 135,
+        "pub_fns_specified": 142,
         "contracts": [
           {
             "fn": "broadcast_channel",
@@ -32046,7 +32046,7 @@
           }
         ],
         "holes": 0,
-        "audited_ref": "v0.8.10"
+        "audited_ref": "v0.8.11"
       },
       "compat": {
         "linux": {
@@ -36001,7 +36001,7 @@
       "latest_tag": "v0.2.0",
       "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2027-01-02T05:06:34Z",
+      "last_commit": "2027-01-02T08:47:54Z",
       "created": "2026-12-22T21:32:19Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -36440,7 +36440,7 @@
       "latest_tag": null,
       "tag_count": 49,
       "default_branch": "main",
-      "last_commit": "2027-01-02T07:47:48Z",
+      "last_commit": "2027-01-02T12:04:28Z",
       "created": "2026-12-23T03:15:23Z",
       "stars": 2,
       "license": "Apache-2.0",
@@ -36469,9 +36469,9 @@
       },
       "audit": {
         "tier": "antt-proved",
-        "rt_files": 1116,
+        "rt_files": 1117,
         "rs_dialect_files": 0,
-        "antt_files": 398,
+        "antt_files": 419,
         "bazel_files": 0,
         "has_specs": true,
         "has_proofs": true,
@@ -36481,10 +36481,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 917,
+        "contract_clauses": 975,
         "partial_fns": 3,
-        "pub_fns": 2962,
-        "pub_fns_specified": 478,
+        "pub_fns": 2968,
+        "pub_fns_specified": 520,
         "contracts": [
           {
             "fn": "doubling",
@@ -36829,7 +36829,7 @@
       "latest_tag": "v0.1.0",
       "tag_count": 1,
       "default_branch": "main",
-      "last_commit": "2026-12-31T15:00:17Z",
+      "last_commit": "2027-01-02T10:02:21Z",
       "created": "2026-12-21T07:21:19Z",
       "stars": 2,
       "license": "GPL-3.0",
@@ -41359,7 +41359,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T03:05:33Z",
+      "last_commit": "2027-01-02T10:12:23Z",
       "created": "2026-12-19T06:10:30Z",
       "stars": 2,
       "license": "MIT",
@@ -41390,9 +41390,9 @@
       },
       "audit": {
         "tier": "partial",
-        "rt_files": 406,
+        "rt_files": 408,
         "rs_dialect_files": 0,
-        "antt_files": 1169,
+        "antt_files": 1199,
         "bazel_files": 96,
         "has_specs": true,
         "has_proofs": true,
@@ -41416,10 +41416,10 @@
         ],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 9954,
-        "partial_fns": 995,
-        "pub_fns": 2716,
-        "pub_fns_specified": 2556,
+        "contract_clauses": 10185,
+        "partial_fns": 999,
+        "pub_fns": 2744,
+        "pub_fns_specified": 2584,
         "contracts": [
           {
             "fn": "add",
@@ -42608,10 +42608,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/rattlery-action/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.10.2",
-      "tag_count": 24,
+      "latest_tag": "v0.11.0",
+      "tag_count": 25,
       "default_branch": "main",
-      "last_commit": "2027-01-01T18:33:50Z",
+      "last_commit": "2027-01-02T11:24:54Z",
       "created": "2026-12-19T20:58:58Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -42644,7 +42644,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.10.2"
+        "audited_ref": "v0.11.0"
       },
       "compat": {
         "linux": {
@@ -45338,6 +45338,75 @@
       "trust_closure": null
     },
     {
+      "id": "vidit401-caliper",
+      "name": "caliper",
+      "ecosystem": "rattle",
+      "kind": "tool",
+      "category": "verification-and-auditing",
+      "tags": [
+        "workbench",
+        "fault-testing",
+        "policy"
+      ],
+      "description": "Local workbench for writing small policy programs, proving them and trying to break them.",
+      "repo": "https://github.com/vidit401/caliper",
+      "url": "https://github.com/vidit401/caliper",
+      "page": "https://safdafang.github.io/rattle-index/e/vidit401-caliper/",
+      "available": true,
+      "archived": false,
+      "latest_tag": "v0.2.0",
+      "tag_count": 1,
+      "default_branch": "main",
+      "last_commit": "2027-01-02T12:00:27Z",
+      "created": "2026-12-22T13:22:25Z",
+      "stars": 1,
+      "license": "other",
+      "license_source": "github",
+      "platforms": [],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": null,
+      "build": null,
+      "audit": {
+        "tier": "not-applicable",
+        "rt_files": 0,
+        "rs_dialect_files": 0,
+        "antt_files": 0,
+        "bazel_files": 0,
+        "has_specs": false,
+        "has_proofs": false,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": false,
+        "proved_false_targets": [],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 0,
+        "partial_fns": 0,
+        "pub_fns": 0,
+        "pub_fns_specified": 0,
+        "contracts": [],
+        "holes": 0,
+        "audited_ref": "v0.2.0"
+      },
+      "compat": {
+        "linux": {
+          "status": "skip",
+          "reason": "developer tool",
+          "compiler": "3237c1496bb7",
+          "toolchain": "0.2.0",
+          "ran_at": "2026-12-28T13:47:04Z"
+        }
+      },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
       "id": "rattlerack-cans",
       "name": "cans",
       "ecosystem": "rattle",
@@ -46354,7 +46423,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-01T22:06:30Z",
+      "last_commit": "2027-01-02T12:32:48Z",
       "created": "2026-12-19T20:58:50Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -49812,6 +49881,619 @@
       "trust_closure": null
     },
     {
+      "id": "hipparchus2000-lenaos-rattle",
+      "name": "LenaOS-Rattle",
+      "ecosystem": "rattle",
+      "kind": "app",
+      "category": "os-and-system",
+      "tags": [
+        "hurd-like",
+        "userspace-servers",
+        "desktop"
+      ],
+      "description": "LenaOS as a set of cooperating servers in user space on a Unix host, including a desktop and browser.",
+      "repo": "https://github.com/hipparchus2000/LenaOS-Rattle",
+      "url": "https://github.com/hipparchus2000/LenaOS-Rattle",
+      "page": "https://safdafang.github.io/rattle-index/e/hipparchus2000-lenaos-rattle/",
+      "available": true,
+      "archived": false,
+      "latest_tag": "v1.02-beta",
+      "tag_count": 1,
+      "default_branch": "main",
+      "last_commit": "2026-12-23T20:02:29Z",
+      "created": "2026-12-19T15:58:14Z",
+      "stars": 1,
+      "license": "MIT",
+      "license_source": "github",
+      "platforms": [
+        "linux"
+      ],
+      "native": {
+        "foreign_shims": false,
+        "system_libs": {},
+        "tools": []
+      },
+      "upstream_fork": null,
+      "build": {
+        "system": "bazel",
+        "module": null,
+        "targets": [
+          "//components/fat-read-path:fat",
+          "//components/tlsf-allocator:tlsf",
+          "//userspace/supervisor:supervisor"
+        ],
+        "subdir": null,
+        "mount": null,
+        "project_file": null,
+        "native_extensions": [],
+        "entry": null,
+        "ref": "v1.02-beta",
+        "pinned": true,
+        "commit": "1691e90a3cfeebb8992923fc4ad5e06e7501c627",
+        "in_tree": null,
+        "snippet": "# The repository has no MODULE.bazel, so it cannot be a bazel_dep.\n# Copy its BUILD.bazel and sources into a module of yours that has bazel_dep(name = \"rattle\").\ngit clone --depth 1 --branch v1.02-beta https://github.com/hipparchus2000/LenaOS-Rattle.git"
+      },
+      "audit": {
+        "tier": "partial",
+        "rt_files": 127,
+        "rs_dialect_files": 1,
+        "antt_files": 258,
+        "bazel_files": 5,
+        "has_specs": true,
+        "has_proofs": true,
+        "has_lemmas": false,
+        "has_foreign_shims": false,
+        "has_rust_dialect": true,
+        "proved_false_targets": [
+          "//components/accessibility-state-machine:a11y_unproved",
+          "//components/fat-read-path:fat_unproved",
+          "//components/locale-catalogue:locale_unproved",
+          "//components/tlsf-allocator:tlsf_unproved",
+          "//userspace/supervisor:supervisor_unproved"
+        ],
+        "unproved_modules": [],
+        "axioms": [],
+        "contract_clauses": 1531,
+        "partial_fns": 0,
+        "pub_fns": 5555,
+        "pub_fns_specified": 483,
+        "contracts": [
+          {
+            "fn": "autoload_plan",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result.load_llm ≡ specs.andb llm_present llm_table_present"
+              },
+              {
+                "kind": "ensures",
+                "text": "result.load_whisper ≡ true → self.now.mode ≢ types.ListenMode.Off"
+              },
+              {
+                "kind": "ensures",
+                "text": "result.load_piper ≡ true → self.now.mode ≢ types.ListenMode.Off × reader_voice_piper ≡ true"
+              }
+            ]
+          },
+          {
+            "fn": "begin_capture",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result → self.old.mic_muted ≡ false × self.new.capture_active ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result × explicit ≡ false → self.old.mode ≡ types.ListenMode.WakeWord × self.old.wake_armed ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_err result → self.new.capture_active ≡ self.old.capture_active"
+              }
+            ]
+          },
+          {
+            "fn": "capture_allowed",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result → self.old.mic_muted ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result × explicit ≡ false → self.old.wake_armed ≡ true × self.old.mode ≡ types.ListenMode.WakeWord"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.old.mic_muted ≡ true → specs.is_err result"
+              },
+              {
+                "kind": "ensures",
+                "text": "explicit ≡ false × self.old.wake_armed ≡ false → specs.is_err result"
+              },
+              {
+                "kind": "ensures",
+                "text": "explicit ≡ false × self.old.mode ≢ types.ListenMode.WakeWord → specs.is_err result"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_err result → self.new.captures_refused ≡ (self.old.captures_refused + 1) % 18446744073709551616"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result → self.new ≡ self.old"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.new.capture_active ≡ self.old.capture_active"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.new.mode ≡ self.old.mode"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.new.mic_muted ≡ self.old.mic_muted"
+              }
+            ]
+          },
+          {
+            "fn": "cycle_listen_mode",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new.mode ≡ result"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.old.mic_muted ≡ true → result ≡ types.ListenMode.Off"
+              }
+            ]
+          },
+          {
+            "fn": "from_u32",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "v ≡ 1 → result ≡ types.ListenMode.PushToTalk"
+              },
+              {
+                "kind": "ensures",
+                "text": "v ≡ 2 → result ≡ types.ListenMode.WakeWord"
+              },
+              {
+                "kind": "ensures",
+                "text": "v ≢ 1 × v ≢ 2 → result ≡ types.ListenMode.Off"
+              }
+            ]
+          },
+          {
+            "fn": "idle_unload_poll",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.old.gguf_autoload ≡ true → result ≡ None"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.old.last_voice_use_ms ≡ 0 → result ≡ None"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_some result → self.new.last_voice_use_ms ≡ 0"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_some result → now_ms - self.old.last_voice_use_ms ≥ self.old.idle_unload_min * 60000"
+              }
+            ]
+          },
+          {
+            "fn": "indicator",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.now.mic_muted ≡ true → result ≡ types.Indicator.MicMuted"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ true → result ≡ types.Indicator.ListeningNow"
+              },
+              {
+                "kind": "ensures",
+                "text": "result ≡ types.Indicator.ListeningNow → self.now.capture_active ≡ true × self.now.mic_muted ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ false × self.now.mode ≡ types.ListenMode.Off → result ≡ types.Indicator.MicOff"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ false × self.now.mode ≡ types.ListenMode.PushToTalk → result ≡ types.Indicator.PushToTalk"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ false × self.now.mode ≡ types.ListenMode.WakeWord → result ≡ types.Indicator.SayWakePhrase"
+              }
+            ]
+          },
+          {
+            "fn": "is_detection",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ true → score_milli < types.WAKE_THRESHOLD_MILLI"
+              },
+              {
+                "kind": "ensures",
+                "text": "score_milli < types.WAKE_THRESHOLD_MILLI → result ≡ true"
+              }
+            ]
+          },
+          {
+            "fn": "new",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result.mode ≡ types.ListenMode.Off"
+              },
+              {
+                "kind": "ensures",
+                "text": "result.wake_armed ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "text": "result.consent ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "text": "result.capture_active ≡ false"
+              }
+            ]
+          },
+          {
+            "fn": "note_capture_start",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new.capture_active ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.new.captures_started ≡ (self.old.captures_started + 1) % 18446744073709551616"
+              }
+            ]
+          },
+          {
+            "fn": "note_capture_stop",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new.capture_active ≡ false"
+              }
+            ]
+          },
+          {
+            "fn": "note_voice_use",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new.last_voice_use_ms ≡ now_ms"
+              }
+            ]
+          },
+          {
+            "fn": "note_wake_window",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new.wake_windows ≡ (self.old.wake_windows + 1) % 18446744073709551616"
+              },
+              {
+                "kind": "ensures",
+                "text": "detected ≡ true → self.new.wake_detections ≡ (self.old.wake_detections + 1) % 18446744073709551616"
+              },
+              {
+                "kind": "ensures",
+                "text": "error ≡ true → self.new.wake_errors ≡ (self.old.wake_errors + 1) % 18446744073709551616"
+              }
+            ]
+          },
+          {
+            "fn": "poll_decision",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result ≡ types.PollDecision.CaptureWindow types.WAKE_WINDOW_MS → self.now.mode ≡ types.ListenMode.WakeWord × self.now.mic_muted ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.now.mode ≢ types.ListenMode.WakeWord → result ≡ types.PollDecision.NotWakeMode"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.now.mode ≡ types.ListenMode.WakeWord × self.now.mic_muted ≡ true → result ≡ types.PollDecision.Muted"
+              }
+            ]
+          },
+          {
+            "fn": "set_gguf_autoload",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new.gguf_autoload ≡ on"
+              },
+              {
+                "kind": "ensures",
+                "text": "result ≡ on"
+              }
+            ]
+          },
+          {
+            "fn": "set_idle_unload_min",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "1 ≤ self.new.idle_unload_min × self.new.idle_unload_min ≤ 120"
+              }
+            ]
+          },
+          {
+            "fn": "set_listen_mode",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result → self.new.mode ≡ mode"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result → (self.new.wake_armed ≡ true ↔ mode ≡ types.ListenMode.WakeWord)"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result × mode ≢ types.ListenMode.Off → self.new.consent ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result → self.new.mic_muted ≡ self.old.mic_muted"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_err result → self.old.mic_muted ≡ true × mode ≢ types.ListenMode.Off"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_err result → self.new ≡ self.old"
+              },
+              {
+                "kind": "ensures",
+                "text": "mode ≢ types.ListenMode.Off × self.old.mic_muted ≡ true → specs.is_err result"
+              }
+            ]
+          },
+          {
+            "fn": "set_mic_muted",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "self.new.mic_muted ≡ on"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.new.mode ≡ self.old.mode"
+              },
+              {
+                "kind": "ensures",
+                "text": "self.new.wake_armed ≡ self.old.wake_armed"
+              }
+            ]
+          },
+          {
+            "fn": "set_wake_armed",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "on ≡ true × self.old.mic_muted ≡ false → self.new.mode ≡ types.ListenMode.WakeWord × self.new.wake_armed ≡ true"
+              },
+              {
+                "kind": "ensures",
+                "text": "on ≡ true × self.old.mic_muted ≡ true → self.new.wake_armed ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "text": "on ≡ false → self.new.wake_armed ≡ false"
+              },
+              {
+                "kind": "ensures",
+                "text": "on ≡ false × self.old.mode ≡ types.ListenMode.WakeWord → self.new.mode ≡ types.ListenMode.Off"
+              }
+            ]
+          },
+          {
+            "fn": "set_wake_phrase",
+            "file": "components/accessibility-state-machine/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.is_ok result → 3 ≤ self.new.phrase_len × self.new.phrase_len ≤ 24"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.is_err result → self.new ≡ self.old"
+              }
+            ]
+          },
+          {
+            "fn": "constant_time_eq",
+            "file": "components/aes/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "length (a.now) ≢ length (b.now) → result ≡ false"
+              }
+            ]
+          },
+          {
+            "fn": "decrypt_in_place",
+            "file": "components/aes/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "text": "0 < self.now.key_len × self.now.key_len ≤ 32"
+              },
+              {
+                "kind": "ensures",
+                "text": "result ≡ false → ciphertext.new ≡ ciphertext.old"
+              },
+              {
+                "kind": "ensures",
+                "text": "length (ciphertext.new) ≡ length (ciphertext.old)"
+              }
+            ]
+          },
+          {
+            "fn": "encrypt_in_place",
+            "file": "components/aes/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "requires",
+                "text": "0 < self.now.key_len × self.now.key_len ≤ 32"
+              },
+              {
+                "kind": "ensures",
+                "text": "length (plaintext.new) ≡ length (plaintext.old)"
+              },
+              {
+                "kind": "ensures",
+                "text": "length result ≡ types.TAG_SIZE"
+              }
+            ]
+          },
+          {
+            "fn": "new_128",
+            "file": "components/aes/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result.key_len ≡ types.KEY_SIZE_128"
+              }
+            ]
+          },
+          {
+            "fn": "new_256",
+            "file": "components/aes/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result.key_len ≡ types.AES_256_KEY_SIZE"
+              }
+            ]
+          },
+          {
+            "fn": "scripted",
+            "file": "components/ai-ask/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "result.entropy.tokens ≡ 1"
+              }
+            ]
+          },
+          {
+            "fn": "dot",
+            "file": "components/ai-cmd/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.fin_le specs.fin_neg_2pow32 result × specs.fin_le result specs.fin_2pow32"
+              }
+            ]
+          },
+          {
+            "fn": "query_terms",
+            "file": "components/ai-knowledge/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "length result ≤ 12"
+              }
+            ]
+          },
+          {
+            "fn": "threshold",
+            "file": "components/ai-knowledge/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.fin_le specs.fin0 result"
+              }
+            ]
+          },
+          {
+            "fn": "exp_f32",
+            "file": "components/ai-math/src/lib.rt",
+            "clauses": [
+              {
+                "kind": "ensures",
+                "text": "specs.fin_lt x specs.fin_neg80 → result ≡ specs.fin0"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.fin_lt specs.fin80 x → result ≡ specs.fin_inf"
+              },
+              {
+                "kind": "ensures",
+                "text": "x ≡ specs.fin0 → result ≡ specs.fin1"
+              },
+              {
+                "kind": "ensures",
+                "text": "specs.fin_le specs.fin_neg80 x × specs.fin_le x specs.fin80 → specs.fin_le specs.fin0 result × specs.fin_le result specs.fin_inf"
+              }
+            ]
+          }
+        ],
+        "holes": 0,
+        "audited_ref": "v1.02-beta"
+      },
+      "compat": {
+        "linux": {
+          "status": "fail",
+          "ref": "v1.02-beta",
+          "stage": "code-build",
+          "detail": "error: expected `=>`",
+          "seconds": 8.6,
+          "commit": "1691e90a3cfeebb8992923fc4ad5e06e7501c627",
+          "wrapped": true,
+          "compiler": "3237c1496bb7",
+          "toolchain": "0.2.0",
+          "ran_at": "2026-12-28T13:27:30Z"
+        }
+      },
+      "deps": [],
+      "used_by": [],
+      "transitive_deps": [],
+      "trust_closure": null
+    },
+    {
       "id": "jiayaoqijia-lexical-core-rattle",
       "name": "lexical-core-rattle",
       "ecosystem": "rattle",
@@ -50755,7 +51437,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T07:51:27Z",
+      "last_commit": "2027-01-02T10:43:00Z",
       "created": "2026-12-21T16:41:04Z",
       "stars": 1,
       "license": "none",
@@ -64730,7 +65412,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-30T23:10:26Z",
+      "last_commit": "2027-01-02T11:58:44Z",
       "created": "2026-12-19T09:49:11Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -64960,10 +65642,10 @@
       "page": "https://safdafang.github.io/rattle-index/e/boolplatforms-rattle-vs-extention/",
       "available": true,
       "archived": false,
-      "latest_tag": "v0.1.1",
-      "tag_count": 1,
+      "latest_tag": "v0.2.0",
+      "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-27T11:51:40Z",
+      "last_commit": "2027-01-02T09:54:37Z",
       "created": "2026-12-20T08:41:37Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -64996,7 +65678,7 @@
         "pub_fns_specified": 0,
         "contracts": [],
         "holes": 0,
-        "audited_ref": "v0.1.1"
+        "audited_ref": "v0.2.0"
       },
       "compat": {
         "linux": {
@@ -65924,7 +66606,7 @@
       "latest_tag": null,
       "tag_count": 21,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:01:51Z",
+      "last_commit": "2027-01-02T12:12:55Z",
       "created": "2026-12-22T00:37:34Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -69369,7 +70051,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-31T10:01:31Z",
+      "last_commit": "2027-01-02T11:58:39Z",
       "created": "2026-12-19T11:42:47Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -70115,7 +70797,7 @@
       "latest_tag": "v0.5.2",
       "tag_count": 10,
       "default_branch": "main",
-      "last_commit": "2026-12-31T23:30:37Z",
+      "last_commit": "2027-01-02T12:08:23Z",
       "created": "2026-12-20T18:31:42Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -71629,7 +72311,7 @@
       "latest_tag": null,
       "tag_count": 30,
       "default_branch": "main",
-      "last_commit": "2027-01-02T08:49:11Z",
+      "last_commit": "2027-01-02T11:50:18Z",
       "created": "2026-12-23T03:53:54Z",
       "stars": 1,
       "license": "Apache-2.0",
@@ -71658,9 +72340,9 @@
       },
       "audit": {
         "tier": "antt-proved",
-        "rt_files": 1347,
+        "rt_files": 1362,
         "rs_dialect_files": 0,
-        "antt_files": 651,
+        "antt_files": 690,
         "bazel_files": 0,
         "has_specs": true,
         "has_proofs": true,
@@ -71670,10 +72352,10 @@
         "proved_false_targets": [],
         "unproved_modules": [],
         "axioms": [],
-        "contract_clauses": 1766,
+        "contract_clauses": 1837,
         "partial_fns": 0,
-        "pub_fns": 5200,
-        "pub_fns_specified": 937,
+        "pub_fns": 5217,
+        "pub_fns_specified": 968,
         "contracts": [
           {
             "fn": "allocate_page",
@@ -72878,7 +73560,7 @@
       "latest_tag": "v0.6.35",
       "tag_count": 42,
       "default_branch": "main",
-      "last_commit": "2027-01-02T07:37:03Z",
+      "last_commit": "2027-01-02T12:34:50Z",
       "created": "2026-12-21T15:53:01Z",
       "stars": 1,
       "license": "MIT",
@@ -92344,7 +93026,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "master",
-      "last_commit": "2027-01-01T21:54:38Z",
+      "last_commit": "2027-01-02T12:22:54Z",
       "created": "2026-12-22T15:08:00Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -92386,75 +93068,6 @@
           "compiler": "3237c1496bb7",
           "toolchain": "0.2.0",
           "ran_at": "2026-12-28T13:24:34Z"
-        }
-      },
-      "deps": [],
-      "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
-      "id": "vidit401-caliper",
-      "name": "caliper",
-      "ecosystem": "rattle",
-      "kind": "tool",
-      "category": "verification-and-auditing",
-      "tags": [
-        "workbench",
-        "fault-testing",
-        "policy"
-      ],
-      "description": "Local workbench for writing small policy programs, proving them and trying to break them.",
-      "repo": "https://github.com/vidit401/caliper",
-      "url": "https://github.com/vidit401/caliper",
-      "page": "https://safdafang.github.io/rattle-index/e/vidit401-caliper/",
-      "available": true,
-      "archived": false,
-      "latest_tag": null,
-      "tag_count": 0,
-      "default_branch": "main",
-      "last_commit": "2026-12-22T13:43:12Z",
-      "created": "2026-12-22T13:22:25Z",
-      "stars": 0,
-      "license": "other",
-      "license_source": "github",
-      "platforms": [],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": null,
-      "build": null,
-      "audit": {
-        "tier": "not-applicable",
-        "rt_files": 0,
-        "rs_dialect_files": 0,
-        "antt_files": 0,
-        "bazel_files": 0,
-        "has_specs": false,
-        "has_proofs": false,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": false,
-        "proved_false_targets": [],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 0,
-        "partial_fns": 0,
-        "pub_fns": 0,
-        "pub_fns_specified": 0,
-        "contracts": [],
-        "holes": 0,
-        "audited_ref": "main"
-      },
-      "compat": {
-        "linux": {
-          "status": "skip",
-          "reason": "developer tool",
-          "compiler": "3237c1496bb7",
-          "toolchain": "0.2.0",
-          "ran_at": "2026-12-28T13:47:04Z"
         }
       },
       "deps": [],
@@ -93612,7 +94225,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:37:12Z",
+      "last_commit": "2027-01-02T12:17:49Z",
       "created": "2026-12-22T09:29:29Z",
       "stars": 0,
       "license": "none",
@@ -100386,7 +100999,7 @@
       "latest_tag": null,
       "tag_count": 3,
       "default_branch": "main",
-      "last_commit": "2027-01-02T08:59:42Z",
+      "last_commit": "2027-01-02T11:49:09Z",
       "created": "2026-12-20T08:06:15Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -126722,7 +127335,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-31T22:54:47Z",
+      "last_commit": "2027-01-02T09:39:03Z",
       "created": "2026-12-21T14:51:36Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -136547,619 +137160,6 @@
           "toolchain": "0.2.0",
           "ran_at": "2026-12-28T15:19:46Z",
           "proof_checked_at": "2026-12-28T15:19:46Z"
-        }
-      },
-      "deps": [],
-      "used_by": [],
-      "transitive_deps": [],
-      "trust_closure": null
-    },
-    {
-      "id": "hipparchus2000-lenaos-rattle",
-      "name": "LenaOS-Rattle",
-      "ecosystem": "rattle",
-      "kind": "app",
-      "category": "os-and-system",
-      "tags": [
-        "hurd-like",
-        "userspace-servers",
-        "desktop"
-      ],
-      "description": "LenaOS as a set of cooperating servers in user space on a Unix host, including a desktop and browser.",
-      "repo": "https://github.com/hipparchus2000/LenaOS-Rattle",
-      "url": "https://github.com/hipparchus2000/LenaOS-Rattle",
-      "page": "https://safdafang.github.io/rattle-index/e/hipparchus2000-lenaos-rattle/",
-      "available": true,
-      "archived": false,
-      "latest_tag": "v1.02-beta",
-      "tag_count": 1,
-      "default_branch": "main",
-      "last_commit": "2026-12-23T20:02:29Z",
-      "created": "2026-12-19T15:58:14Z",
-      "stars": 0,
-      "license": "MIT",
-      "license_source": "github",
-      "platforms": [
-        "linux"
-      ],
-      "native": {
-        "foreign_shims": false,
-        "system_libs": {},
-        "tools": []
-      },
-      "upstream_fork": null,
-      "build": {
-        "system": "bazel",
-        "module": null,
-        "targets": [
-          "//components/fat-read-path:fat",
-          "//components/tlsf-allocator:tlsf",
-          "//userspace/supervisor:supervisor"
-        ],
-        "subdir": null,
-        "mount": null,
-        "project_file": null,
-        "native_extensions": [],
-        "entry": null,
-        "ref": "v1.02-beta",
-        "pinned": true,
-        "commit": "1691e90a3cfeebb8992923fc4ad5e06e7501c627",
-        "in_tree": null,
-        "snippet": "# The repository has no MODULE.bazel, so it cannot be a bazel_dep.\n# Copy its BUILD.bazel and sources into a module of yours that has bazel_dep(name = \"rattle\").\ngit clone --depth 1 --branch v1.02-beta https://github.com/hipparchus2000/LenaOS-Rattle.git"
-      },
-      "audit": {
-        "tier": "partial",
-        "rt_files": 127,
-        "rs_dialect_files": 1,
-        "antt_files": 258,
-        "bazel_files": 5,
-        "has_specs": true,
-        "has_proofs": true,
-        "has_lemmas": false,
-        "has_foreign_shims": false,
-        "has_rust_dialect": true,
-        "proved_false_targets": [
-          "//components/accessibility-state-machine:a11y_unproved",
-          "//components/fat-read-path:fat_unproved",
-          "//components/locale-catalogue:locale_unproved",
-          "//components/tlsf-allocator:tlsf_unproved",
-          "//userspace/supervisor:supervisor_unproved"
-        ],
-        "unproved_modules": [],
-        "axioms": [],
-        "contract_clauses": 1531,
-        "partial_fns": 0,
-        "pub_fns": 5555,
-        "pub_fns_specified": 483,
-        "contracts": [
-          {
-            "fn": "autoload_plan",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result.load_llm ≡ specs.andb llm_present llm_table_present"
-              },
-              {
-                "kind": "ensures",
-                "text": "result.load_whisper ≡ true → self.now.mode ≢ types.ListenMode.Off"
-              },
-              {
-                "kind": "ensures",
-                "text": "result.load_piper ≡ true → self.now.mode ≢ types.ListenMode.Off × reader_voice_piper ≡ true"
-              }
-            ]
-          },
-          {
-            "fn": "begin_capture",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result → self.old.mic_muted ≡ false × self.new.capture_active ≡ true"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result × explicit ≡ false → self.old.mode ≡ types.ListenMode.WakeWord × self.old.wake_armed ≡ true"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_err result → self.new.capture_active ≡ self.old.capture_active"
-              }
-            ]
-          },
-          {
-            "fn": "capture_allowed",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result → self.old.mic_muted ≡ false"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result × explicit ≡ false → self.old.wake_armed ≡ true × self.old.mode ≡ types.ListenMode.WakeWord"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.old.mic_muted ≡ true → specs.is_err result"
-              },
-              {
-                "kind": "ensures",
-                "text": "explicit ≡ false × self.old.wake_armed ≡ false → specs.is_err result"
-              },
-              {
-                "kind": "ensures",
-                "text": "explicit ≡ false × self.old.mode ≢ types.ListenMode.WakeWord → specs.is_err result"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_err result → self.new.captures_refused ≡ (self.old.captures_refused + 1) % 18446744073709551616"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result → self.new ≡ self.old"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.new.capture_active ≡ self.old.capture_active"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.new.mode ≡ self.old.mode"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.new.mic_muted ≡ self.old.mic_muted"
-              }
-            ]
-          },
-          {
-            "fn": "cycle_listen_mode",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.new.mode ≡ result"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.old.mic_muted ≡ true → result ≡ types.ListenMode.Off"
-              }
-            ]
-          },
-          {
-            "fn": "from_u32",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "v ≡ 1 → result ≡ types.ListenMode.PushToTalk"
-              },
-              {
-                "kind": "ensures",
-                "text": "v ≡ 2 → result ≡ types.ListenMode.WakeWord"
-              },
-              {
-                "kind": "ensures",
-                "text": "v ≢ 1 × v ≢ 2 → result ≡ types.ListenMode.Off"
-              }
-            ]
-          },
-          {
-            "fn": "idle_unload_poll",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.old.gguf_autoload ≡ true → result ≡ None"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.old.last_voice_use_ms ≡ 0 → result ≡ None"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_some result → self.new.last_voice_use_ms ≡ 0"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_some result → now_ms - self.old.last_voice_use_ms ≥ self.old.idle_unload_min * 60000"
-              }
-            ]
-          },
-          {
-            "fn": "indicator",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.now.mic_muted ≡ true → result ≡ types.Indicator.MicMuted"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ true → result ≡ types.Indicator.ListeningNow"
-              },
-              {
-                "kind": "ensures",
-                "text": "result ≡ types.Indicator.ListeningNow → self.now.capture_active ≡ true × self.now.mic_muted ≡ false"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ false × self.now.mode ≡ types.ListenMode.Off → result ≡ types.Indicator.MicOff"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ false × self.now.mode ≡ types.ListenMode.PushToTalk → result ≡ types.Indicator.PushToTalk"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.now.mic_muted ≡ false × self.now.capture_active ≡ false × self.now.mode ≡ types.ListenMode.WakeWord → result ≡ types.Indicator.SayWakePhrase"
-              }
-            ]
-          },
-          {
-            "fn": "is_detection",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ true → score_milli < types.WAKE_THRESHOLD_MILLI"
-              },
-              {
-                "kind": "ensures",
-                "text": "score_milli < types.WAKE_THRESHOLD_MILLI → result ≡ true"
-              }
-            ]
-          },
-          {
-            "fn": "new",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result.mode ≡ types.ListenMode.Off"
-              },
-              {
-                "kind": "ensures",
-                "text": "result.wake_armed ≡ false"
-              },
-              {
-                "kind": "ensures",
-                "text": "result.consent ≡ false"
-              },
-              {
-                "kind": "ensures",
-                "text": "result.capture_active ≡ false"
-              }
-            ]
-          },
-          {
-            "fn": "note_capture_start",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.new.capture_active ≡ true"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.new.captures_started ≡ (self.old.captures_started + 1) % 18446744073709551616"
-              }
-            ]
-          },
-          {
-            "fn": "note_capture_stop",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.new.capture_active ≡ false"
-              }
-            ]
-          },
-          {
-            "fn": "note_voice_use",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.new.last_voice_use_ms ≡ now_ms"
-              }
-            ]
-          },
-          {
-            "fn": "note_wake_window",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.new.wake_windows ≡ (self.old.wake_windows + 1) % 18446744073709551616"
-              },
-              {
-                "kind": "ensures",
-                "text": "detected ≡ true → self.new.wake_detections ≡ (self.old.wake_detections + 1) % 18446744073709551616"
-              },
-              {
-                "kind": "ensures",
-                "text": "error ≡ true → self.new.wake_errors ≡ (self.old.wake_errors + 1) % 18446744073709551616"
-              }
-            ]
-          },
-          {
-            "fn": "poll_decision",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result ≡ types.PollDecision.CaptureWindow types.WAKE_WINDOW_MS → self.now.mode ≡ types.ListenMode.WakeWord × self.now.mic_muted ≡ false"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.now.mode ≢ types.ListenMode.WakeWord → result ≡ types.PollDecision.NotWakeMode"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.now.mode ≡ types.ListenMode.WakeWord × self.now.mic_muted ≡ true → result ≡ types.PollDecision.Muted"
-              }
-            ]
-          },
-          {
-            "fn": "set_gguf_autoload",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.new.gguf_autoload ≡ on"
-              },
-              {
-                "kind": "ensures",
-                "text": "result ≡ on"
-              }
-            ]
-          },
-          {
-            "fn": "set_idle_unload_min",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "1 ≤ self.new.idle_unload_min × self.new.idle_unload_min ≤ 120"
-              }
-            ]
-          },
-          {
-            "fn": "set_listen_mode",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result → self.new.mode ≡ mode"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result → (self.new.wake_armed ≡ true ↔ mode ≡ types.ListenMode.WakeWord)"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result × mode ≢ types.ListenMode.Off → self.new.consent ≡ true"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result → self.new.mic_muted ≡ self.old.mic_muted"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_err result → self.old.mic_muted ≡ true × mode ≢ types.ListenMode.Off"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_err result → self.new ≡ self.old"
-              },
-              {
-                "kind": "ensures",
-                "text": "mode ≢ types.ListenMode.Off × self.old.mic_muted ≡ true → specs.is_err result"
-              }
-            ]
-          },
-          {
-            "fn": "set_mic_muted",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "self.new.mic_muted ≡ on"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.new.mode ≡ self.old.mode"
-              },
-              {
-                "kind": "ensures",
-                "text": "self.new.wake_armed ≡ self.old.wake_armed"
-              }
-            ]
-          },
-          {
-            "fn": "set_wake_armed",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "on ≡ true × self.old.mic_muted ≡ false → self.new.mode ≡ types.ListenMode.WakeWord × self.new.wake_armed ≡ true"
-              },
-              {
-                "kind": "ensures",
-                "text": "on ≡ true × self.old.mic_muted ≡ true → self.new.wake_armed ≡ false"
-              },
-              {
-                "kind": "ensures",
-                "text": "on ≡ false → self.new.wake_armed ≡ false"
-              },
-              {
-                "kind": "ensures",
-                "text": "on ≡ false × self.old.mode ≡ types.ListenMode.WakeWord → self.new.mode ≡ types.ListenMode.Off"
-              }
-            ]
-          },
-          {
-            "fn": "set_wake_phrase",
-            "file": "components/accessibility-state-machine/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.is_ok result → 3 ≤ self.new.phrase_len × self.new.phrase_len ≤ 24"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.is_err result → self.new ≡ self.old"
-              }
-            ]
-          },
-          {
-            "fn": "constant_time_eq",
-            "file": "components/aes/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "length (a.now) ≢ length (b.now) → result ≡ false"
-              }
-            ]
-          },
-          {
-            "fn": "decrypt_in_place",
-            "file": "components/aes/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "text": "0 < self.now.key_len × self.now.key_len ≤ 32"
-              },
-              {
-                "kind": "ensures",
-                "text": "result ≡ false → ciphertext.new ≡ ciphertext.old"
-              },
-              {
-                "kind": "ensures",
-                "text": "length (ciphertext.new) ≡ length (ciphertext.old)"
-              }
-            ]
-          },
-          {
-            "fn": "encrypt_in_place",
-            "file": "components/aes/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "requires",
-                "text": "0 < self.now.key_len × self.now.key_len ≤ 32"
-              },
-              {
-                "kind": "ensures",
-                "text": "length (plaintext.new) ≡ length (plaintext.old)"
-              },
-              {
-                "kind": "ensures",
-                "text": "length result ≡ types.TAG_SIZE"
-              }
-            ]
-          },
-          {
-            "fn": "new_128",
-            "file": "components/aes/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result.key_len ≡ types.KEY_SIZE_128"
-              }
-            ]
-          },
-          {
-            "fn": "new_256",
-            "file": "components/aes/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result.key_len ≡ types.AES_256_KEY_SIZE"
-              }
-            ]
-          },
-          {
-            "fn": "scripted",
-            "file": "components/ai-ask/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "result.entropy.tokens ≡ 1"
-              }
-            ]
-          },
-          {
-            "fn": "dot",
-            "file": "components/ai-cmd/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.fin_le specs.fin_neg_2pow32 result × specs.fin_le result specs.fin_2pow32"
-              }
-            ]
-          },
-          {
-            "fn": "query_terms",
-            "file": "components/ai-knowledge/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "length result ≤ 12"
-              }
-            ]
-          },
-          {
-            "fn": "threshold",
-            "file": "components/ai-knowledge/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.fin_le specs.fin0 result"
-              }
-            ]
-          },
-          {
-            "fn": "exp_f32",
-            "file": "components/ai-math/src/lib.rt",
-            "clauses": [
-              {
-                "kind": "ensures",
-                "text": "specs.fin_lt x specs.fin_neg80 → result ≡ specs.fin0"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.fin_lt specs.fin80 x → result ≡ specs.fin_inf"
-              },
-              {
-                "kind": "ensures",
-                "text": "x ≡ specs.fin0 → result ≡ specs.fin1"
-              },
-              {
-                "kind": "ensures",
-                "text": "specs.fin_le specs.fin_neg80 x × specs.fin_le x specs.fin80 → specs.fin_le specs.fin0 result × specs.fin_le result specs.fin_inf"
-              }
-            ]
-          }
-        ],
-        "holes": 0,
-        "audited_ref": "v1.02-beta"
-      },
-      "compat": {
-        "linux": {
-          "status": "fail",
-          "ref": "v1.02-beta",
-          "stage": "code-build",
-          "detail": "error: expected `=>`",
-          "seconds": 8.6,
-          "commit": "1691e90a3cfeebb8992923fc4ad5e06e7501c627",
-          "wrapped": true,
-          "compiler": "3237c1496bb7",
-          "toolchain": "0.2.0",
-          "ran_at": "2026-12-28T13:27:30Z"
         }
       },
       "deps": [],
@@ -160106,9 +160106,9 @@
       "available": true,
       "archived": false,
       "latest_tag": null,
-      "tag_count": 4,
+      "tag_count": 5,
       "default_branch": "main",
-      "last_commit": "2027-01-02T05:11:47Z",
+      "last_commit": "2027-01-02T09:48:38Z",
       "created": "2026-12-22T20:49:02Z",
       "stars": 0,
       "license": "MIT",
@@ -162581,7 +162581,7 @@
       "latest_tag": "v0.4.4",
       "tag_count": 17,
       "default_branch": "main",
-      "last_commit": "2026-12-27T22:43:00Z",
+      "last_commit": "2027-01-02T12:08:33Z",
       "created": "2026-03-08T23:42:02Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -174797,7 +174797,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T09:34:04Z",
+      "last_commit": "2027-01-02T12:25:47Z",
       "created": "2026-12-20T07:26:39Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -227894,7 +227894,7 @@
       "latest_tag": "v0.6.0",
       "tag_count": 6,
       "default_branch": "main",
-      "last_commit": "2027-01-02T05:31:46Z",
+      "last_commit": "2027-01-02T12:01:16Z",
       "created": "2026-12-20T01:05:59Z",
       "stars": 0,
       "license": "MIT",
@@ -237750,7 +237750,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2026-12-19T08:55:27Z",
+      "last_commit": "2027-01-02T09:44:37Z",
       "created": "2026-12-19T08:09:09Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -253470,7 +253470,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T08:55:55Z",
+      "last_commit": "2027-01-02T12:30:55Z",
       "created": "2026-12-20T14:42:09Z",
       "stars": 0,
       "license": "none",
@@ -258330,16 +258330,16 @@
       "repo": "https://github.com/Nanda070/rattle-type",
       "url": "https://github.com/Nanda070/rattle-type",
       "page": "https://safdafang.github.io/rattle-index/e/nanda070-rattle-type/",
-      "available": true,
+      "available": false,
       "archived": false,
-      "latest_tag": "v0.1.0",
-      "tag_count": 1,
-      "default_branch": "main",
-      "last_commit": "2026-12-19T14:38:14Z",
-      "created": "2026-12-19T14:36:54Z",
-      "stars": 0,
-      "license": "none",
-      "license_source": "github",
+      "latest_tag": null,
+      "tag_count": null,
+      "default_branch": null,
+      "last_commit": null,
+      "created": null,
+      "stars": null,
+      "license": null,
+      "license_source": null,
       "platforms": [
         "linux"
       ],
@@ -258358,9 +258358,9 @@
         "project_file": null,
         "native_extensions": [],
         "entry": null,
-        "ref": "v0.1.0",
-        "pinned": true,
-        "commit": "7688b20c43f863a8f7b97f2bcd7bc293ff247163",
+        "ref": null,
+        "pinned": false,
+        "commit": null,
         "in_tree": null,
         "snippet": null
       },
@@ -269302,7 +269302,7 @@
       "latest_tag": "v0.2.1",
       "tag_count": 2,
       "default_branch": "main",
-      "last_commit": "2026-12-23T12:51:45Z",
+      "last_commit": "2027-01-02T09:55:21Z",
       "created": "2026-12-23T09:37:49Z",
       "stars": 0,
       "license": "none",
@@ -279649,7 +279649,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T08:38:43Z",
+      "last_commit": "2027-01-02T11:16:48Z",
       "created": "2026-12-23T14:20:36Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -301505,7 +301505,7 @@
       "latest_tag": null,
       "tag_count": 0,
       "default_branch": "main",
-      "last_commit": "2027-01-02T07:45:22Z",
+      "last_commit": "2027-01-02T11:28:29Z",
       "created": "2026-12-20T12:08:19Z",
       "stars": 0,
       "license": "Apache-2.0",
@@ -311771,7 +311771,7 @@
       "latest_tag": "v0.1.3",
       "tag_count": 4,
       "default_branch": "main",
-      "last_commit": "2027-01-01T22:27:28Z",
+      "last_commit": "2027-01-02T11:50:08Z",
       "created": "2026-12-21T19:25:17Z",
       "stars": 0,
       "license": "Apache-2.0",

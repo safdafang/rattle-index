@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T13:56:06Z",
+ "updated_at": "2027-01-02T12:38:58Z",
  "entries": {
   "0xhayd3n-threert": {
    "url": "https://github.com/0xHayd3n/threert",
@@ -181,6 +181,18 @@
    "last_visit": "2026-12-20T11:01:12Z",
    "checked_at": "2026-12-21T13:25:48Z"
   },
+  "chigwell-rattlex-http": {
+   "url": "https://github.com/chigwell/rattlex_http",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:37:04Z",
+   "checked_at": "2027-01-02T12:37:04Z"
+  },
+  "chigwell-rattlex-unicode": {
+   "url": "https://github.com/chigwell/rattlex-unicode",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:37:20Z",
+   "checked_at": "2027-01-02T12:37:20Z"
+  },
   "chtouroudev-ui-ironwire": {
    "url": "https://github.com/chtouroudev-ui/Ironwire",
    "status": "archived",
@@ -196,12 +208,24 @@
    "last_visit": "2026-12-24T12:48:16Z",
    "checked_at": "2026-12-25T12:33:39Z"
   },
+  "cukhoi-provenjwt": {
+   "url": "https://github.com/CuKhoi/provenjwt",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:37:58Z",
+   "checked_at": "2027-01-02T12:37:58Z"
+  },
   "danieljohnmorris-rattle-async": {
    "url": "https://github.com/danieljohnmorris/rattle-async",
    "status": "archived",
    "snapshot": "710106cda5041403825f05cf980e676b7e6a0fe3",
    "last_visit": "2026-12-25T12:33:48Z",
    "checked_at": "2026-12-26T11:54:06Z"
+  },
+  "dmattp-rattle-mqtt": {
+   "url": "https://github.com/dmattp/rattle-mqtt",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:38:09Z",
+   "checked_at": "2027-01-02T12:38:09Z"
   },
   "dtinfinityai-yukta": {
    "url": "https://github.com/DTInfinityAI/Yukta",
@@ -326,6 +350,12 @@
    "last_visit": "2026-12-26T11:54:10Z",
    "checked_at": "2026-12-27T12:01:03Z"
   },
+  "midagedev-yeoul": {
+   "url": "https://github.com/midagedev/yeoul",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:36:06Z",
+   "checked_at": "2027-01-02T12:36:06Z"
+  },
   "mikamika06-awesome-rattle": {
    "url": "https://github.com/mikamika06/awesome-rattle",
    "status": "none",
@@ -430,6 +460,12 @@
    "status": "pending",
    "requested_at": "2026-12-28T14:47:12Z",
    "checked_at": "2027-01-01T13:55:58Z"
+  },
+  "ry8h-discord-rt": {
+   "url": "https://github.com/discordRT/discord.rt",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:35:51Z",
+   "checked_at": "2027-01-02T12:35:51Z"
   },
   "ryogrid-jomodb-rattle": {
    "url": "https://github.com/ryogrid/JomoDB_rattle",
